@@ -9,7 +9,7 @@
 #include "cuda_compat.h"
 #include "manifest.h"
 
-enum class ConvMode { Direct, Im2col };
+enum class ConvMode { Direct, Im2col, Tiled };
 ConvMode parse_conv_mode(const std::string& s);
 
 struct TimingResult {

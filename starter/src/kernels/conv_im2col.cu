@@ -39,6 +39,38 @@ __global__ void gemm_naive_epilogue_kernel(long long M, int N, long long Kdim, c
     out[i] = from_f32<T>(acc);
 }
 
+constexpr int kTile = 16;
+
+template <typename T>
+__global__ void gemm_tiled_epilogue_kernel(long long M, int N, int Kdim, const T* __restrict__ A, const T* __restrict__ W,
+                                           const T* __restrict__ bias, const T* __restrict__ skip, T* __restrict__ out, Epi epi) {
+    __shared__ float As[kTile][kTile + 1];
+    __shared__ float Ws[kTile][kTile + 1];
+    int tx = threadIdx.x, ty = threadIdx.y;
+    long long m0 = (long long)blockIdx.x * kTile;
+    int n0 = blockIdx.y * kTile;
+    long long am = m0 + ty;
+    int wn = n0 + ty;
+    float acc = 0.0f;
+    for (int k0 = 0; k0 < Kdim; k0 += kTile) {
+        int k = k0 + tx;
+        As[ty][tx] = (am < M && k < Kdim) ? to_f32(A[am * Kdim + k]) : 0.0f;
+        Ws[ty][tx] = (wn < N && k < Kdim) ? to_f32(W[(long long)wn * Kdim + k]) : 0.0f;
+        __syncthreads();
+#pragma unroll
+        for (int kk = 0; kk < kTile; ++kk) acc += As[ty][kk] * Ws[tx][kk];
+        __syncthreads();
+    }
+    long long m = m0 + ty;
+    int n = n0 + tx;
+    if (m >= M || n >= N) return;
+    long long i = m * N + n;
+    acc += to_f32(bias[n]);
+    if (epi == Epi::AddRelu) acc += to_f32(skip[i]);
+    if (epi != Epi::None) acc = fmaxf(acc, 0.0f);
+    out[i] = from_f32<T>(acc);
+}
+
 template <typename T>
 void launch_conv_im2col(const ConvParams& p, const T* in, const T* w, const T* bias, const T* skip, T* out, T* scratchA) {
     long long Kdim = (long long)p.k * p.k * p.C;
@@ -49,7 +81,20 @@ void launch_conv_im2col(const ConvParams& p, const T* in, const T* w, const T* b
     CUDA_CHECK(cudaGetLastError());
 }
 
+template <typename T>
+void launch_conv_tiled(const ConvParams& p, const T* in, const T* w, const T* bias, const T* skip, T* out, T* scratchA) {
+    long long Kdim = (long long)p.k * p.k * p.C;
+    long long M = (long long)p.B * p.OH * p.OW;
+    LAUNCH(im2col_kernel<T>, grid1d(M * Kdim), dim3(kDefaultBlock), p, in, scratchA);
+    CUDA_CHECK(cudaGetLastError());
+    dim3 grid((unsigned)((M + kTile - 1) / kTile), (unsigned)((p.K + kTile - 1) / kTile));
+    LAUNCH(gemm_tiled_epilogue_kernel<T>, grid, dim3(kTile, kTile), M, p.K, (int)Kdim, (const T*)scratchA, w, bias, skip, out, p.epi);
+    CUDA_CHECK(cudaGetLastError());
+}
+
 template void launch_conv_im2col<float>(const ConvParams&, const float*, const float*, const float*, const float*, float*, float*);
+template void launch_conv_tiled<float>(const ConvParams&, const float*, const float*, const float*, const float*, float*, float*);
 #ifdef ENABLE_FP16
 template void launch_conv_im2col<half>(const ConvParams&, const half*, const half*, const half*, const half*, half*, half*);
+template void launch_conv_tiled<half>(const ConvParams&, const half*, const half*, const half*, const half*, half*, half*);
 #endif

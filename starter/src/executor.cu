@@ -55,7 +55,8 @@ Epi parse_epi(const std::string& e) {
 ConvMode parse_conv_mode(const std::string& s) {
     if (s == "direct") return ConvMode::Direct;
     if (s == "im2col") return ConvMode::Im2col;
-    throw std::runtime_error("unknown --conv mode: " + s + " (direct | im2col)");
+    if (s == "tiled") return ConvMode::Tiled;
+    throw std::runtime_error("unknown --conv mode: " + s + " (direct | im2col | tiled)");
 }
 
 // ------------------------------------------------------------------------------------------------ construction
@@ -103,7 +104,7 @@ void Engine<T>::alloc_tensors() {
     }
     // im2col scratch: the largest A over all convs at this batch size
     scratch_elems_ = 0;
-    if (mode_ == ConvMode::Im2col) {
+    if (mode_ == ConvMode::Im2col || mode_ == ConvMode::Tiled) {
         for (const auto& op : m_.ops) {
             if (op.type != OpType::Conv) continue;
             ConvParams p{batch_, op.in_hw[0], op.in_hw[1], op.cin, op.out_hw[0], op.out_hw[1], op.cout, op.k, op.stride, op.pad, Epi::None};
@@ -178,6 +179,7 @@ void Engine<T>::forward_batch(int b0, int Bc) {
                 switch (mode_) {
                     case ConvMode::Direct: launch_conv_direct<T>(p, in, w, bias, skip, out); break;
                     case ConvMode::Im2col: launch_conv_im2col<T>(p, in, w, bias, skip, out, d_scratch_); break;
+                    case ConvMode::Tiled: launch_conv_tiled<T>(p, in, w, bias, skip, out, d_scratch_); break;
                 }
                 break;
             }
@@ -207,7 +209,7 @@ void Engine<T>::run(int warmup, int iters, TimingResult& tr) {
     CUDA_CHECK(cudaGetDeviceProperties(&prop, 0));
     tr.device = prop.name;
     tr.precision = precision_;
-    tr.conv_mode = (mode_ == ConvMode::Direct) ? "direct" : "im2col";
+    tr.conv_mode = (mode_ == ConvMode::Direct) ? "direct" : (mode_ == ConvMode::Im2col) ? "im2col" : "tiled";
     tr.images = n_images_;
     tr.batch = batch_;
     tr.iters = iters;
