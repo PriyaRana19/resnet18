@@ -1,0 +1,1910 @@
+NVIDIA Tegra Profiler Report 2026@3@2@476-263238834031v0.
+Local (CLI)|{ (@JEC2AMAZ-S633PJ1bè€ñ ÒùIR starter\build\Release\engine.exeZ--packZC:\resnet18\resnet18_packZ--setZdevZ--outZout\profZ--batchZ32b1D:\PhotonUser\Downloads\resnet18\resnet18_project ò
+VisualStudioVersion18.0ò!
+ALLUSERSPROFILEC:\ProgramDataò<
+AppStream_Session_ID$f454eca3-aec7-4110-901f-52b5225ad1daò
+UCRTVersion10.0.26100.0ò5
+AppStream_Resource_NameAu26_GPUCompute_TestFleet1ò
+SESSIONNAMEConsoleò(
+APPDATAD:\PhotonUser\AppData\RoamingòG
+AppStreamDynamicCatalogDatabase$6a07833c-de95-4b6f-8821-8660171d3d90òn
+AppStream_Image_ArnWarn:aws:appstream:us-west-2:690716594153:image/au26_GPUCompute_g4dn-xlarge-finalprojectò
+VCToolsVersion14.51.36231òm
+PSModulePath]C:\Windows\system32\WindowsPowerShell\v1.0\Modules;C:\Program Files\WindowsPowerShell\Modulesò
+__DOTNET_ADD_64BIT1ò%
+WindowsSDKLibVersion10.0.26100.0\ò6
+AppStream_Instance_Typestream.graphics.g4dn.xlargeò 
+AppStream_Resource_Typefleetò3
+CommonProgramW6432C:\Program Files\Common Filesò
+VSCMD_ARG_TGT_ARCHx64ò>
+&AppStream_Session_Reservation_DateTime2026-12-11T23:04:13Zò
+OS
+Windows_NTò2
+AppStream_Stack_NameAu26_GPUCompute_TestStack1ò%
+AppStream_UserNamepriyar19@uw.eduò
+Framework40Versionv4.0òV
+ExtensionSdkDirCC:\Program Files (x86)\Microsoft SDKs\Windows Kits\10\ExtensionSDKsò&
+AppStream_User_Access_Modeuserpoolò
+
+AWS_Region	us-west-2ò
+CommandPromptTypeNativeò3
+CommonProgramFilesC:\Program Files\Common Filesò@
+WindowsSdkBinPath+C:\Program Files (x86)\Windows Kits\10\bin\ò>
+CommonProgramFiles(x86)#C:\Program Files (x86)\Common Filesò
+PROMPT$P$Gòe
+VCToolsInstallDirPC:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\òJ
+PROCESSOR_IDENTIFIER2Intel64 Family 6 Model 85 Stepping 7, GenuineIntelò
+COMPUTERNAMEEC2AMAZ-S633PJ1ò
+USERNAME
+PhotonUserò&
+ComSpecC:\Windows\system32\cmd.exeòE
+	CUDA_PATH8C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.4ò
+PROCESSOR_LEVEL6òK
+CUDA_PATH_V13_48C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.4òO
+	DevEnvDirBC:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\ò4
+
+DriverData&C:\Windows\System32\Drivers\DriverDataò
+PUBLICC:\Users\Publicò7
+FrameworkDir64%C:\Windows\Microsoft.NET\Framework64\ò%
+E starter\build\Release\engine.exeò
+Platformx64ò
+EC2LAUNCH_TELEMETRY1ò
+PROCESSOR_REVISION5507òë
+EXTERNAL_INCLUDEÖC:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include;C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\ATLMFC\include;C:\Program Files\Microsoft Visual Studio\18\Community\VC\Auxiliary\VS\include;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\um;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\shared;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\winrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\cppwinrtò5
+FrameworkDir%C:\Windows\Microsoft.NET\Framework64\ò
+FrameworkVersion
+v4.0.30319ò*
+TEMP"D:\PhotonUser\AppData\Local\Temp\2ò 
+FrameworkVersion64
+v4.0.30319òâ
+INCLUDEÖC:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include;C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\ATLMFC\include;C:\Program Files\Microsoft Visual Studio\18\Community\VC\Auxiliary\VS\include;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\um;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\shared;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\winrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\cppwinrtò 
+ProgramFilesC:\Program Filesò
+	HOMEDRIVED:ò
+HOMEPATH\PhotonUseròÀ
+LIB¸C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\ATLMFC\lib\x64;C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\lib\x64;C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\ucrt\x64;C:\Program Files (x86)\Windows Kits\10\\lib\10.0.26100.0\\um\x64òÜ
+LIBPATHĞC:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\ATLMFC\lib\x64;C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\lib\x64;C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\lib\x86\store\references;C:\Program Files (x86)\Windows Kits\10\UnionMetadata\10.0.26100.0;C:\Program Files (x86)\Windows Kits\10\References\10.0.26100.0;C:\Windows\Microsoft.NET\Framework64\v4.0.30319ò+
+LOCALAPPDATAD:\PhotonUser\AppData\Localò 
+LOGONSERVER\\EC2AMAZ-S633PJ1òS
+NNC:\Program Files\NVIDIA Corporation\Nsight Systems 2026.3.2\target-windows-x64ò
+SystemDriveC:òF
+VSINSTALLDIR6C:\Program Files\Microsoft Visual Studio\18\Community\ò
+NUMBER_OF_PROCESSORS4ò
+PC:\resnet18\resnet18_packò÷
+PathîC:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\bin\HostX64\x64;C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\VC\VCPackages;C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\TestWindow;C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer;C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\bin\Roslyn;C:\Program Files\Microsoft Visual Studio\18\Community\Team Tools\DiagnosticsHub\Collector;C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\Extensions\Microsoft\CodeCoverage.Console;C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\\x64;C:\Program Files (x86)\Windows Kits\10\bin\\x64;C:\Program Files\Microsoft Visual Studio\18\Community\\MSBuild\Current\Bin\amd64;C:\Windows\Microsoft.NET\Framework64\v4.0.30319;C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\;C:\Program Files\Microsoft Visual Studio\18\Community\Common7\Tools\;C:\Program Files\Python313\Scripts\;C:\Program Files\Python313\;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.4\bin\x64;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.4\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Amazon\cfn-bootstrap\;C:\Program Files\Amazon\AWSCLIV2\;C:\Program Files\Amazon\Photon\ConsoleImageBuilder\;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;C:\Program Files\NVIDIA Corporation\Nsight Compute 2026.3.1\;C:\Program Files\Microsoft VS Code\bin;C:\Program Files\Git\cmd;D:\PhotonUser\AppData\Local\Microsoft\WindowsApps;;C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin;C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\Ninja;C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\VC\Linux\bin\ConnectionManagerExe;C:\Program Files\Microsoft Visual Studio\18\Community\VC\vcpkg;C:\Program Files\NVIDIA Corporation\Nsight Systems 2026.3.2\target-windows-x64\nsys.exe;C:\Program Files\NVIDIA Corporation\Nsight Systems 2026.3.2\target-windows-x64òI
+PATHEXT>.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.PY;.PYWò+
+ProgramFiles(x86)C:\Program Files (x86)ò
+PROCESSOR_ARCHITECTUREAMD64ò
+ProgramDataC:\ProgramDataò 
+ProgramW6432C:\Program Filesò
+
+SystemRoot
+C:\Windowsò)
+TMP"D:\PhotonUser\AppData\Local\Temp\2ò=
+UniversalCRTSdkDir'C:\Program Files (x86)\Windows Kits\10\ò
+
+USERDOMAINEC2AMAZ-S633PJ1ò,
+USERDOMAIN_ROAMINGPROFILEEC2AMAZ-S633PJ1ò
+USERPROFILED:\PhotonUseròX
+VCIDEInstallDirEC:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\VC\òI
+VCINSTALLDIR9C:\Program Files\Microsoft Visual Studio\18\Community\VC\òL
+
+VCPKG_ROOT>C:\Program Files\Microsoft Visual Studio\18\Community\VC\vcpkgòe
+VCToolsRedistDirQC:\Program Files\Microsoft Visual Studio\18\Community\VC\Redist\MSVC\14.51.36231\òV
+VS180COMNTOOLSDC:\Program Files\Microsoft Visual Studio\18\Community\Common7\Tools\ò
+VSCMD_ARG_app_platDesktopò
+VSCMD_ARG_HOST_ARCHx64ò
+	VSCMD_VER18.10.3ò
+windir
+C:\Windowsò“
+WindowsLibPath€C:\Program Files (x86)\Windows Kits\10\UnionMetadata\10.0.26100.0;C:\Program Files (x86)\Windows Kits\10\References\10.0.26100.0ò8
+WindowsSdkDir'C:\Program Files (x86)\Windows Kits\10\òP
+WindowsSdkVerBinPath8C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\ò"
+WindowsSDKVersion10.0.26100.0\ò 
+__DOTNET_PREFERRED_BITNESS64òÈ
+__VSCMD_PREINIT_PATH¯C:\Program Files\Python313\Scripts\;C:\Program Files\Python313\;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.4\bin\x64;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.4\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Amazon\cfn-bootstrap\;C:\Program Files\Amazon\AWSCLIV2\;C:\Program Files\Amazon\Photon\ConsoleImageBuilder\;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;C:\Program Files\NVIDIA Corporation\Nsight Compute 2026.3.1\;C:\Program Files\Microsoft VS Code\bin;C:\Program Files\Git\cmd;D:\PhotonUser\AppData\Local\Microsoft\WindowsApps;ò
+
+LD_PRELOAD{}ò 
+IS_PROCESS_PROFILED_BY_NSYS1€×ã’ï5
+glClearBufferfi
+glBlitFramebuffer
+glDrawElementsIndirect
+glComputeStreamNV
+*glMultiDrawElementsIndirectBindlessCountNV
+glCallCommandListNV
+glBlitFramebufferEXT
+glFenceSyncStreamNV
+glBlitFramebufferNV
+glClearBufferData
+glBlitNamedFramebuffer
+glDrawBuffersATI
+glCopyMultiTexImage2DEXT
+glClear
+glFramebufferTexture3DEXT
+glClearAccum
+glClearBufferfv
+glClearBufferiv
+glDrawElementsInstancedARB
+glClearBufferSubData
+glCoverFillPathNV
+glClearBufferuiv
+glClearColor
+glClearColorIiEXT
+glClearColorIuiEXT
+glDrawCommandsAddressNV
+glDrawTexfvOES
+glClearColorx
+glClearDepth
+glReadnPixelsKHR
+glClearDepthdNV
+glClearDepthf
+glFenceSync
+glClearTexImageEXT
+glGetQueryIndexediv
+glClearDepthx
+glXImportContextEXT
+glClearIndex
+eglCreateContext
+glDrawArraysInstancedARB
+glCoverStrokePathNV
+glQueryCounter
+glClearNamedBufferData
+glQueryCounterEXT
+glClearNamedBufferDataEXT
+$glDrawArraysInstancedBaseInstanceEXT
+glCopyConvolutionFilter1D
+glClearNamedBufferSubData
+glDrawArraysInstancedNV
+-glDrawElementsInstancedBaseVertexBaseInstance
+glDrawArraysInstanced
+glClearNamedBufferSubDataEXT
+glClearNamedFramebufferfi
+glDrawBuffers
+glClearTexSubImage
+glPopDebugGroup
+ glListDrawCommandsStatesClientNV
+glClearNamedFramebufferfv
+glClearNamedFramebufferiv
+glClearNamedFramebufferuiv
+glClearStencil
+ glMultiDrawElementsIndirectCount
+glDrawElements
+glClearTexImage
+glClearTexSubImageEXT
+glCopyTextureSubImage1DEXT
+glClientWaitSync
+glDispatchComputeIndirect
+glPushDebugGroup
+glGenerateTextureMipmap
+glCopyPathNV
+glDispatchComputeGroupSizeARB
+glCoverFillPathInstancedNV
+glDrawMeshTasksIndirectNV
+glCoverStrokePathInstancedNV
+!glDrawArraysInstancedBaseInstance
+glDispatchCompute
+glDrawBuffer
+glDrawArrays
+glCopyBufferSubDataNV
+glDrawArraysEXT
+glDrawArraysIndirect
+0glDrawElementsInstancedBaseVertexBaseInstanceEXT
+glDrawArraysInstancedEXT
+(glMultiDrawArraysIndirectBindlessCountNV
+glDrawCommandsNV
+glDrawBuffersARB
+glFramebufferTexture3D
+glDrawBuffersNV
+glMultiDrawArraysIndirectEXT
+glDrawCommandsStatesAddressNV
+glMultiDrawElements
+glDrawCommandsStatesNV
+glMapBuffer
+glDrawElementsBaseVertex
+glCopyTexSubImage2D
+glReadnPixels
+glDrawElementsBaseVertexEXT
+glMapBufferOES
+glDrawElementsBaseVertexOES
+glPopDebugGroupKHR
+glDrawElementsInstanced
+#glDrawElementsInstancedBaseInstance
+&glDrawElementsInstancedBaseInstanceEXT
+!glDrawElementsInstancedBaseVertex
+$glDrawElementsInstancedBaseVertexEXT
+$glDrawElementsInstancedBaseVertexOES
+glDrawElementsInstancedEXT
+glDrawElementsInstancedNV
+glDrawMeshTasksNV
+glDrawPixels
+glDrawRangeElements
+glPushDebugGroupKHR
+glDrawRangeElementsBaseVertex
+ glDrawRangeElementsBaseVertexEXT
+glCopyTextureSubImage1D
+ glDrawRangeElementsBaseVertexOES
+glMultiDrawArrays
+glDrawRangeElementsEXT
+glDrawTexfOES
+wglDrawBufferRegion
+glDrawTexiOES
+glDrawTexivOES
+glDrawTexsOES
+glDrawTexsvOES
+glDrawTextureNV
+glDrawTexxOES
+glDrawTexxvOES
+glDrawTransformFeedback
+glDrawTransformFeedbackEXT
+ glDrawTransformFeedbackInstanced
+#glMultiDrawMeshTasksIndirectCountNV
+#glDrawTransformFeedbackInstancedEXT
+glDrawTransformFeedbackNV
+glDrawTransformFeedbackStream
+&glDrawTransformFeedbackStreamInstanced
+glPushDebugGroupOES
+glFinish
+glFinishFenceNV
+glFlush
+glFramebufferDrawBufferEXT
+glXMakeCurrent
+glFramebufferTextureOES
+glFramebufferDrawBuffersEXT
+glGenerateMipmap
+glGenerateMipmapEXT
+glGenerateMipmapOES
+glGenerateMultiTexMipmapEXT
+glGenerateTextureMipmapEXT
+glGetQueryObjecti64v
+glGetQueryObjecti64vEXT
+glGetQueryObjectiv
+glGetQueryObjectivARB
+glGetQueryObjectui64v
+glStencilFillPathNV
+glGetQueryObjectui64vEXT
+glMultiDrawArraysIndirectAMD
+glGetQueryObjectui64vNV
+glGetQueryObjectuiv
+glStencilStrokePathInstancedNV
+glGetQueryObjectuivARB
+glGetQueryObjectuivEXT
+glFramebufferTextureLayer
+glFramebufferTexture1D
+
+glIsPathNV
+glIsPointInFillPathNV
+glIsPointInStrokePathNV
+glMulticastBlitFramebufferNV
+glMulticastWaitSyncNV
+glMultiDrawArraysEXT
+glMultiDrawArraysIndirect
+#glMultiDrawArraysIndirectBindlessNV
+glMultiDrawArraysIndirectCount
+!glMultiDrawArraysIndirectCountARB
+glMultiDrawElementsBaseVertex
+glMultiDrawElementsEXT
+glMultiDrawElementsIndirect
+glXSwapBuffers
+glMapNamedBufferRange
+glMultiDrawElementsIndirectAMD
+%glMultiDrawElementsIndirectBindlessNV
+glXMakeContextCurrent
+glGetQueryBufferObjectiv
+#glMultiDrawElementsIndirectCountARB
+glMultiDrawElementsIndirectEXT
+glFramebufferTextureFaceEXT
+glMultiDrawMeshTasksIndirectNV
+glNamedFramebufferDrawBuffer
+glNamedFramebufferDrawBuffers
+glPointAlongPathNV
+glQueryCounterNV
+glReadnPixelsARB
+glReadnPixelsEXT
+glReadPixels
+glSignalSemaphoreEXT
+glStencilFillPathInstancedNV
+glStencilStrokePathNV
+%glStencilThenCoverFillPathInstancedNV
+glStencilThenCoverFillPathNV
+'glStencilThenCoverStrokePathInstancedNV
+glStencilThenCoverStrokePathNV
+glTransformPathNV
+glWaitSemaphoreEXT
+
+glWaitSync
+glPopDebugGroupOES
+glWaitSyncStreamNV
+SwapBuffers
+wglCreateContext
+wglCreateContextAttribsARB
+wglCreateLayerContext
+wglSwapBuffers
+glBindFramebuffer
+glBindFramebufferEXT
+glBindFramebufferOES
+glCopyBufferSubData
+glCopyColorSubTable
+glCopyColorTable
+glCopyConvolutionFilter2D
+glCopyImageSubData
+glCopyImageSubDataEXT
+glCopyImageSubDataNV
+glCopyImageSubDataOES
+glCopyMultiTexSubImage1DEXT
+eglSwapBuffers
+glCopyMultiTexSubImage2DEXT
+glGetQueryivARB
+glDebugMessageInsertKHR
+glCopyMultiTexSubImage3DEXT
+glCopyNamedBufferSubData
+glCopyPixels
+glCopyTexImage1D
+glCopyTexSubImage3DEXT
+glCopyTexImage2D
+glCopyTexSubImage1D
+glCopyTexSubImage3D
+glCopyTexSubImage3DNV
+glCopyTextureImage1DEXT
+glFramebufferTextureFaceARB
+glCopyTextureImage2DEXT
+glCopyTextureSubImage2D
+eglMakeCurrent
+glCopyTextureSubImage2DEXT
+glCopyTextureSubImage3D
+glXCreateContext
+glCopyTextureSubImage3DEXT
+glDebugMessageInsert
+glDebugMessageInsertARB
+glDebugMessageInsertOES
+glFramebufferRenderbuffer
+glFramebufferRenderbufferEXT
+glFramebufferRenderbufferOES
+glFramebufferTexture
+wglMakeCurrent
+glFramebufferTextureLayerEXT
+glFramebufferTexture1DEXT
+glFramebufferTexture2D
+glFramebufferTexture2DEXT
+glXDestroyContext
+glFramebufferTexture2DOES
+glFramebufferTextureARB
+glFramebufferTextureEXT
+glFramebufferTextureLayerARB
+glFramebufferTextureLayerNV
+glGetBufferSubData
+glGetBufferSubDataARB
+glGetQueryBufferObjecti64v
+glGetQueryBufferObjectui64v
+glGetQueryBufferObjectuiv
+glGetQueryiv
+glGetQueryivEXT
+glMapBufferARB
+glMapBufferRange
+glMapBufferRangeEXT
+glXCreateNewContext
+glMapNamedBuffer
+glMapNamedBufferEXT
+glMapNamedBufferRangeEXT
+glMemoryBarrier
+glMemoryBarrierByRegion
+glMemoryBarrierEXT
+glMemoryBarrierStreamNV
+glMulticastCopyBufferSubDataNV
+glMulticastCopyImageSubDataNV
+glXCreateContextAttribsARB
+glXCreateContextWithConfigSGIX
+glXFreeContextEXT
+wglDeleteContext
+wglMakeContextCurrentARB
+wglMakeContextCurrentEXT
+eglDestroyContext
+eglSwapBuffersWithDamageKHR¸à š ê$9c21218c-8833-48ad-9084-b2b4ccd77238ò ‚ â   ( 8 J RX ` QDTEXT00ƒ’
+ò
+Local (CLI)Ú
+4
+2500
+
+x86_64
+Œ‡{"items":[{"cpuid":0,"pmuarch":"X64 Intel(R) Xeon(R) Platinum 8259CL CPU @ 2.50GHz","maxfreqhz":2500000000,"EfficiencyClass":0,"SchedulingClass":0,"EfficiencyType":"P"},{"cpuid":1,"pmuarch":"X64 Intel(R) Xeon(R) Platinum 8259CL CPU @ 2.50GHz","maxfreqhz":2500000000,"EfficiencyClass":0,"SchedulingClass":0,"EfficiencyType":"P"},{"cpuid":2,"pmuarch":"X64 Intel(R) Xeon(R) Platinum 8259CL CPU @ 2.50GHz","maxfreqhz":2500000000,"EfficiencyClass":0,"SchedulingClass":0,"EfficiencyType":"P"},{"cpuid":3,"pmuarch":"X64 Intel(R) Xeon(R) Platinum 8259CL CPU @ 2.50GHz","maxfreqhz":2500000000,"EfficiencyClass":0,"SchedulingClass":0,"EfficiencyType":"P"}]}
+™0
+Ë0
+
+Í59636
+ú1
+ÙWindows
+İWindows 10.0.20348
+
+ã13020
+ëEC2AMAZ-S633PJ1
+½1
+¾1
+Á0
+)Ñ$EC2F193D-AA4C-40F5-54D6-F88951C9FE03
+©1
+¬1
+­1
+¶1
+Æ1
+Ç1
+È1
+Ê0
+Í1
+Ğ1
+Ñ1
+Ó1
+İ1
+ò6.2.20348.5139.
+û
+ 
+ş 
+€0
+³­
+æ Tesla T40000:00:1e.0 *$670c34d8-51bd-ba67-1c0f-bd4f487575390–¿:TU104H P€€€X€€ğÿ;`€ ´ª¨	h€ó•öp(x ˜   ¨¡°¸€€ÀÈ€€Ğ€€Ø€€à€€è€€ğ ø€ ˆ€˜€ €¨@°ÿÿÿÿ¸ÿÿÀÿÿÈĞØàè ø ‚Turingˆ 
+NVIDIA Tesla T4 0éÊq
+'Microsoft Basic Render Driver 0¡¾
+„0
+ˆ0
+‹1
+Œ0
+ 
+ 
+‘1
+’0
+•0
+–1
+˜0
+™ 
+› 
+ËœÅ
+Â
+nvml_pluginCollect NVML metricsVCollects power and temperature metrics using the NVIDIA Management Library (NVML)
+ API"ÂOptions:
+  -i | --interval  Sampling interval in milliseconds (default: 100)
+  -g | --gpu-devices  GPUs to be sampled. Available options are: all, cuda-visible, or a comma-separated
+                      list of GPU IDs (e.g., 0,1,3) (default: cuda-visible)
+
+The power usage is collected in Watts using the `nvmlDeviceGetFieldValues` API
+function.
+The GPU temperature is collected in degrees Celsius with the
+`nvmlDeviceGetTemperature` API function.
+(€€€€€€@‡
+Local (CLI)|{ (@JEC2AMAZ-S633PJ1bè€ñ ÒùIR starter\build\Release\engine.exeZ--packZC:\resnet18\resnet18_packZ--setZdevZ--outZout\profZ--batchZ32b1D:\PhotonUser\Downloads\resnet18\resnet18_project ò
+VisualStudioVersion18.0ò!
+ALLUSERSPROFILEC:\ProgramDataò<
+AppStream_Session_ID$f454eca3-aec7-4110-901f-52b5225ad1daò
+UCRTVersion10.0.26100.0ò5
+AppStream_Resource_NameAu26_GPUCompute_TestFleet1ò
+SESSIONNAMEConsoleò(
+APPDATAD:\PhotonUser\AppData\RoamingòG
+AppStreamDynamicCatalogDatabase$6a07833c-de95-4b6f-8821-8660171d3d90òn
+AppStream_Image_ArnWarn:aws:appstream:us-west-2:690716594153:image/au26_GPUCompute_g4dn-xlarge-finalprojectò
+VCToolsVersion14.51.36231òm
+PSModulePath]C:\Windows\system32\WindowsPowerShell\v1.0\Modules;C:\Program Files\WindowsPowerShell\Modulesò
+__DOTNET_ADD_64BIT1ò%
+WindowsSDKLibVersion10.0.26100.0\ò6
+AppStream_Instance_Typestream.graphics.g4dn.xlargeò 
+AppStream_Resource_Typefleetò3
+CommonProgramW6432C:\Program Files\Common Filesò
+VSCMD_ARG_TGT_ARCHx64ò>
+&AppStream_Session_Reservation_DateTime2026-12-11T23:04:13Zò
+OS
+Windows_NTò2
+AppStream_Stack_NameAu26_GPUCompute_TestStack1ò%
+AppStream_UserNamepriyar19@uw.eduò
+Framework40Versionv4.0òV
+ExtensionSdkDirCC:\Program Files (x86)\Microsoft SDKs\Windows Kits\10\ExtensionSDKsò&
+AppStream_User_Access_Modeuserpoolò
+
+AWS_Region	us-west-2ò
+CommandPromptTypeNativeò3
+CommonProgramFilesC:\Program Files\Common Filesò@
+WindowsSdkBinPath+C:\Program Files (x86)\Windows Kits\10\bin\ò>
+CommonProgramFiles(x86)#C:\Program Files (x86)\Common Filesò
+PROMPT$P$Gòe
+VCToolsInstallDirPC:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\òJ
+PROCESSOR_IDENTIFIER2Intel64 Family 6 Model 85 Stepping 7, GenuineIntelò
+COMPUTERNAMEEC2AMAZ-S633PJ1ò
+USERNAME
+PhotonUserò&
+ComSpecC:\Windows\system32\cmd.exeòE
+	CUDA_PATH8C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.4ò
+PROCESSOR_LEVEL6òK
+CUDA_PATH_V13_48C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.4òO
+	DevEnvDirBC:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\ò4
+
+DriverData&C:\Windows\System32\Drivers\DriverDataò
+PUBLICC:\Users\Publicò7
+FrameworkDir64%C:\Windows\Microsoft.NET\Framework64\ò%
+E starter\build\Release\engine.exeò
+Platformx64ò
+EC2LAUNCH_TELEMETRY1ò
+PROCESSOR_REVISION5507òë
+EXTERNAL_INCLUDEÖC:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include;C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\ATLMFC\include;C:\Program Files\Microsoft Visual Studio\18\Community\VC\Auxiliary\VS\include;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\um;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\shared;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\winrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\cppwinrtò5
+FrameworkDir%C:\Windows\Microsoft.NET\Framework64\ò
+FrameworkVersion
+v4.0.30319ò*
+TEMP"D:\PhotonUser\AppData\Local\Temp\2ò 
+FrameworkVersion64
+v4.0.30319òâ
+INCLUDEÖC:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include;C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\ATLMFC\include;C:\Program Files\Microsoft Visual Studio\18\Community\VC\Auxiliary\VS\include;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\um;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\shared;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\winrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\cppwinrtò 
+ProgramFilesC:\Program Filesò
+	HOMEDRIVED:ò
+HOMEPATH\PhotonUseròÀ
+LIB¸C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\ATLMFC\lib\x64;C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\lib\x64;C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\ucrt\x64;C:\Program Files (x86)\Windows Kits\10\\lib\10.0.26100.0\\um\x64òÜ
+LIBPATHĞC:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\ATLMFC\lib\x64;C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\lib\x64;C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\lib\x86\store\references;C:\Program Files (x86)\Windows Kits\10\UnionMetadata\10.0.26100.0;C:\Program Files (x86)\Windows Kits\10\References\10.0.26100.0;C:\Windows\Microsoft.NET\Framework64\v4.0.30319ò+
+LOCALAPPDATAD:\PhotonUser\AppData\Localò 
+LOGONSERVER\\EC2AMAZ-S633PJ1òS
+NNC:\Program Files\NVIDIA Corporation\Nsight Systems 2026.3.2\target-windows-x64ò
+SystemDriveC:òF
+VSINSTALLDIR6C:\Program Files\Microsoft Visual Studio\18\Community\ò
+NUMBER_OF_PROCESSORS4ò
+PC:\resnet18\resnet18_packò÷
+PathîC:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\bin\HostX64\x64;C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\VC\VCPackages;C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\TestWindow;C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer;C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\bin\Roslyn;C:\Program Files\Microsoft Visual Studio\18\Community\Team Tools\DiagnosticsHub\Collector;C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\Extensions\Microsoft\CodeCoverage.Console;C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\\x64;C:\Program Files (x86)\Windows Kits\10\bin\\x64;C:\Program Files\Microsoft Visual Studio\18\Community\\MSBuild\Current\Bin\amd64;C:\Windows\Microsoft.NET\Framework64\v4.0.30319;C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\;C:\Program Files\Microsoft Visual Studio\18\Community\Common7\Tools\;C:\Program Files\Python313\Scripts\;C:\Program Files\Python313\;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.4\bin\x64;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.4\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Amazon\cfn-bootstrap\;C:\Program Files\Amazon\AWSCLIV2\;C:\Program Files\Amazon\Photon\ConsoleImageBuilder\;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;C:\Program Files\NVIDIA Corporation\Nsight Compute 2026.3.1\;C:\Program Files\Microsoft VS Code\bin;C:\Program Files\Git\cmd;D:\PhotonUser\AppData\Local\Microsoft\WindowsApps;;C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin;C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\Ninja;C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\VC\Linux\bin\ConnectionManagerExe;C:\Program Files\Microsoft Visual Studio\18\Community\VC\vcpkg;C:\Program Files\NVIDIA Corporation\Nsight Systems 2026.3.2\target-windows-x64\nsys.exe;C:\Program Files\NVIDIA Corporation\Nsight Systems 2026.3.2\target-windows-x64òI
+PATHEXT>.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.PY;.PYWò+
+ProgramFiles(x86)C:\Program Files (x86)ò
+PROCESSOR_ARCHITECTUREAMD64ò
+ProgramDataC:\ProgramDataò 
+ProgramW6432C:\Program Filesò
+
+SystemRoot
+C:\Windowsò)
+TMP"D:\PhotonUser\AppData\Local\Temp\2ò=
+UniversalCRTSdkDir'C:\Program Files (x86)\Windows Kits\10\ò
+
+USERDOMAINEC2AMAZ-S633PJ1ò,
+USERDOMAIN_ROAMINGPROFILEEC2AMAZ-S633PJ1ò
+USERPROFILED:\PhotonUseròX
+VCIDEInstallDirEC:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\VC\òI
+VCINSTALLDIR9C:\Program Files\Microsoft Visual Studio\18\Community\VC\òL
+
+VCPKG_ROOT>C:\Program Files\Microsoft Visual Studio\18\Community\VC\vcpkgòe
+VCToolsRedistDirQC:\Program Files\Microsoft Visual Studio\18\Community\VC\Redist\MSVC\14.51.36231\òV
+VS180COMNTOOLSDC:\Program Files\Microsoft Visual Studio\18\Community\Common7\Tools\ò
+VSCMD_ARG_app_platDesktopò
+VSCMD_ARG_HOST_ARCHx64ò
+	VSCMD_VER18.10.3ò
+windir
+C:\Windowsò“
+WindowsLibPath€C:\Program Files (x86)\Windows Kits\10\UnionMetadata\10.0.26100.0;C:\Program Files (x86)\Windows Kits\10\References\10.0.26100.0ò8
+WindowsSdkDir'C:\Program Files (x86)\Windows Kits\10\òP
+WindowsSdkVerBinPath8C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\ò"
+WindowsSDKVersion10.0.26100.0\ò 
+__DOTNET_PREFERRED_BITNESS64òÈ
+__VSCMD_PREINIT_PATH¯C:\Program Files\Python313\Scripts\;C:\Program Files\Python313\;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.4\bin\x64;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.4\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Amazon\cfn-bootstrap\;C:\Program Files\Amazon\AWSCLIV2\;C:\Program Files\Amazon\Photon\ConsoleImageBuilder\;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;C:\Program Files\NVIDIA Corporation\Nsight Compute 2026.3.1\;C:\Program Files\Microsoft VS Code\bin;C:\Program Files\Git\cmd;D:\PhotonUser\AppData\Local\Microsoft\WindowsApps;ò
+
+LD_PRELOAD{}ò 
+IS_PROCESS_PROFILED_BY_NSYS1€×ã’ï5
+glClearBufferfi
+glBlitFramebuffer
+glDrawElementsIndirect
+glComputeStreamNV
+*glMultiDrawElementsIndirectBindlessCountNV
+glCallCommandListNV
+glBlitFramebufferEXT
+glFenceSyncStreamNV
+glBlitFramebufferNV
+glClearBufferData
+glBlitNamedFramebuffer
+glDrawBuffersATI
+glCopyMultiTexImage2DEXT
+glClear
+glFramebufferTexture3DEXT
+glClearAccum
+glClearBufferfv
+glClearBufferiv
+glDrawElementsInstancedARB
+glClearBufferSubData
+glCoverFillPathNV
+glClearBufferuiv
+glClearColor
+glClearColorIiEXT
+glClearColorIuiEXT
+glDrawCommandsAddressNV
+glDrawTexfvOES
+glClearColorx
+glClearDepth
+glReadnPixelsKHR
+glClearDepthdNV
+glClearDepthf
+glFenceSync
+glClearTexImageEXT
+glGetQueryIndexediv
+glClearDepthx
+glXImportContextEXT
+glClearIndex
+eglCreateContext
+glDrawArraysInstancedARB
+glCoverStrokePathNV
+glQueryCounter
+glClearNamedBufferData
+glQueryCounterEXT
+glClearNamedBufferDataEXT
+$glDrawArraysInstancedBaseInstanceEXT
+glCopyConvolutionFilter1D
+glClearNamedBufferSubData
+glDrawArraysInstancedNV
+-glDrawElementsInstancedBaseVertexBaseInstance
+glDrawArraysInstanced
+glClearNamedBufferSubDataEXT
+glClearNamedFramebufferfi
+glDrawBuffers
+glClearTexSubImage
+glPopDebugGroup
+ glListDrawCommandsStatesClientNV
+glClearNamedFramebufferfv
+glClearNamedFramebufferiv
+glClearNamedFramebufferuiv
+glClearStencil
+ glMultiDrawElementsIndirectCount
+glDrawElements
+glClearTexImage
+glClearTexSubImageEXT
+glCopyTextureSubImage1DEXT
+glClientWaitSync
+glDispatchComputeIndirect
+glPushDebugGroup
+glGenerateTextureMipmap
+glCopyPathNV
+glDispatchComputeGroupSizeARB
+glCoverFillPathInstancedNV
+glDrawMeshTasksIndirectNV
+glCoverStrokePathInstancedNV
+!glDrawArraysInstancedBaseInstance
+glDispatchCompute
+glDrawBuffer
+glDrawArrays
+glCopyBufferSubDataNV
+glDrawArraysEXT
+glDrawArraysIndirect
+0glDrawElementsInstancedBaseVertexBaseInstanceEXT
+glDrawArraysInstancedEXT
+(glMultiDrawArraysIndirectBindlessCountNV
+glDrawCommandsNV
+glDrawBuffersARB
+glFramebufferTexture3D
+glDrawBuffersNV
+glMultiDrawArraysIndirectEXT
+glDrawCommandsStatesAddressNV
+glMultiDrawElements
+glDrawCommandsStatesNV
+glMapBuffer
+glDrawElementsBaseVertex
+glCopyTexSubImage2D
+glReadnPixels
+glDrawElementsBaseVertexEXT
+glMapBufferOES
+glDrawElementsBaseVertexOES
+glPopDebugGroupKHR
+glDrawElementsInstanced
+#glDrawElementsInstancedBaseInstance
+&glDrawElementsInstancedBaseInstanceEXT
+!glDrawElementsInstancedBaseVertex
+$glDrawElementsInstancedBaseVertexEXT
+$glDrawElementsInstancedBaseVertexOES
+glDrawElementsInstancedEXT
+glDrawElementsInstancedNV
+glDrawMeshTasksNV
+glDrawPixels
+glDrawRangeElements
+glPushDebugGroupKHR
+glDrawRangeElementsBaseVertex
+ glDrawRangeElementsBaseVertexEXT
+glCopyTextureSubImage1D
+ glDrawRangeElementsBaseVertexOES
+glMultiDrawArrays
+glDrawRangeElementsEXT
+glDrawTexfOES
+wglDrawBufferRegion
+glDrawTexiOES
+glDrawTexivOES
+glDrawTexsOES
+glDrawTexsvOES
+glDrawTextureNV
+glDrawTexxOES
+glDrawTexxvOES
+glDrawTransformFeedback
+glDrawTransformFeedbackEXT
+ glDrawTransformFeedbackInstanced
+#glMultiDrawMeshTasksIndirectCountNV
+#glDrawTransformFeedbackInstancedEXT
+glDrawTransformFeedbackNV
+glDrawTransformFeedbackStream
+&glDrawTransformFeedbackStreamInstanced
+glPushDebugGroupOES
+glFinish
+glFinishFenceNV
+glFlush
+glFramebufferDrawBufferEXT
+glXMakeCurrent
+glFramebufferTextureOES
+glFramebufferDrawBuffersEXT
+glGenerateMipmap
+glGenerateMipmapEXT
+glGenerateMipmapOES
+glGenerateMultiTexMipmapEXT
+glGenerateTextureMipmapEXT
+glGetQueryObjecti64v
+glGetQueryObjecti64vEXT
+glGetQueryObjectiv
+glGetQueryObjectivARB
+glGetQueryObjectui64v
+glStencilFillPathNV
+glGetQueryObjectui64vEXT
+glMultiDrawArraysIndirectAMD
+glGetQueryObjectui64vNV
+glGetQueryObjectuiv
+glStencilStrokePathInstancedNV
+glGetQueryObjectuivARB
+glGetQueryObjectuivEXT
+glFramebufferTextureLayer
+glFramebufferTexture1D
+
+glIsPathNV
+glIsPointInFillPathNV
+glIsPointInStrokePathNV
+glMulticastBlitFramebufferNV
+glMulticastWaitSyncNV
+glMultiDrawArraysEXT
+glMultiDrawArraysIndirect
+#glMultiDrawArraysIndirectBindlessNV
+glMultiDrawArraysIndirectCount
+!glMultiDrawArraysIndirectCountARB
+glMultiDrawElementsBaseVertex
+glMultiDrawElementsEXT
+glMultiDrawElementsIndirect
+glXSwapBuffers
+glMapNamedBufferRange
+glMultiDrawElementsIndirectAMD
+%glMultiDrawElementsIndirectBindlessNV
+glXMakeContextCurrent
+glGetQueryBufferObjectiv
+#glMultiDrawElementsIndirectCountARB
+glMultiDrawElementsIndirectEXT
+glFramebufferTextureFaceEXT
+glMultiDrawMeshTasksIndirectNV
+glNamedFramebufferDrawBuffer
+glNamedFramebufferDrawBuffers
+glPointAlongPathNV
+glQueryCounterNV
+glReadnPixelsARB
+glReadnPixelsEXT
+glReadPixels
+glSignalSemaphoreEXT
+glStencilFillPathInstancedNV
+glStencilStrokePathNV
+%glStencilThenCoverFillPathInstancedNV
+glStencilThenCoverFillPathNV
+'glStencilThenCoverStrokePathInstancedNV
+glStencilThenCoverStrokePathNV
+glTransformPathNV
+glWaitSemaphoreEXT
+
+glWaitSync
+glPopDebugGroupOES
+glWaitSyncStreamNV
+SwapBuffers
+wglCreateContext
+wglCreateContextAttribsARB
+wglCreateLayerContext
+wglSwapBuffers
+glBindFramebuffer
+glBindFramebufferEXT
+glBindFramebufferOES
+glCopyBufferSubData
+glCopyColorSubTable
+glCopyColorTable
+glCopyConvolutionFilter2D
+glCopyImageSubData
+glCopyImageSubDataEXT
+glCopyImageSubDataNV
+glCopyImageSubDataOES
+glCopyMultiTexSubImage1DEXT
+eglSwapBuffers
+glCopyMultiTexSubImage2DEXT
+glGetQueryivARB
+glDebugMessageInsertKHR
+glCopyMultiTexSubImage3DEXT
+glCopyNamedBufferSubData
+glCopyPixels
+glCopyTexImage1D
+glCopyTexSubImage3DEXT
+glCopyTexImage2D
+glCopyTexSubImage1D
+glCopyTexSubImage3D
+glCopyTexSubImage3DNV
+glCopyTextureImage1DEXT
+glFramebufferTextureFaceARB
+glCopyTextureImage2DEXT
+glCopyTextureSubImage2D
+eglMakeCurrent
+glCopyTextureSubImage2DEXT
+glCopyTextureSubImage3D
+glXCreateContext
+glCopyTextureSubImage3DEXT
+glDebugMessageInsert
+glDebugMessageInsertARB
+glDebugMessageInsertOES
+glFramebufferRenderbuffer
+glFramebufferRenderbufferEXT
+glFramebufferRenderbufferOES
+glFramebufferTexture
+wglMakeCurrent
+glFramebufferTextureLayerEXT
+glFramebufferTexture1DEXT
+glFramebufferTexture2D
+glFramebufferTexture2DEXT
+glXDestroyContext
+glFramebufferTexture2DOES
+glFramebufferTextureARB
+glFramebufferTextureEXT
+glFramebufferTextureLayerARB
+glFramebufferTextureLayerNV
+glGetBufferSubData
+glGetBufferSubDataARB
+glGetQueryBufferObjecti64v
+glGetQueryBufferObjectui64v
+glGetQueryBufferObjectuiv
+glGetQueryiv
+glGetQueryivEXT
+glMapBufferARB
+glMapBufferRange
+glMapBufferRangeEXT
+glXCreateNewContext
+glMapNamedBuffer
+glMapNamedBufferEXT
+glMapNamedBufferRangeEXT
+glMemoryBarrier
+glMemoryBarrierByRegion
+glMemoryBarrierEXT
+glMemoryBarrierStreamNV
+glMulticastCopyBufferSubDataNV
+glMulticastCopyImageSubDataNV
+glXCreateContextAttribsARB
+glXCreateContextWithConfigSGIX
+glXFreeContextEXT
+wglDeleteContext
+wglMakeContextCurrentARB
+wglMakeContextCurrentEXT
+eglDestroyContext
+eglSwapBuffersWithDamageKHR¸à š ê$9c21218c-8833-48ad-9084-b2b4ccd77238ò ‚ â   ( 8 J RX ` x ˆŠü›¡à´ÿÖ‡¢˜–Ûœ‡¢Ò PÒ1PÒ PÒ P ÒDlaKmdTracePÒ PÒ2PÒ 1PÚ
+X€€€€€€@’ ¤Ì
+d(Jlz4P`j€€€€€@j€€€€ €@j5€€€€°€@"'
+EventProvider2mm_"MM_( 2NvMediaj€€€€À€@j€€€€Ğ€@j€€€€à€@j€€€€ğ€@r„€€€€°€@)	 *
+uint32_t%xEngine class ID@&
+*
+uint32_t%uSyncpoint ID@7*-
+uint32_t%uThreshold for task completion@*
+uint32_t%uPID@*
+uint32_t%uTID@*.
+,Marks that the task is submitted to hardwarex ¿Öé½ó!æ½
+41ò/
+ "Profiling has started.(€ ñş
+E1ò@
+	Ì„ı9 ñ"'Process 88 was launched by the pX ñer(€€€À…€@
+R1òM
+	ÈÓ˜^€ ô"4No NVTX events collected. DoesK j 1use, ?T ÆV1òQ
+	¤‘™T ¯8No OpenGLV . X ó %ĞÅX ı"'Number of CUDA] q: 	1291=ó µc1ò^
+	ÜÚG ó"EOS runtime libraries0ôing might have not been˜¦ correctlye ·r1òm
+	Ìğe OTNo h h<  áQ1òL
+
+·”å„ó"2Common injectionà ø	y initialized successfulÇ Ñ!/âÙ”ï ” 08@ hBåI1òD
+
+€¾•ïv *¾v n ò ¦1ò 
+
+åíÂŒ×ò"…Buffers holdingëòtrace data will be flushed on CudaHñerStop() call. See --* „-on-cudaöstop to control this behaviorŞ”© –
+
+ÊÊØª© ÔtLoaded CUPTIhñ: C:\Program Files\NVIDIA Corporation\Nsbõ$Systems 2026.3.2\target-windows-x64\cupti64_134.dlly!f
+©Ó›¬• Q&EnabM1ófor device graph&G ÖG1òB
+
+ÏÕÂG (_FĞåY1òT
+
+Ä®°l:²4PTI³bproduc²C321,FbûO: 20‚(üà] t¦ ñhardware tracing is·rsupport!İspñ. A legacy (soft< Ñinstrumented)J eUr instea™
+ò ?ûïÏò 4ò 
+‹aÿ‹ßl g 0	8M‹Ò81ò3
+
+ĞªƒÈpNBoppeµ  òş
+&0â!´Üéšãäêš °(X08"@ h°„à ( ÔİÕóš´Ûóšo( #( õ'0â"ĞÃâ­ Àì­œQ 1) Õ´îì­¬õì­) 2) Õ¢Çí­“æí­) 3) ÕÙ±Œ®µõ‘®¡) {  Õ‘ü‘®÷ÿ‘®¢) {  Õñ—’®Ñ™’®£) {  Õä”¦®ä¬®¦) {  ÕÏê¬®¥î¬®§) {  Õ¸ş¬®•€­®¨™{  ß˜¯ÜÁÊ¹ÜÁ«) 	ßŸ«İÁ­İÁ®) 	ßàêİÁ“ìİÁ±) 	ß¢ÃŞÁÑÄŞÁ´) 	ß±úŞÁëûŞÁ·) 	ß·¬ßÁİ­ßÁº) 	ßıãßÁ°åßÁ½) 	ß—“àÁÇ”àÁÀ) 	ß†¿àÁ·ÀàÁÃ) 	ß¸ÍâÁ£ÏâÁÆ) 	ßğãÁŸ’ãÁÉ) 	ß÷ÁãÁ¨ÃãÁÌ) 	ß¨òãÁ×óãÁÏ) 	ß¯¥äÁà¦äÁÒ) 	ß»ÕæÁ‹×æÁÕ) 	ß³çÁ çÁØ) 	ßÏ×çÁ‡ÙçÁÛ) 	ß‡‹èÁ¸ŒèÁŞ) 	ß¬¿èÁÛÀèÁá) 	ÕˆéÁû‡éÁä) ] ÕéÁÀéÁå) ] Õ¡”ìÁôãôÁè) Ø Õ˜îôÁ±ñôÁé) {  ÕÅşôÁ”€õÁê) {  ÕºãÚšãÚí) R  Õé¿ãÚ“ÄãÚî) R  ßÃæÚø”æÚñ) 	ß˜åæÚ¨çæÚô) 	ßá´çÚò·çÚ÷) 	ßû–èÚú˜èÚú) 	ßÍéèÚßëèÚı) 	ï®¾ëÚ™ÀëÚ€ ß·ıëÚŞşëÚƒ) 	ß™¯ìÚÃ°ìÚ†) 	ßÙßìÚ…áìÚ‰) 	ß¯íÚßíÚŒ) 
+ÏÁíÚÙÂíÚ) 	!¬õR oöíÚ’) 	ßé¦îÚš¨îÚ•) 	ß·×îÚßØîÚ˜) 	ß¢‹ïÚÉŒïÚ›) 	ßğ¼ïÚ“¾ïÚ) 	ßèïïÚ–ñïÚ¡) 	ßş±ğÚ»³ğÚ¤) 	ß½çğÚãèğÚ§) 	ßŒ™ñÚ²šñÚª) 	ßœÉñÚÅÊñÚ­) 	ßàÂòÚ±ÄòÚ°) 	ßªùòÚÂşòÚ³) 	ß•¶óÚ»·óÚ¶) 	ßıëóÚµîóÚ¹) 	ßîŸôÚ ¡ôÚ¼) 	ßçĞôÚ’ÒôÚ¿) 	ßãˆõÚâŠõÚÂ) 	ßˆ¸õÚ¸¹õÚÅ) 	ßæõÚÃçõÚÈ) 	ßÜ¢öÚŒ¤öÚË) 	ßÑÚöÚõÛöÚÎ) 	ßªŠ÷Úà‹÷ÚÑ) 	ßŸº÷ÚÕ»÷ÚÔ) 	ßê÷ÚÈë÷Ú×) 	ßÂœøÚöøÚÚ) 	ßøÍøÚ¨ÏøÚİ) 	ßŠşøÚ¾ÿøÚà) 	ß’÷ùÚïøùÚã) 	ß®úÚµ¯úÚæ) 	ß¤İúÚĞŞúÚé) 	ß»‡ûÚàˆûÚì) 	ß²ÀûÚìÁûÚï) 	ßêíûÚ‘ïûÚò) 	ßÔšüÚ€œüÚõ) 	ßÈÊüÚéËüÚø) 	ßÔøüÚ„úüÚû) 	ßû¨ıÚ°ªıÚş) 	ï”ØıÚÈÙıÚßè„şÚ”†şÚ„) 	ßÒ°şÚü±şÚ‡) 	ß¢ãşÚÏäşÚŠ) 	ßÄ”ÿÚï•ÿÚ) 	ßäÂÿÚ˜ÄÿÚ) 	ßŒóÿÚ¼ôÿÚ“) 	ßÙ‰Û¬‹Û–) 	ßÌÃÛàÅÛ™) 	ß¤÷ÛÖøÛœ) 	ß§‚ÛÀ¨‚ÛŸ) 	ßŞÙ‚ÛˆÛ‚Û¢) 	ßŠ‰ƒÛ¸ŠƒÛ¥) 	ßÙ·ƒÛ†¹ƒÛ¨) 	ß½âƒÛèãƒÛ«) 	ß¤’„ÛÖ“„Û®) 	ß³Á„ÛÜÂ„Û±) 	!¬ïR oğ„Û´) 	ßò…Û£ …Û·) 	ßÜŞ…Ûšà…Ûº) 	ß”†ÛÀ•†Û½) 	ß¾Ç†ÛêÈ†ÛÀ) 	ß•÷†ÛÇø†ÛÃ) 	ßŒİ‡ÛÜŞ‡ÛÆ) 	ß¸’ˆÛæ“ˆÛÉ) 	ß¬ÀˆÛÒÁˆÛÌ) 	ßÌîˆÛ‚ğˆÛÏ) 	ß›Ÿ‰ÛÌ ‰ÛÒ) 	ßšÍ‰ÛÄÎ‰ÛÕ) 	ß¤ù‰ÛÓú‰ÛØ) 	ß´§ŠÛŞ¨ŠÛÛ) 	ßóØŠÛ¤ÚŠÛŞ) 	ßş•‹Û²—‹Ûá) 	ßÆ‹Û¿Ç‹Ûä) 	ßÈó‹Ûúô‹Ûç) 	ß¤ŒÛÚŸŒÛê) 	ß¸ÊŒÛğËŒÛí) 	ßèöŒÛøŒÛğ) 	ßá£Û“¥Ûó) 	ßˆÔÛÁÕÛö) 	ß½°Û²Ûù) 	ßçÛÁèÛü) 	ßø—Û©™Ûÿ) 	ï¼ÊÛïËÛ‚ãß‘ŠÛÍ‹Û…) 	ßõ¼Û¾¾Ûˆ) 	ßéíÛïÛ‹) 	ßº‘Ûî‘Û) 	ßÄÍ‘ÛúÎ‘Û‘) 	ß©÷‘Ûİø‘Û”) 	ß€¤’Û³¥’Û—) 	ß Û’ÛÇÜ’Ûš) 	ßÕˆ“ÛˆŠ“Û) 	ßé¶“Û’¸“Û ) 	ß®æ“ÛŞç“Û£) 	ßè–”Û˜˜”Û¦) 	ßÃÁ”ÛôÂ”Û©) 	ßÖ¯•Û­±•Û¬) 	ßÈå•Ûüæ•Û¯) 	ßĞ”–Ûı•–Û²) 	ß°Æ–ÛäÇ–Ûµ) 	ßÔö–Û…ø–Û¸) 	ßá¥—Û‘§—Û») 	ßÅÕ—ÛõÖ—Û¾) 	ß¥…˜Û×†˜ÛÁ) 	ßñ´˜Û¢¶˜ÛÄ) 	ß¦å˜ÛÕæ˜ÛÇ) 	ß¢“™ÛÑ”™ÛÊ) 	ßéÀ™Û¡Â™ÛÍ) 	ßÿ™ÛË€šÛĞ) 	ßõ«šÛ¤­šÛÓ) 	ßÊ×šÛùØšÛÖ) 	ßÓƒ›Û‡…›ÛÙ) 	ß²ã›Ûå›ÛÜ) 	ßã—œÛ™œÛß) 	ß™ÇœÛ¼ÈœÛâ) 	ßüòœÛ¤ôœÛå) 	ßµÛâŸÛè) 	ß™ÎÛÂÏÛë) 	ßõıÛ ÿÛî) 	ß¬ÛÓ­Ûñ) 	ßàÜÛ“ŞÛô) 	ß››ŸÛĞœŸÛ÷) 	ßÁÍŸÛîÎŸÛú) 
+ÏûŸÛğüŸÛı) 	ï‚« Û­¬ Û€ºß»Ú ÛéÛ Ûƒ) 	ß€‹¡Û°Œ¡Û†) 	ß­¹¡ÛÚº¡Û‰) 	ß‡ç¡Û³è¡ÛŒ) 	ßğü¢ÛÏş¢Û) 	ßÇ£Û÷È£Û’) 	ß«ù£ÛĞú£Û•) 	ßÁª¤Ûğ«¤Û˜) 	ßê¤ÛÃë¤Û›) 	ßÑ¡¥Ûò¢¥Û) 	ß«Ô¥ÛÓÕ¥Û¡) 	ß¬ƒ¦ÛÒ„¦Û¤) 	ßŠ´¦Û­µ¦Û§) 	ß°é¦ÛŞê¦Ûª) 	ßÑ˜§Û‰š§Û­) 	ßÀÌ§ÛæÍ§Û°) 	ßôú§Û¦ü§Û³) 	ß€©¨Û©ª¨Û¶) 	ßĞÖ¨Ûù×¨Û¹) 
+Ïƒ©Ûó„©Û¼) 	ßÕ³©Ûò´©Û¿) 	ß»«ªÛ­ªÛÂ) 	ßÄãªÛíäªÛÅ) 	ßø‘«Û¯“«ÛÈ) 	ßÃ»«Ûø¼«ÛË) 	ßËç«Ûùè«ÛÎ) 	ßÀ–¬Ûò—¬ÛÑ) 	ßİÂ¬ÛÄ¬ÛÔ) 	ßÅó¬Ûùô¬Û×) 	ßË¡­Ûù¢­ÛÚ) 	ß»Ó­ÛíÔ­Ûİ) 	ßé®Ûƒ®Ûà) 	ß¸±®Ûì²®Ûã) 	ßàğ®Û’ò®Ûæ) 	ß˜§¯Û«©¯Ûé) 	ß‹Ü¯Û¾İ¯Ûì) 	ßÁ‹°ÛòŒ°Ûï) 	ß£ë°Ûüì°Ûò) 	ßÖš±Ûş›±Ûõ) 	ßêÈ±ÛšÊ±Ûø) 	ß›ù±ÛÂú±Ûû) 	ßÒ¦²Ûû§²Ûş) 	ïÚÖ²ÛØ²Ûãßš†³ÛÉ‡³Û„) 	ßç³³Û‹µ³Û‡) 	ß­ß³Ûâà³ÛŠ) 	ßùš´Ûªœ´Û) 	ß‚Ê´Û¥Ë´Û) 	ßÇö´Ûô÷´Û“) 	ßö¦µÛ¬¨µÛ–) 	ßÁÖµÛò×µÛ™) 	ßª†¶ÛÚ‡¶Ûœ) 	ß×µ¶Û†·¶ÛŸ) 	ß“ç¶ÛÄè¶Û¢) 	ßŠÈ·ÛØÉ·Û¥) 	ß¢ı·ÛÖş·Û¨) 	ß²«¸ÛÛ¬¸Û«) 	ßÓÚ¸Û‹Ü¸Û®) 	ß·˜¹Ûê™¹Û±) 	ß‚Ã¹Û´Ä¹Û´) 	ß¨î¹ÛŞï¹Û·) 	ßÛšºÛŒœºÛº) 	ß¢ÊºÛÒËºÛ½) 	ßŞùºÛ‘ûºÛÀ) 	ß¨»Û¶©»ÛÃ) 	ßŠ×»Û®Ø»ÛÆ) 
+Ïƒ¼ÛÂ„¼ÛÉ) 	ß°¼Û¸±¼ÛÌ) 	ßÂá¼Ûòâ¼ÛÏ) 	ßÒ½Û…‘½ÛÒ) 	ß£¿½ÛÙÀ½ÛÕ) 	ß–©¾Ûìª¾ÛØ) 	ßîŞ¾Û˜à¾ÛÛ) 	ß¢¿ÛÓ‘¿ÛŞ) 	ßù¿¿Û¬Á¿Ûá) 	ß†ğ¿Û¶ñ¿Ûä) 	ß¶ŸÀÛæ ÀÛç) 	ßƒÎÀÛ±ÏÀÛê) 	ß”üÀÛÁıÀÛí) 	ßİ©ÁÛŠ«ÁÛğ) 	ß®ÓÁÛÜÔÁÛó) 	ßşÁÛ»ÿÁÛö) 	ßÚªÂÛŒ¬ÂÛù) 	ß°ÃÛßÃÛü) 	ßÊ¾ÃÛş¿ÃÛÿ) 	äşïÃÛ²ñÃÛ‚ÿ(\( ßª ÄÛÖ¡ÄÛ…) 	ß·†ÅÛˆˆÅÛˆ) 	ß¨»ÅÛĞ¼ÅÛ‹) 	ßÛéÅÛëÅÛ) 	ßÎµÆÛ‡·ÆÛ‘) 	ßåÆÛ»æÆÛ”) 	ßš’ÇÛÂ“ÇÛ—) 	ß„½ÇÛ±¾ÇÛš) 	ß‚ìÇÛªíÇÛ) 	ßœÈÛÃÈÛ ) 	ßÏÈÛÔĞÈÛ£) 	ßò…ÉÛ‡ÉÛ¦ì	ß—µÉÛÈ¶ÉÛ©) 	ßËåÉÛûæÉÛ¬) 	ß²”ÊÛâ•ÊÛ¯) 	ßà¾ÊÛÀÊÛ²) 	ßÿîÊÛ³ğÊÛµ) 	ß—›ËÛÆœËÛ¸) 	ßêöËÛ¶øËÛ») 	ßÁ¬ÌÛô­ÌÛ¾) 	ß‚İÌÛ¸ŞÌÛÁ) 	ßŞÍÛŒ‘ÍÛÄ) 	ß¹ÀÍÛíÁÍÛÇ) 	ß±ñÍÛéòÍÛÊ) 	ßÜ¢ÎÛŠ¤ÎÛÍ) 	ßâÑÎÛÓÎÛĞ) 	ßßÿÎÛÏÛÓ) 	ß™®ÏÛÉ¯ÏÛÖ) 	ßÛÚÏÛ„ÜÏÛÙ) 	ßµˆĞÛç‰ĞÛÜâ	ßë¶ĞÛŸ¸ĞÛß) 	ß¶åĞÛÛæĞÛâ) 	ßû˜ÑÛ®šÑÛå) 	ß…ÈÑÛ«ÉÑÛè) 	ßûöÑÛ­øÑÛë) 	ßôÛÒÛÃİÒÛî) 	ß¯“ÓÛß”ÓÛñ) 	ß³ÂÓÛØÃÓÛô) 	ßşğÓÛ­òÓÛ÷) 	ßÌ ÔÛû¡ÔÛú) 	ßúÓÔÛ§ÕÔÛı) 	ï§…ÕÛÓ†ÕÛ€ìßÀ´ÕÛîµÕÛƒ) 	ßªãÕÛ×äÕÛ†) 	ßç”ÖÛ™–ÖÛ‰) 	ß·ÃÖÛäÄÖÛŒ) 	ßÄòÖÛöóÖÛ) 	ßı¢×Û®¤×Û’) 	ß©Ò×ÛàÓ×Û•) 	ß«€ØÛßØÛ˜) 	ßë©ØÛ™«ØÛ›) 
+ÏƒÙÛ¸…ÙÛ) 	!ş¸) oºÙÛ¡) 	ß»èÙÛàéÙÛ¤) 	ßÒ•ÚÛú–ÚÛ§) 	ß«ÂÚÛáÃÚÛª) 	ß³ğÚÛàñÚÛ­) 	ß ÛÛÒ¡ÛÛ°) 	ßğÍÛÛ—ÏÛÛ³) 	ß‹şÛÛÃÿÛÛ¶) 	ßÕ°ÜÛ²ÜÛ¹) 	ß›áÜÛÎâÜÛ¼) 	ßÒ’İÛ€”İÛ¿) 	ß«ÆİÛÛÇİÛÂ) 	!¡ø) oùİÛÅ) 	ß—¨ŞÛÆ©ŞÛÈ) 	ßÇ×ŞÛ÷ØŞÛË) 	ßá†ßÛ“ˆßÛÎ) 	ß¾¯àÛ›±àÛÑ) 	ß•çàÛ¸èàÛÔ) 	ßÊ’áÛó“áÛ×) 	ß¨¾áÛÔ¿áÛÚ) 	ßäîáÛŒğáÛİ) 	ß‰¥âÛÂ¦âÛà) 	ß´ÔâÛáÕâÛã) 	ß§ƒãÛÔ„ãÛæ) 	ßÔ·ãÛ‡¹ãÛé) 	ß´çãÛéèãÛì) 	ß¦—äÛË˜äÛï) 	ß„ÄäÛ®ÅäÛò) 	ßñäÛÂòäÛõ) 	ßƒ¡åÛ®¢åÛø) 	ßØÍåÛƒÏåÛû) 	ßŸıåÛÂşåÛş) 	ïŞ®æÛ°æÛ	ãß§˜çÛ÷™çÛ„) 	ßİÏçÛ„ÑçÛ‡) 	ß—ıçÛÃşçÛŠ) 	ß°èÛÂ±èÛ) 	ß¿ŞèÛõßèÛ) 	ß“‰éÛÁŠéÛ“) 	ßÇ´éÛèµéÛ–) 	ßïäéÛ£æéÛ™) 	ßÂ’êÛú“êÛœ) 	ßÜÅêÛ‹ÇêÛŸ) 	ßºóêÛçôêÛ¢) 	ß’¨ëÛÂ©ëÛ¥) 	ßĞİëÛ‚ßëÛ¨) 	ß˜ìÛÀ‘ìÛ«) 	ßÀÀìÛñÁìÛ®) 	ßôòìÛ§ôìÛ±) 	ßğÓíÛ¾ÕíÛ´) 	ß†îÛÈ‡îÛ·) 	ßé³îÛšµîÛº) 	ßªäîÛÒåîÛ½) 	ß†”ïÛ¬•ïÛÀ) 	!‡Â) oÃïÛÃ) 	ß×ñïÛûòïÛÆ) 	ß˜¢ğÛÍ£ğÛÉ) 	ß»ÑğÛëÒğÛÌ) 	ß††ñÛ¶‡ñÛÏ) 	ßş²ñÛ©´ñÛÒ) 	ß¤ßñÛÓàñÛÕ) 	ßœòÛÊòÛØ) 	ßó±ôÛÃ³ôÛÛ) 	ß¤ìôÛËíôÛŞ) 	ßÃõÛøõÛá) 	ßÏÒõÛÿÓõÛä) 	ßÓ¿öÛ•ÁöÛç) 	ß€õöÛ²ööÛê) 	ßÀ©÷Ûîª÷Ûí) 	ßÎÙ÷ÛñÚ÷Ûğ) 	ßÚ‰øÛ‘‹øÛó) 	ßÜ¹øÛŒ»øÛö) 	ß˜ìøÛĞíøÛù) 	ßä˜ùÛ—šùÛü) 	ßğÃùÛ ÅùÛÿ) 	ïÒïùÛüğùÛ‚
+ãßÿúÛ© úÛ…) 	ß¤ĞúÛÊÑúÛˆ) 	ß¨ıúÛÌşúÛ‹) 	ß«ûÛÀ¬ûÛ) 	ßàÜûÛŞûÛ‘) 	ß¯‰üÛÓŠüÛ”) 	ß·üÛÂ¸üÛ—) 	ßÂ—ıÛŒ™ıÛš) 	ßÔÌıÛûÍıÛ) 	ß¬üıÛäııÛ ) 	ß•¬şÛÊ­şÛ£) 	ß©ÚşÛÓÛşÛ¦) 	ßÀ‰ÿÛôŠÿÛ©) 	ßĞ¹ÿÛ»ÿÛ¬) 	ß”éÿÛÇêÿÛ¯) 	ßØ–€Üˆ˜€Ü²) 	ßïÅ€Ü¢Ç€Üµ) 	ßó€ÜÂô€Ü¸) 	ßºÜêÜ») 	ßèÊÜ›ÌÜ¾) 	ßÍùÜ„ûÜÁ) 	ßØ¥‚Ü§‚ÜÄ) 	ßÄÔ‚ÜøÕ‚ÜÇ) 	ßÉ±ƒÜ¡³ƒÜÊ) 	ß¾æƒÜèçƒÜÍ) 	ßÈ–„Üø—„ÜĞ) 	ßŒÄ„Ü­Å„ÜÓ) 	ÕÒêËşkĞÁÏşkø) Füß¬ÈÏşkÜåĞşkù) 	ßÛéĞşk¯ÙÒşkú) 	ßçáÒşkÙŞÔşkû) 	ÕÇë±lŞ£²lı) J¤ ò&0â!³¾ùš½¡îåwH> 8'( ÔñÔîåıî‰îx( *( Ô„–éï„±÷ïy( P  ß©Á÷ïİË„ğz( ß‡à„ğ¤‹’ğ{( ßş¨’ğˆç¨ğ|( ß‹ñ¨ğÉé±ğ}( ßßò±ğóëÇğ~( ß›öÇğ”ÅÎğ( ßCï¬ÍÎğ¨­Óğ€) ßõ²Óğö…êğ) 	ßÊ‘êğİÕïğ‚) 	ß˜İïğª´õğƒ) 	ß±ºõğóİˆñ„) 	ßÈçˆñÔôñ…) 	ß ûñÊÈ•ñ†) 	ßˆÒ•ñòù®ñ‡) 	ß¸Œ¯ñß¿Âñˆ) 	ßšÌÂñ§†Èñ‰) 	ßûÈñ³ÅÖñŠ) 	ß°ÏÖñ¦¬êñ‹) 	ßÔ³êñù½ïñŒ) 	ß–Äïñá­ôñ) 	ßš³ôñ…éôñ) 	ßØëôñüÖ‡ò) 	ßûã‡òé°ò) 	ßÏ°òéØ°ò‘) 	ß²œïœÛµ„’) 	ÕóÇ„Ú„Îª“) L4Õ­™Ïª«²çª”) ,u) Õö¼çªÊíñª•) v) Õ¹òª‚Ğòª–) R  Õ‚Óòªìøòª—) R  ÕÈãÛ­±šÜ­˜) -¤ Õ«ÎÜ­³µŞ­™) .) ßÁºŞ­™ÓŞ­š) 	ÕûÚŞ­í°á­›) /R Õîí­Í×‹®Ÿ) 7) ß·œ’®¯î¥®¤) 	ßÒ­®ÕÒÛÁ©) 	ß¾»ÜÁûİÁ¬) 	ß‘®İÁÃáİÁ¯) 	ß«íİÁ«¹ŞÁ²) 	ßµÆŞÁ‹òŞÁµ) 	ßÓıŞÁˆ£ßÁ¸) 	ßç®ßÁÓØßÁ») 	ß·æßÁßŠàÁ¾) 	ßÛ•àÁ¶àÁÁ) 	ßËÁàÁ‰ÁâÁÄ) 	ßÁĞâÁ‡…ãÁÇ) 	ß¬“ãÁ—¹ãÁÊ) 	ß¾ÄãÁ¨êãÁÍ) 	ßŞôãÁ–œäÁĞ) 	ßî§äÁ­ÉæÁÓ) 	ß”ØæÁ…†çÁÖ) 	ßÍ¡çÁœÍçÁÙ) 	ßŒÚçÁæ‚èÁÜ) 	ßÎèÁÍµèÁß) 	ßæÁèÁÉæèÁâ) 	ß×ŸéÁ¥øëÁæ) 	ßÙõÁ¥úáÚë) 	ßÑÅãÚ¦úåÚï) 	ß–æÚÇÔæÚò) 	ß¾èæÚÁ¥çÚõ) 	ß·¹çÚ»ˆèÚø) 	ß´šèÚÏÙèÚû) 	ß‰îèÚç±ëÚş) 	âÂëÚìòëÚ{$ÎßÀ€ìÚÇ¤ìÚ„) 	ßÏ±ìÚ°ÖìÚ‡) 	ß‡âìÚ…íÚŠ) 	ßõ‘íÚş·íÚ) 	ßæÃíÚİëíÚ) 	ßô÷íÚ²îÚ“) 	ß®©îÚˆÏîÚ–) 	ßğÙîÚ¯ïÚ™) 	ßÒïÚ¼´ïÚœ) 	ßŸ¿ïÚ‘æïÚŸ) 	ß”òïÚÉ˜ğÚ¢) 	ßË´ğÚÉŞğÚ¥) 	ßïéğÚêñÚ¨) 	ßÀ›ñÚüÀñÚ«) 	ßØËñÚŞ·òÚ®) 	ß¾ÅòÚÒïòÚ±) 	ßÏÿòÚÕ«óÚ´) 	ßÈ¸óÚèáóÚ·) 	ßÎïóÚ —ôÚº) 	ß¸¢ôÚĞÈôÚ½) 	ß‘ÓôÚ°€õÚÀ) 	ßù‹õÚ°õÚÃ) 	ßÁºõÚ®İõÚÆ) 	ßÏèõÚ²šöÚÉ) 	ßì¥öÚ‚ÒöÚÌ) 	ßØİöÚ«‚÷ÚÏ) 	ßúŒ÷Ú«²÷ÚÒ) 	ßğ¼÷Ú¯á÷ÚÕ) 	ßĞì÷Úµ”øÚØ) 	ßŒŸøÚŠÅøÚÛ) 	ß½ĞøÚöõøÚŞ) 	ßÓ€ùÚùìùÚá) 	ßüùùÚŒ¥úÚä) 	ßÂ°úÚàÕúÚç) 	ßİßúÚÿúÚê) 	ßí‰ûÚÎªûÚí) 	ß…ÃûÚ£æûÚğ) 	ßœğûÚò‘üÚó) 	ß•üÚÛÂüÚö) 	ßûÌüÚœğüÚù) 	ßšûüÚÖ ıÚü) 	ßÈ«ıÚüÏıÚÿ) 	ÓŞÚıÚŒııÚ‚@ãß¤‡şÚÜ¨şÚ…) 	ß†³şÚÛÛşÚˆ) 	ßãåşÚµŒÿÚ‹) 	ßø–ÿÚ€»ÿÚ) 	ß­ÅÿÚÉêÿÚ‘) 	ßÙõÿÚøÿ€Û”) 	ß€Û—»Û—) 	ßŒÇÛ©ïÛš) 	ßíùÛ­Ÿ‚Û) 	ßÚ©‚ÛØÑ‚Û ) 	ßÜ‚ÛœƒÛ£) 	ßÌ‹ƒÛ¯ƒÛ¦) 	ßœºƒÛÖÚƒÛ©) 	ßıäƒÛ¨Š„Û¬) 	ßé”„Ûá¸„Û¯) 	ßôÃ„ÛÑç„Û²) 	!ëñR o–…Ûµ) 	ß¬¡…ÛäÈ…Û¸) 	ß¸á…Ûı‹†Û») 	ßº—†Ûˆ¿†Û¾) 	ß‚Ê†Û²ï†ÛÁ) 	ßÔù†Û Ó‡ÛÄ) 	ßñß‡ÛÉŠˆÛÇ) 	ßô”ˆÛº¸ˆÛÊ) 	ßÓÂˆÛÙæˆÛÍ) 	ßŒñˆÛ‘˜‰ÛĞ) 	ßã¡‰ÛÚÅ‰ÛÓ) 	ßÔÏ‰ÛÀñ‰ÛÖ) 	ßçû‰ÛğŸŠÛÙ) 	ßô©ŠÛçĞŠÛÜ) 	ß¼ÛŠÛ¦‹Ûß) 	ßË˜‹Û”¾‹Ûâ) 	ßÈÈ‹ÛÏë‹Ûå) 	ß“ö‹Ûµ–ŒÛè) 	ßï ŒÛ™ÂŒÛë) 	ß„ÍŒÛúîŒÛî) 	ß¦ùŒÛ²›Ûñ) 	ß¨¦Û¤ÌÛô) 	ß×ÖÛ¨§Û÷) 	ß²³Û´ŞÛú) 	ßÚéÛ€Ûı) 	ï¾šÛ¦ÂÛ€ß÷ÌÛ™Ûƒ) 	ß²Û¸µÛ†) 	ßØÀÛ¾åÛ‰) 	ß²ğÛè•‘ÛŒ) 	ß„ ‘Û—Å‘Û) 	ß—Ğ‘Ûíï‘Û’) 	ßöù‘Ûµœ’Û•) 	ßË¦’ÛçÓ’Û˜) 	ßÉİ’Û¦“Û›) 	ß‹“Û¹¯“Û) 	ß¥¹“ÛİŞ“Û¡) 	ßôè“Û‹”Û¤) 	ß°™”Û½¹”Û§) 	ß‘Ä”Û¥¦•Ûª) 	ß¹²•ÛÔİ•Û­) 	ß•è•ÛØŒ–Û°) 	ß™—–Ûô¾–Û³) 	ßşÈ–ÛÈî–Û¶) 	ßŒù–ÛŠ—Û¹) 	ß¨—Û­Í—Û¼) 	ß‰Ø—Ûöı—Û¿) 	ßì‡˜Û¦­˜ÛÂ) 	ß¹·˜Û‹İ˜ÛÅ) 	ßíç˜Ûé‹™ÛÈ) 	ßå•™Ûè¸™ÛË) 	ßµÃ™Ûª÷™ÛÎ) 	ßãšÛ½¤šÛÑ) 	ß±®šÛÀÏšÛÔ) 	ßÚšÛ–üšÛ×) 	ß†›ÛÿÙ›ÛÚ) 	ßšæ›Û‰œÛİ) 	ßœšœÛê¿œÛà) 	ßÉÉœÛËëœÛã) 	ß¬õœÛ±—Ûæ) 	ßí ÛğÆÛé) 	ßÏĞÛ¹öÛì) 	ß¶€Û™¥Ûï) 	ßì®ÛØÔÛò) 	ßœßÛÕ“ŸÛõ) 	ßíŸÛÃÅŸÛø) 	ß†ĞŸÛÑóŸÛû) 	ßŠşŸÛ´£ Ûş) 	ïÍ­ ÛÌÒ ÛãßşÜ Û™ƒ¡Û„) 	ßÅ¡Û±¡Û‡) 	ßï»¡Û½ß¡ÛŠ) 	ß¼é¡Û±ğ¢Û) 	ßèÿ¢Û¬º£Û) 	ßœÊ£Ûõñ£Û“) 	ßáû£Ûò¢¤Û–) 	ßŞ­¤Ûğâ¤Û™) 	ß¡í¤Ûµš¥Ûœ) 	ßÕ¤¥ÛºÌ¥ÛŸ) 	ßáÖ¥Ûöû¥Û¢) 	ßÕ…¦Û¡¬¦Û¥) 	ß³¶¦Ûâ¦Û¨) 	ßøë¦Û‘‘§Û«) 	ß¡›§ÛÉÂ§Û®) 	ßìÎ§ÛÒó§Û±) 	ß·ı§Ûü¡¨Û´) 	ß¬«¨ÛÏ¨Û·) 	ß†Ù¨Û²ü¨Ûº) 	ß‚†©Ûñ«©Û½) 	ßõµ©Ûˆ¢ªÛÀ) 	ß”®ªÛñÚªÛÃ) 	ßØæªÛ¤Š«ÛÆ) 	ßÊ”«Û¥´«ÛÉ) 	ß™¾«ÛÔß«ÛÌ) 	ßê«Ûá¬ÛÏ) 	ßı˜¬ÛÏº¬ÛÒ) 	ß£Å¬Ûì¬ÛÕ) 	ßö¬Ûš­ÛØ) 	ß¤­Û¸Ë­ÛÛ) 	ßÖ­Û­ú­ÛŞ) 	ß¥„®ÛÕ©®Ûá) 	ß€´®Û¿é®Ûä) 	ßöó®Û¶Ÿ¯Ûç) 	ßÃª¯Û‚Ô¯Ûê) 	ßÈŞ¯Ûşƒ°Ûí) 	ß‹°Ûâ°Ûğ) 	ß’î°ÛÛ’±Ûó) 	1Š±œV_±Ûö) 	ß£Ë±ÛÕñ±Ûù) 	ßÓû±ÛÎŸ²Ûü) 	ßş¨²Û¶Ï²Ûÿ) 	ïÙ²Û¹ş²Û‚ãßĞˆ³ÛÎ¬³Û…) 	ß¶³Ûª×³Ûˆ) 	ßúá³ÛÁ“´Û‹) 	ßÈ´ÛÇÂ´Û) 	ß¦Ì´Ûñî´Û‘) 	ß“ù´Û°ŸµÛ”) 	ßÆ©µÛ×ÎµÛ—) 	ß‡ÙµÛáşµÛš) 	ßïˆ¶ÛÉ­¶Û) 	ß›¸¶ÛØß¶Û ) 	ßÙé¶Ûƒ¿·Û£) 	ßîÊ·Û¢õ·Û¦) 	ßêÿ·Ûı£¸Û©) 	ßí­¸ÛêÒ¸Û¬) 	ß”İ¸Ûå¹Û¯) 	ßóš¹Û½»¹Û²) 	ßÉÅ¹Û’æ¹Ûµ) 	ßôğ¹Û‚“ºÛ¸) 	ß¢ºÛ³ÂºÛ») 	ßïÌºÛ™òºÛ¾) 	ßªüºÛî »ÛÁ) 	ßÉª»ÛŞÏ»ÛÄ) 	!®Ù) oû»ÛÇ) 	ßÎ…¼ÛÖ¨¼ÛÊ) 	ßÉ²¼ÛşÙ¼ÛÍ) 	ßˆä¼ÛÉˆ½ÛĞ) 	ß’½Û£·½ÛÓ) 	ßòÁ½Û ¾ÛÖ) 	ß’¬¾ÛúÖ¾ÛÙ) 	ßšá¾Ûâˆ¿ÛÜ) 	ßî’¿Û½¸¿Ûß) 	ßºÂ¿Ûè¿Ûâ) 	ß¿ò¿Û×—ÀÛå) 	ßú¡ÀÛ’ÆÀÛè) 	ßÄĞÀÛÚôÀÛë) 	ßÔşÀÛ‘¢ÁÛî) 	ß¬ÁÛËËÁÛñ) 	ßéÕÁÛØöÁÛô) 	ßÏ€ÂÛü¢ÂÛ÷) 	ß ­ÂÛÒ†ÃÛú) 	ßçÃÛ…·ÃÛı) 	Ó“ÁÃÛúçÃÛ€@:ßÉòÃÛØ˜ÄÛƒ) 	ßß¢ÄÛ ıÄÛ†) 	ß‘‰ÅÛ×³ÅÛ‰) 	ßÑ½ÅÛÂâÅÛŒ) 	ß£ìÅÛø­ÆÛ) 	ß–¸ÆÛøİÆÛ’) 	ßÕçÆÛöŠÇÛ•) 	ßÎ”ÇÛÎµÇÛ˜) 	ßÆ¿ÇÛÔäÇÛ›) 	ßÀîÇÛ«”ÈÛ) 	ßÍÈÛãÇÈÛ¡) 	ßËÒÈÛ¤şÈÛ¤) 	ßˆÉÛİ­ÉÛ§) 	ßá·ÉÛ„ŞÉÛª) 	ß™èÉÛÉŒÊÛ­) 	ßö–ÊÛ®·ÊÛ°) 	ß–ÁÊÛŠçÊÛ³) 	ßºñÊÛê“ËÛ¶) 	ßÚËÛ×íËÛ¹) 	ßÑùËÛÚ¤ÌÛ¼) 	ßŠ¯ÌÛºÕÌÛ¿) 	ßÎßÌÛç‡ÍÛÂ) 	ß ’ÍÛ¹ÍÛÅ) 	ßõÂÍÛÛéÍÛÈ) 	ß˜ôÍÛëšÎÛË) 	ß¢¥ÎÛ£ÊÎÛÎ) 	ß§ÔÎÛß÷ÎÛÑ) 	ß¨‚ÏÛÆ¦ÏÛÔ) 	ßÕ°ÏÛÍÓÏÛ×) 	ß“İÏÛğ€ĞÛÚ) 	ßïŠĞÛß¯ĞÛİ) 	ß´¹ĞÛƒŞĞÛà) 	ßÛçĞÛ½‘ÑÛã) 	ßÃ›ÑÛ÷ÀÑÛæ) 
+ÏÊÑÛƒïÑÛé) 	ßÇùÑÛÙÒÒÛì) 	ß³ßÒÛÃ‹ÓÛï) 	ßö•ÓÛßºÓÛò) 	ßæÄÓÛáéÓÛõ) 	1ÎóÓ?_ÔÛø) 	ßƒ£ÔÛœÌÔÛû) 	ß¼ÖÔÛ¦ıÔÛş) 	ïç‡ÕÛ­ÕÛß…·ÕÛçÛÕÛ„) 	ßëåÕÛıŒÖÛ‡) 	ß°—ÖÛ„¼ÖÛŠ) 	ßùÅÖÛÈêÖÛ) 	ß‹õÖÛÎ›×Û) 	ßÆ¥×ÛéÊ×Û“) 	ß÷Ô×Û¨ø×Û–) 	ßø‚ØÛÀ¢ØÛ™) 	ß®¬ØÛ×úØÛœ) 	ßÎ†ÙÛ±ÙÛŸ) 
+Ï»ÙÛáÙÛ¢) 	ßáêÙÛ•ÚÛ¥) 	ßŠ˜ÚÛƒ»ÚÛ¨) 	ßëÄÚÛ éÚÛ«) 	ßóòÚÛË˜ÛÛ®) 	ßç¢ÛÛĞÆÛÛ±) 	ß®ĞÛÛ‹öÛÛ´) 	ïÜ€ÜÛ‡©ÜÛ·â+ß«³ÜÛ­ÙÜÛº) 	ß×ãÜÛìŠİÛ½) 	ßŒ•İÛŞ¾İÛÀ) 	ßıÈİÛğİÛÃ) 	ßåúİÛ“ ŞÛÆ) 	ßÛªŞÛ³ÏŞÛÉ) 	ßÚŞÛÿŞÛÌ) 	ß©‰ßÛ«¡àÛÏ) 	ß¦²àÛˆßàÛÒ) 	ßÄéàÛ‹áÛÕ) 	ß‡•áÛÚ¶áÛØ) 	ßëÀáÛçáÛÛ) 	ßòñáÛäâÛŞ) 	ß¨¨âÛìÌâÛá) 	ßøÖâÛüâÛä) 	ßî…ãÛˆ°ãÛç) 	ß£ºãÛ„àãÛê) 	ß‚êãÛ”äÛí) 	ßØ™äÛı¼äÛğ) 	ß»ÆäÛ¢êäÛó) 	ßÚóäÛ‹šåÛö) 	ßÁ£åÛ·ÆåÛù) 	ßŠĞåÛ«öåÛü) 	ßêÿåÛª§æÛÿ) 	ï—±æÛ½çÛ‚	ßƒ›çÛ€ÈçÛ…) 	ß“ÒçÛÊõçÛˆ) 	!ŞÿÁFo¨èÛ‹) 	ßÜ²èÛÇÖèÛ) 	ß‹áèÛÉéÛ‘) 	ßÛ‹éÛ¯¬éÛ”) 	ßõ¶éÛÂİéÛ—) 	ß¹çéÛïŠêÛš) 	ß„•êÛÕ½êÛ) 	ß“ÈêÛ…ìêÛ ) 	ßıõêÛ— ëÛ£) 	ßØªëÛ†ÖëÛ¦) 	ßïàëÛíˆìÛ©) 	ß©“ìÛ·¸ìÛ¬) 	ß‡ÃìÛÁëìÛ¯) 	ß²õìÛëÊíÛ²) 	ßÔÖíÛÈşíÛµ) 	ßØˆîÛÈ¬îÛ¸) 	ß°¶îÛôÜîÛ») 	ßÕæîÛèŒïÛ¾) 	ßÀ–ïÛÔºïÛÁ) 	ß·ÄïÛ”êïÛÄ) 	ß†ôïÛˆ›ğÛÇ) 	ßå¤ğÛÈÉğÛÊ) 	ßôÓğÛìığÛÍ) 	ßĞˆñÛ««ñÛĞ) 	ß¿µñÛƒØñÛÓ) 	ßìáñÛü…òÛÖ) 
+ÏòÛü§ôÛÙ) 	ßÜ´ôÛ£äôÛÜ) 	ßØîôÛÈ•õÛß) 	ß€ õÛŠÊõÛâ) 	ß’ÕõÛÁ¶öÛå) 	ß«ÂöÛñìöÛè) 	ßÄ÷öÛù¡÷Ûë) 	ß„¬÷ÛºÑ÷Ûî) 	ß€Ü÷ÛøøÛñ) 	ßôŒøÛª²øÛô) 	ßò¼øÛ†äøÛ÷) 	ßæîøÛŒ‘ùÛú) 	ßª›ùÛİ»ùÛı) 	ï©ÆùÛüçùÛ€
+ºßòùÛ—úÛƒ) 	ß²¡úÛáÈúÛ†) 	ßÜÒúÛ÷õúÛ‰) 	ßŞÿúÛ¨£ûÛŒ) 	ßÕ­ûÛäÔûÛ) 	ß¤ßûÛ‚üÛ’) 	ßá‹üÛœ¯üÛ•) 	ßÖ¹üÛ¦ıÛ˜) 	ß šıÛàÄıÛ›) 	ßÏıÛÀôıÛ) 	ßışıÛ¤¤şÛ¡) 	ßÜ®şÛ»ÒşÛ¤) 
+ÏÜşÛ÷ÿÛ§) 	ßˆŒÿÛÔ±ÿÛª) 	ß”¼ÿÛíáÿÛ­) 	ßÎëÿÛ €Ü°) 	ß ™€Ü‹¾€Ü³) 	ß¨È€ÜÛë€Ü¶) 	ßÖõ€ÜÈ•Ü¹) 	ßƒ Ü¨ÃÜ¼) 	ß¯ÍÜœòÜ¿) 	ß˜üÜÒ‚ÜÂ) 	! ¨ÁFoÍ‚ÜÅ) 	ß×‚ÜË¨ƒÜÈ) 	ß»´ƒÜ€ßƒÜË) 	ßúèƒÜø„ÜÎ) 	ß™„Ü¹¼„ÜÑ) 	ß´Æ„Ü„é„ÜÔ) 	ÕØõ„ÜœÅ…ÜÖ) 9@ ÕÀ†Üÿóùk×) õD@ h°„€À…€@
+'0â"€áôùkËŒõùkÙ) E) ß´õùk¿™õùkÚ) 	Õé±²úk¹éàúkÛ) *{ ßØ²©ûkÊ‡±ûkÜ) 	ÕÈŠ×ûkñæûkİ) ,R ß€˜æûkØ­òûkŞ) 	ßÌ½òûkµ¢ûûkß) 	ß˜«ûûkÊ¢ƒükà) 	ß¸®ƒükŒŒüká) 	ßí•ŒükåÓ“ükâ) 	ß½Ú“ükŒ›ükã) 	ßÙ”›ükÕÏ£ükä) 	ß…Ù£ükÀ®ükå) 	ßªÉ®ükŠñµükæ) 	ß®øµükÔğ¼ükç) 	ßÎ÷¼ükïşÃükè) 	ßĞ…ÄükßòÊüké) 	ß°ùÊükÒˆÒükê) 	ßÄÒükêşØükë) 	ß‘‡ÙükÌáükì) 	ßø—áükÖÔéükí) 	ß„ŞéükÈÒñükî) 	ßÈÛñük¾Çùükï) 	ß‘ĞùükÌ¯‚ıkğ) 	ß†¼‚ık”ê˜ıkñ) 	ßÑô˜ıkÅ´™ıkò) 	ß§·™ık¡å®ıkó) 
+Ïğ®ıkËŠçıkô) 	ßÔ–çıkœ¬ñıkõ) 	ßôµñıkŞáşkö) 	ßîëşkºÈşk÷) ñ	%Ú   ›  (08@€€˜H Ò' /Ö
+' ô	
+{OÚvšã•®×ˆŸ®ŸV V ôFªR56(@5P€“X`h€px€ ˆ  ˜€€ğ ¨°€€¸ À Ğ à ø € ˆ  ˜   È} ¡ğü°®˜¥ÉÁûEÓ } ¿9:)@9P€}   ¨<} ßÎÍäÁ§’Â©} ¯<=+@<P€Äú   ¨"} ß½¬’ÂèŞğù¬} ú } ú ßèäğùûÔ»±	¯} +} ß›Ú»±	íÎ†é	²} +} ßíÔ†é	Öõ›¢
+µ} +} ÿzOÚu¶€œ¢
+ÍÓ‡¾
+¸} Qôbí	| ã­Ù‡¾
+ûœÁ
+»	j| 	| ß»”œÁ
+àëØ÷
+¾| *
+| ß€ñØ÷
+ÂÙ¡®Á| *| ß¢Ş¡®„°æäÄ| *| ßÄôæäî¨€Ç| 1l	| ßÎ®€ûÛ´ƒÊ| *| ß›â´ƒ÷ñ²¹Í| *| ß—÷²¹¤¾ÒíĞ| *| ß„ÄÒí“ìì¡Ó| *| ßÓñì¡õÕ‡¼Ö| /Àl	| ßµÛ‡¼¡° ¿Ù| *| ß¶ ¿¹çññÜ| *| ß™îññ—Ë‘§ß| *| ß×Ğ‘§Ç²ÑÚâ| *| ÿyOÚt¦ËÒÚæ¼ÓÚæ| ¿P>?0@>P@k	O¨,³	{ ßİıìÚÎ¿•Ûë{ Ÿ@A8@@P}{ 	O¨/{ ÿxOÚsä•Û˜ÆÓÛï{ ¢OBC;@BP©
+@¢  ¨5z ¢ß˜ÌÓÛ´¢İÛòz ßÔ©İÛ¼°Îïõ} 1	jú ¡Ü¶ÎïËŞüïmNœß‹äüï°Ğ¨û} ú ú ß­¶Ğ¨®üĞàş} +} ïÎ½ÑàÙÒç™©
+R%ú } ßù×ç™­ü±Ñ„} + } ß‚²Ñ„í‡} £!| ß¤”í²Ò²ğŠ| *"| ßò×²ğ™éğ¦| *#| ß™îğ¦œ˜¹İ| *$| ßü¹İ±¬Ü•“| *%| ßÑ²Ü•œ¯‘±–| 
+&| ßœµ‘±‰Ï§´™| *'| ß©Ô§´ÙùÂèœ| *(| ß™ÿÂèé¹ŞœŸ| *)| ßé¿ŞœûÕõĞ¢| **| ßûÚõĞ¿Æë¥| +| ß¿Íë‹›§î¨| *,| ß« §î½¢«| *-| ß½©½¢‚¬ÆÕ®| *.| ß‚šÇÕè€¥‰±| */| ¤ßè†¥‰ˆø¥‰´| 0ß¨ı¥‰™²Î‰·{ 1ßÙ¸Î‰ÃŒŠº{ 2ßÃ£ŒŠß÷•Š½z >3ßÿü•ŠÀ˜šÀ} %4jßàš°äÈÃ} 5ßêÈ«å±×Æ} ú %6ú ß‹ë±×ÿ­†‘É} +7} ßŸ³†‘´õÎÈÌ} +8} ß´ûÎÈŠ—›€Ï} +9} ßÊœ›€ƒÀ†œÒ} Q>
+:| ßÃÅ†œñúšŸÕ| *;| ßñ€›Ÿ»ØÕØ| *<| ßÛ‡ØÕ¦ÿÛ| *=| ßğ°ÿø£ÁÄŞ| *>| ßø©ÁÄƒœøßá| 
+?| ß£”ùßğŸãä| *@| ß¥ãÄ“¦—ç| *A| ß¤™¦—Ö´ÃËê| *B| ß¶ºÃË™±¸í| *C| ß¹·¸›±Ú›ğ| >D| ß›·Ú›‡Œóó| *E| ßç‘ó¿ÓÏÑö| *F| ßÿØÏÑ†Ú°…ù| *G| ß†à°…¥å¸ü| *H| ß«å¸›æ¸ÿ| Iï¡æ¸îÜ¹‚ØJßÎâ¹¸ÍÌ¹…{ KßØÓÌ¹”©Ö¹ˆz Lß”¯Ö¹ÍÎôÍ‹} ]$MjßÍÔôÍ¼”£Î} Nß¼™£Îğ¢Öˆ‘} ú Oú ßğ­ÖˆòãÚÀ”} +P} ß’¥ÛÀèü¤ø—} +Q} ßˆƒ¥ø¿İí¯š} +R} ßÿâí¯¸¡ÙË} S| ß¸§ÙË†ŞíÎ | *TÆ'ø ß¦ãíÎß÷‡£| *U| ßßı‡É„Ó½¦| *V| ßé‰Ó½âÒÈô©| *W| ßÂØÈô¤¢Ÿ¬| 
+X| ßÄ§Ÿ±³µ“¯| *Y| ß±¹µ“ˆÕÎÇ²| *Z| ßÈÚÎÇ«»Íıµ| *[| ß‹ÉÍı€ñé± ¸| *\| ß öé± ‡“‚Ì »| ]| ß‡™‚Ì ´ÒšÏ ¾| *^| ßÔ×šÏ ²©í!Á| *_| ßò¯í!©÷¬µ!Ä| *`| ß¨Õ­µ!Ğâ¼è!Ç| *a| ßĞè¼è!ĞÚ½è!Ê| bßğà½è!Âİåè!Í{ >cßÂãåè!¬…£é!Ğ{ ]$dßÌ‹£é!ˆÔ¬é!Óz eß¨Ú¬é!×Á™ÿ!Ö} %/Ñ%	fjß—Ç™ÿ!çâÇÿ!Ù} gß‡éÇÿ!ÌÚ¤¸"Ü} ú hú ßŒà¤¸"ÒÈ§ğ"ß} +i} ß’Î§ğ"Ìëğ§#â} +j} ß¬ñğ§#Æğºß#å} +k} 'ßæõºß#Ğ¼ˆı#è} l| ßÇˆı#Ş€€$ë| *m| ß¾†€$‹ëÙ¶$î| *n| ß«ğÙ¶$µŸí$ñ| *o| ßÕ”Ÿí$€¾à£%ô| *p| ßÀÃà£%ï»˜¿%÷| 
+q| ß¯€™¿%½ ¯Â%ú| *r| ß¦¯Â%æ½§ø%ı| *s| ï¦Ã§ø%Ÿ™Ã¬&€_àt
+t| ß¿Ã¬&ÙÜà&ƒ| *u| ßù’Üà&ßáûú&†| v| ßÿæûú&¬µ”ş&‰| *w| ßÌ»”ş&Ó™×°'Œ| *x| ßÓŸ×°'­€ğä'| *y| ßÍ†ğä'ô¦”š(’| *z| ßô·”š(´©•š(•| {ßô®•š(¥ä½š(˜{ |ßÅé½š(çûš(›{ }ßíûš(‹À…›(z ~ßëÅ…›(©õ›¯(¡} %jÿ|OÚwÉû›¯(ùÇÊ¯(¤} S/€ ~ ßùÍÊ¯(¸ıÀè(§~ û  /ü ßø‚Áè(İÌĞ )ª~ +‚~ ß±Ñ )›úšØ)­~ +ƒ~ ßÛÿšØ)ëú¼‘*°~ +„~ •ßË€½‘*‡ª­*³~ ób$
+…} ßç”ª­*•Î¾°*¶} *†} ßõÓ¾°*¥êıæ*¹} *‡} ß¥ïıæ*²»Å+¼} *ˆ} ß’ÁÅ+Á¾‡Ô+¿} *‰} ßáÄ‡Ô+¾İ¡ñ+Â} µ
+
+Š} ß¾ä¡ñ+ìí·ô+Å} *‹} ß¬ó·ô+ÈÄË¨,È} *Œ} ßˆÊË¨,«çÜ,Ë} *} ß¡°çÜ,ı‰ÿ-Î} *} ßıÿ-Çè—«-Ñ} .} ß†ï—«-Ôª°®-Ô} *} ß´°°®-£ßëâ-×} *‘} ßãêëâ-¤İ–.Ú} *’} ßÄ±Ÿ–.—úÉ.İ} *“} wß·•úÉ.·†ûÉ.à} Q¯</”4| ß÷‹ûÉ.ÈÁ£Ê.ã| 4/•5+ßèÇ£Ê.²ÀáÊ.æ| PT/–6¾
+ßÒÆáÊ.îœëÊ.é{ S“0—ÒH~ ßÎ¢ëÊ.ĞåøŞ.ì~ <7˜o~ ßğëøŞ.¿º§ß.ï~ 8™8ßŸÀ§ß.ãœ˜/ò~ ü 8šü ß£–œ˜/ËˆªĞ/õ~ +›~ ß«ªĞ/şíÉ‰0ø~ +œ~ ß¾øÉ‰0”–Á0û~ +~ 8ß¾™–Á0»ƒİ0ş~ 8} ïû’ƒİ0ŠË—à0ù} Ÿ} ßªĞ—à0İ´Ô–1„} * } ßºÔ–1í¨›Í1‡} *¡} ß®›Í1íé¿…2Š} *¢} ß­ú¿…2ıëö 2} 8
+£} ßı¼÷ 2Ëí¤2} *¤} ß«ó¤2ÈÚ¤Ø2“} *¥} ßÈß¤Ø2„ô¾Œ3–} *¦} ßäù¾Œ3ÀÄÙÀ3™} *§} ßÀÊÙÀ3—Ü×Ü3œ} 8¨} ß·â×Ü3Ä°ğß3Ÿ} *©} ßäµğß3ºùç’4¢} *ª} ßš€è’4ŒÅÎÆ4¥} *«} ßÌËÎÆ4í’ú4¨} *¬} ¼ß­–’ú4ì‡“ú4«} 8­8ß¬“ú4Ş¾»ú4®| 8®8ßŞÄ»ú4ˆ°ùú4±| 8¯8ßˆ¶ùú4ä‹ƒû4´{ 8°8ßÄ‘ƒû4È‚“5·~ <8±o8ß¨ˆ“5·ÎÁ5º~ 8²8ß—ÔÁ5ã‚­È5½~ ü 8³ü ßãˆ­È5Åõ‚6À~ +´~ ß„ñ‚6ë†Ù¹6Ã~ +µ~ ßËŒÙ¹6İ§ñ6Æ~ +¶~ ÿ{OÚvâ§ñ6Ğõ”7É~ »·} ßğú”7Ÿ°©7Ì} *¸} ßÿµ©7ÏÉşÆ7Ï} *¹} ßïÏşÆ7İ½ÿ7Ò} *º} ßÄÿ7”¤Ğµ8Õ} *»} ßô©Ğµ8É•„Ñ8Ø} 8
+¼} ß©›„Ñ8÷³šÔ8Û} *½} ß×¹šÔ8·¨·ˆ9Ş} *¾} ß·®·ˆ9÷Õ¼9á} *¿} ß—–Õ¼9ÊÑÊò9ä} *À} ßªÜÊò9•àåŒ:ç} 8Á} ß•æåŒ:Ã¼ş:ê} *Â} ß£Âş:³û»Â:í} *Ã} ß³¼Â:Ï°Œö:ğ} *Ä} ßÏ®ö:ğ”Ï©;ó} *Å} 8ß°›Ï©;¯ŒĞ©;ö} 8Æ8ß¯’Ğ©;ÁÊø©;ù|  UÇpßÁĞø©;ë³¶ª;ü| 8È8ßËº¶ª;§Àª;ÿ{ 8/É§$ºïç’Àª;Œë¾;‚ÿ<8Êo~ ßÁ’ë¾;°º™¿;…~ 8Ë8ßğÀ™¿;ñ§Ùù;ˆ~ 8Ìü ß±­Ùù;¤†à±<‹~ +Í~ ßä‹à±<Íÿ§é<~ +Î~ ßí…¨é<öÜò =‘~ +Ï~ 8ßöáò =—åŞ¼=”~ 8Ğ} ß·êŞ¼=ûÀ=—} *Ñ} ßı…À=Ï§•ø=š} *Ò} ßï²•ø=‡­Û®>} *Ó} ß‡²Û®>àÎŸå> } *Ô} ß€ÔŸå>ÔÑØ€?£} 8
+Õ} ß”¹Ù€?‚âïƒ?¦} *Ö} ß¢èïƒ?ÅŒ¸?©} *×} ßå†Œ¸?õŞî?¬} *Ø} ßµäî?¹Ö¥¢@¯} *Ù} ß™Ü¥¢@ç½¼¼@²} 8Ú} ß‡Ä¼¼@õ—Õ¿@µ} *Û} ß•Õ¿@ü‰³ò@¸} *Ü} ßœ³ò@Üôû¥A»} *İ} ß¼úû¥AÏãÛA¾} *Ş} 8ßïîÛAáŸÛAÁ} 8ß¨$ßîæŸÛAà—ÈÛAÄ| 8à8ß ÈÛAêö…ÜAÇ| 8á8ßêü…ÜAæÏÜAÊ{ 8â8ß†ÕÜAÅé¯ğAÍ~ <8ão8ß¥ï¯ğAÔ³ŞğAĞ~ 8ä8ß”¹ŞğAÜÛ©BÓ~ ü påü ßÜ’Û©BŠĞïáBÖ~ +æ~ ßŠ•ğáBÓß¹™CÙ~ +ç~ ßÓä¹™C‰ÿ™ÒCÜ~ +è~ 8ß©…šÒCŒ¼†îCß~ Røà0
+é} ßŒÂ†îCûøšñCâ} *ê} ß›şšñCÛ¹×§Då} *ë} ßÛ¿×§DÕ’¡ŞDè} *ì} ßÕ˜¡ŞDòÌã”Eë} *í} ß’Òã”E¿íµ°Eî} 1bB	î} ßßòµ°EíŠÌ³Eñ} *ï} ßÌ³E…ôëèEô} *ğ} ßÅşëèEËâ‡F÷} *ñ} ß«è‡Fô®ÑFú} *ò} ß”´ÑF‚›ºëFı} /Àq	ó} ã¢¡ºëF¯åÒîF€ v	cr_} ô} ßëÒîF»À®¡Gƒ} *õ} ß›Æ®¡G¡¥ÖG†} *ö} ßÀç¥ÖGŸ´ÿ‰H‰} *÷} 8ßßºÿ‰HŞ¬€ŠHŒ} 8ø8ß³€ŠHğë¨ŠH| 8ù8ß°ñ¨ŠHúàæŠH’| 8ú8ßšçæŠHö¹ğŠH•{ 8û8ßÖ¿ğŠHõ³”ŸH˜~ D	8üo8ßõ¹”ŸHÄ‘ÃŸH›~ 8ı8ßä—ÃŸHï·ÂØH~ ü 8şü ßï½ÂØHÂàÕI¡~ +ÿ~ ßáåÕIš¦±ÉI¤~ +/€åSøßš±±ÉIÆûü€J§~ +~ 8ßÆı€J©ÃéœJª~ 8‚} ß‰ÉéœJøşıŸJ­} *ƒ} ßøƒşŸJ÷É»ÖJ°} *„} ß·Ï»ÖJ¶±‚K³} *…} ß–·‚K¼ÖéÄK¶} *†} ß¼áéÄKÖîàK¹} 8
+‡} ßÕãŸàK¤öµãK¼} *ˆ} ß„üµãK°•Í—L¿} *‰} ßğšÍ—LÚ¸èËLÂ} *Š} ßÚ¾èËLÇ”ıÿLÅ} *‹} ßÇšıÿLÖàššMÈ} »Œ} ß¶æššM„¿³MË} *} ßäÄ³MÓõÁÑMÎ} *} ß³ûÁÑM“²¡…NÑ} *} ßó¸¡…N¾’º¹NÔ} *} 8ßŞ˜º¹N½‰»¹N×} 8/‘pß»¹N¯ÿã¹NÚ| 8/’¨$ßÏ…ä¹N˜À¢ºNİ| 8_“¨5l…D	ßøÅ¢ºNµª¬ºNà{ 8/”¨$ßÕ°¬ºNĞ±ŞÎNã~ <8•oü ßĞ¶ŞÎNßÿŒÏNæ~ 8/–PIßÿ…ÏNñ¹†ˆOé~ ü 8—ü ß‘¿†ˆO±“¯ÁOì~ +˜~  Ïÿ¯ÁOÂÎøøOï~ +™~ ß¢ÔøøO±ùÄ°Pò~ +š~ 8ß±ÿÄ°P×±ÌPõ~ 8›} ß×¢±ÌP†ÜÅÏPø} *œ} ßæàÅÏPˆ‘„†Qû} *} ß¨–„†QÌ•ñ½Qş} *} ïìšñ½QÍÌ³ôQdŸ} ßÍÒ³ôQÇãæR„} 8
+ } ß‡éæR•—ı’R‡} *¡} ßÕœı’R’ã‘ÇRŠ} *¢} ß²é‘ÇRŒ¡±ûR} *£} ß«¦±ûRåì°S} *¤} ßíïì°Sµ¤‡ËS“} 8¥} ßµ©‡ËS‚üŸÎS–} *¦} ß‚‚ ÎSéÔÀT™} *§} ßÉÚÀTœ‡šµTœ} *¨} ßÛíšµTÄÖéTŸ} *©} 8ß¤ÜéT£Ï‘éT¢} 8ª8ßãÕ‘éTµŒºéT¥| 8«8ßÕ’ºéTŞˆøéT¨| 8¬8ßşøéT»äêT«{ 8­8ßûéêT›Ö”şT®~ <8®oÿ|OÚwÛÜ”şTê­ÃşT±~ 8¯8ßŠ³ÃşT–÷Ï¸U´~ ü 8°ü ßöüÏ¸Uİ¡ŞğU·~ +±~ ßı§ŞğUŞÃ¥¨Vº~ +²~ ß¾É¥¨VİŞïßV½~ +³~ 8ßıäïßVº›İûVÀ~ 8´} ßº¡İûV‰ØñşVÃ} *µ} ß©İñşVŸÔ¶WÆ} *¶} ßß§Ô¶Wõ›íWÉ} *·} ß®ú›íWÔß£XÌ} *¸} ßşÙß£X­‹š¿XÏ} 8
+¹} ßÍÖš¿X›í°ÂXÒ} *º} ßûò°ÂX¶æËöXÕ} *»} ßÖëËöX´Á¬YØ} *¼} ßôÆ¬Yû½¨àYÛ} *½} ßÛÃ¨àY·ÄúYŞ} 8¾} ß·“ÄúYçãÜıYá} *¿} ßçéÜıYüÉç°Zä} *À} ß¼Ïç°ZŠ‹àäZç} *Á} ßŠ‘àäZ¥âÄš[ê} *Â} 8ßÅğÄš[ÅáÅš[í} 8Ã8ß¥èÅš[¶Öîš[ğ| 8Ä8ßÖÛîš[À±­›[ó| 8Å8ßÀ·­›[“·›[ö{ 8Æ8ßı˜·›[ŒºÉ¯[ù~ <8Ço8ßì¿É¯[û¤ø¯[ü~ 8ÈpßÛªø¯[ìÆãè[ÿ~ ü 8Éü ïŒÌãè[¾ªï \‚	~ Ê~ ßŞîï \¨Ñ¸Ø\…~ +Ë~ ßˆ×¸Ø\é¾]ˆ~ +Ì~ 8ßÉÄ]ê¢“­]‹~ Rø|
+Í} ßŠ¨“­]Ûİ§°]} *Î} ß»ã§°]ö åæ]‘} *Ï} ßÖ¦åæ]îû¬^”} *Ğ} ß­^èÓïÓ^—} *Ñ} ßèÙïÓ^Í±§ï^š} 8
+Ò} ß­·§ï^Á½ò^} *Ó} ßÇ½ò^äßÿ§_ } *Ô} ßäêÿ§_ÅÓÜ_£} *Õ} ßåØÜ_è’·`¦} *Ö} ßè˜·`£¡×ª`©} 8×} ßƒ¦×ª`’îï­`¬} *Ø} ßòóï­`Èî÷à`¯} *Ù} ß¨õ÷à`²¹–a²} *Ú} ßÍ‘º–a–¸—Êaµ} *Û} 8ß¶½—ÊaÖ®˜Êa¸} QoÜ8ßö´˜Êa‡ãÀÊa»| 8İ8ß‡éÀÊañØşÊa¾| 8Ş8ßÑßşÊaî´ˆËaÁ{ 8ß8ß»ˆËa¬ÛºßaÄ~ D	8àopßìàºßaû¼éßaÇ~ 8á8 ÏÂéßaÑâñ˜bÊ~ ü 8âü ßñçñ˜bÏ‘‰ÑbÍ~ +ã~ ßï—‰ÑbõÈä‰cĞ~ +ä~ ßÕÓä‰c™®ÁcÓ~ +å~ 8ß¯®ÁcùÊ™İcÖ~ 8æ} ßùÏ™İcÉ‰®àcÙ} *ç} ß‰®àcÕêë–dÜ} *è} ßµğë–dñ³Ídß} *é} ß½ö³Íd—± „eâ} *ê} ß—¾ „eÎúÄ eå} 8
+ë} ß­êÅ eñÛ£eè} *ì} ß½öÛ£eò“ñ×eë} *í} ß’šñ×eÄíŒfî} *î} ßÄóŒf¸¦¦Àfñ} *ï} ßø«¦ÀfîšÀÚfô} 8ğ} ßÎ ÀÚfÜãØİf÷} *ñ} ß¼éØİfğñ‘gú} *ò} ß°‡ñ‘gÀÁºÅgı} *ó} ïÀÇºÅgÈˆœùg€
+ˆÖôô} 8ß¨œùgèÿœùgƒ} 8õ8ßÈ†ùg™õÅùg†| ˆUöà0ß™ûÅùgƒ±„úg‰| P©ª÷8Æßƒ·„úgáÇŠúgŒ{ ÏR56(@5Pğ[ü@_ğ ø7ßáÍŠúgò¬ƒ‡h} ;/ê~ _  ùnû ßÒ²ƒ‡h¨ù ‡h’~ N†/Àz} 	ú6} ßÈş ‡hşå¡«h•} g“} ûú ßŞë¡«h‹ÑÙÎh˜} *ü} ßê‘ÚÎhÉ’‰òh›} *ı} ß©˜‰òhÑœø•i} *ş} ßñ¡ø•ií®§i¡} / =q	ÿ} ßÍ”®§i²â«©i¤} */€Š>îßòè«©iå³Ëi§} *} ßíê³Ëi†ğÀíiª} *‚} ßæõÀíi€òÌj­} *ƒ} ß€÷Ìjçõä j°} /Ğq	„} ßçúä jëä¢j³} *…} ß‹ˆä¢jˆĞµÃj¶} *†} ß¨ÖµÃjáö‘äj¹} *‡} ßáû‘äj¢å‹†k¼} *ˆ} ßâğ‹†kŠãÅ–k¿} /¨q	‰} ßªèÅ–kî’Å˜kÂ} *Š} ßÎ˜Å˜k¯çÚ·kÅ} *‹} ß¯íÚ·kÌé¬ØkÈ} *Œ} ßËÙ­Økàø—ùkË} *} 2ßÀÿ—ùkŸÏ˜ùkÎ} 2(p	/=ß¿Õ˜ùk·Ğ¯ùkÑ| 2O| 	/2ß·Ö¯ùküëùkÔ| 2/=ó:Ú4¤âæôÃ´x"ñ@€€€À…€@H ² Û¤  (€ˆ
+;< ÿ5¦ÏÛ·áäª“= I€àñ#= y Ôæè¸úkßÍËúkÛõ 	z ³€‰z ( y 9y ÿ 3œ¥­ûkÜµ­ûkÜ< IN; ò3jÚ.¤¿†ÜˆÑóùk×: vÿÿÿÿ8ô ÿÊ 
+7jÚ2¥î±lŸ²lı
+  ( 5 !
+ õ  
+"0â®„®Í†®Ÿ0g84@ÂÉ$ ßÂ£®àõ¤®¤$ ÏÖÁÿ¸ÙÁ©$ ß­©éÁü¹ëÁæ$ ß•¥ÜÚŸÏßÚë$ ÜíàãÚ®ğäÚï$ Ñ0â‘áÉ„ s08 @ h1! aùö· /0
+! aĞ¸Â ! aÒš°l /0B a¦ëÏl ! a«üŞl )0B ÷ 0âºÓ×bÖÆˆ… 08‘Êò!0â€Ê„˜†ã„# # “è¥Ê„€Óà# # ¢¥¤ÏŠä‹ÑŠF # ±¨¥ÑŠÒâ•ïŒ # ±ÒâÎ‹ÍŠŸÂ# # ¢òšœĞüÀœĞ# 5 @nÒ ¢œğĞÔ±Ñ# !F ±¢¡êš¯Äêši F  ¢ôÒÁÜÇ©ôÜ# <$@i ¯ÒØÕİ¡ÔÛİ# ŸèŞÛİÁ†ã# „Îãİ¦Ú# <%@i ¢©¡“âÈÚ§ãi #  ¯Šæ§ãÇÈ·ä# ¯…Ó·äŞÎÂå# “­¶Ãå­ÂŞ# &;“ÅŠîåì˜î# ; ±²«Õşk„àÕşk^¯  “ÃìÕşk ¨İ# <G@õ ŸÀÄİşkĞêè# ±éìçŒl´Œ°li H¯ “Á“±löäÏ# K# “Ê²lŒ²# Ò  ¢Úˆ‘‰š…©‰ßa@ h¸³@H—à–‰¦ÍÂ# )àŠ# “Õåå„İåıHi@ hø‰# “ ïå„¼ü# # “†„Š…°ö­ÔŒ ºF “Ù¦ÈĞãöá%°@ hĞ±€À…€@Ñ¶ô ´
+	[Unknown]
+ ôG kernel module]
+[Max depth]
+[Broken backtraces]
+[Called from Java]
+
+GpuMetrics
+
+Soc ğmm_
+task_submit
+class_id
+	syncpt  ğthresh
+pid
+tid
+GenericCounters
+FT‡ Ò
+ETW
+DlaKmd ö	Chunk Allocation
+TLS a òCNVTX profiling started
+[NSys Comms]
+*1TaskRunner
+"Thread name service initializh @ 1]
+ ğ stream redirect]
+Loadq ÿ plugins
+OpenGL‹   l _CUDA9   7 àCUPTI worker gCad
++
+,= ñdata flush on cuInit finished
+cuM-3GetÚ  Mode
+cuDe   Ruid
+u ¢Instrument/ ğ Resource Manage  ‰ °ontext crea¸acudaMáğ_v3020
+/_Z19normRe_u8_ŞòIfEvPKhPT_xi10NormParams
+7_Z18conv_­0 b10Conv( cPKT_S3 CPS1_| Semcpy| É*_Z14maxpoolG FPoolG > º CFree<  2Get@ğProperties_v12000
+  aEventCü 7  cRecord !Š ;avgŠ 0iiiÈ ğ PS0_
+cuLibraryÂeData
+ AGetK Ó
+ ğGetName
+Lazy Funcb = ¯ing
+Xvoid y ğ<float>(const unsigned char *, T1 Along v, int,  ?)
+U   ‚‚daLaunchŸ 0_v7'g_Z9fc}ó ¡S2_S2_Pf
+`¨ ğ§ ò,n#st¢ ¿ ®    >)
+] £
+_Z11topkš – QfPi
+8 
+4‹ 6
+s g 5 !
+;J 
+ôJ T À M 
+8 !
+QM IH T  ş 	N '
+0
+(— 
+ < 6   = 2  
+ü€Synchronêÿ dDestro›Û‚Unload
+ƒbBufferê/
+)
+ëprocess exit
++ gcuCtx™ +
+*+ 
+[û analysis stop
+ W  ñYC:/Program Files/NVIDIA CorporrğU/Nsight Systems 2026.3.2/target-windows-x64/config.ini
+ 
+tD:/PhotonUser/AppData/Local/Temp/2/nvidia/ÚBht_sc ò/quadd_session_106004/ğ%s/stdout_15db-57ba-acbf-655c.log
+¾Tesla T4 | fp32 |"v=£ñ | set=dev (500 images) | batch 0 ó 0 warm-up + 1 timed | median 26734.93 ms | 18.7E Ğ/s
+wrote out\(Æ/logits.bin, Ltop5 ¿iming.json
+7H?err7%PÙ haRİ. 0opp #'PÓ88 was lP“ed by thed@er
+2	ron inje÷l;	`ed suc!ƒfully.
+*²4 ‘, "…ˆQs hol(	4o
+0rwill be© ed•BCudañ ñerStop() call. See --Ó€-on-cudaÊ ( pstop toMñtrol this behavior.
+Í2ed ä Y: C:\a\a\a\añ\cupti64_134.dll
+&Enab
+ñ Qfor dG	c graph˜!
+(P£:Number ofË e9sÑÓduced: 	1321, bs: 20.
+tf hardware“  ¹
+âis not support‚>ğñ. A legacy (soft< i÷	1ed)J eh`collecE  " ?ead² 4² A4No 8æ _ d. DoesË œA use, c?
+8No £8 . 8?
+'^-DA?  ^À291.
+EOS run|M!ie…~m1Q have\Dbeen’@ cor; JTª J y ğ † Q?€ R@NO …À…€@PQ P@ROF
+
+ ø‰€À…€@
+
+ àŠ€À…€@
+
+ Ğ±€À…€@
+
+ ¸³€À…€@
+
+ ¸º€À…€@·
+¢€€€€€€@—:±NVIDIA Tesla T4  *$00000000-0000-0000-0000-0000000000000éÊq: H P X ` h p x ‚ Š  ˜   ¨ ° ¸ À È Ğ Ø à è ğ ø € ˆ  ˜   ¨ ° ¸ À È Ğ Ø à è ø ‚ :ì Tesla T40000:00:1e.0 *$670c34d8-51bd-ba67-1c0f-bd4f487575390–¿:TU104H P€€€X€€ğÿ;`€ ´ª¨	h€ó•öp(x ‚ Š ˜   ¨¡°¸€€ÀÈ€€Ğ€€Ø€€à€€è€€ğ ø€ ˆ€˜€ €¨@°ÿÿÿÿ¸ÿÿÀÿÿÈĞØàè ø ‚Turingˆ :¿Microsoft Basic Render Driver  *$00000000-0000-0000-0000-0000000000000¡¾: H P X ` h p x ‚ Š  ˜   ¨ ° ¸ À È Ğ Ø à è ğ ø € ˆ  ˜   ¨ ° ¸ À È Ğ Ø à è ø ‚ J0  X*$670c34d8-51bd-ba67-1c0f-bd4f487575390(8Pr  X( 08 @ H P ` h p z  X(0 8z  X(0 8z  X(0 8z  X(0ûÿÿÿ8z
+  X(0 8z	  X(0 8z  X(0 8
+lz4ñë
+ÒvœÓŞ›™¡’Æv
+°t"Ùs"  (2 : P€X *¢= cudaGetLastErrorcudaHostGetDevicePointercudaSetupArgumentcudaConfigureCallcudaArrayGetInfocudaChooseDevicecudaCreateChannelDesccudaD3D10GetDevicecudaD3D10GetDevicescudaD3D10GetDirect3DDevicecudaD3D10ResourceGetMappedArraycudaD3D10ResourceGetMappedPitch!cudaD3D10ResourceGetMappedPointercudaD3D10ResourceGetMappedSize%cudaD3D10ResourceGetSurfaceDimensionscudaD3D10ResourceSetMapFlagscudaD3D10SetDirect3DDevicecudaD3D11GetDevicecudaD3D11GetDevicescudaD3D11GetDirect3DDevicecudaD3D11SetDirect3DDevicecudaD3D9BegincudaD3D9EndcudaD3D9GetDevicecudaD3D9GetDevicescudaD3D9GetDirect3DDevicecudaD3D9ResourceGetMappedArraycudaD3D9ResourceGetMappedPitch cudaD3D9ResourceGetMappedPointercudaD3D9ResourceGetMappedSize$cudaD3D9ResourceGetSurfaceDimensionscudaD3D9ResourceSetMapFlagscudaD3D9SetDirect3DDevicecudaDeviceCanAccessPeercudaDeviceDisablePeerAccesscudaDeviceEnablePeerAccesscudaDeviceGetAttributecudaDeviceGetByPCIBusIdcudaDeviceGetCacheConfigcudaDeviceGetLimitcudaDeviceGetP2PAttributecudaDeviceGetPCIBusIdcudaDeviceGetSharedMemConfig cudaDeviceGetStreamPriorityRangecudaDeviceSetCacheConfigcudaDeviceSetLimitcudaDeviceSetSharedMemConfigcudaDriverGetVersioncudaEventElapsedTimecudaFuncGetAttributescudaFuncSetAttributecudaFuncSetCacheConfigcudaFuncSetSharedMemConfigcudaGetChannelDesccudaGetDevicecudaGetDeviceCountcudaGetDeviceFlagscudaGetErrorNamecudaGetErrorStringcudaGetExportTablecudaGetMipmappedArrayLevel cudaGetSurfaceObjectResourceDesccudaGetSurfaceReferencecudaGetSymbolAddresscudaGetSymbolSizecudaGetTextureAlignmentOffset cudaGetTextureObjectResourceDesc$cudaGetTextureObjectResourceViewDesccudaGetTextureObjectTextureDesccudaGetTextureReferencecudaGLGetDevicescudaGLSetBufferObjectMapFlagscudaGLSetGLDevice%cudaGraphicsResourceGetMappedEglFrame+cudaGraphicsResourceGetMappedMipmappedArray$cudaGraphicsResourceGetMappedPointercudaGraphicsResourceSetMapFlags%cudaGraphicsSubResourceGetMappedArraycudaHostGetFlagscudaIpcGetEventHandlecudaIpcGetMemHandlecudaIpcOpenEventHandlecudaMemAdvisecudaMemRangeGetAttributecudaMemRangeGetAttributes-cudaOccupancyMaxActiveBlocksPerMultiprocessor6cudaOccupancyMaxActiveBlocksPerMultiprocessorWithFlagscudaPeekAtLastErrorcudaPeerGetDevicePointercudaPointerGetAttributescudaProfilerInitializecudaRuntimeGetVersioncudaSetDevicecudaSetDeviceFlagscudaSetDoubleForDevicecudaSetDoubleForHostcudaSetValidDevicescudaStreamGetFlagscudaStreamGetFlags_ptszcudaStreamGetPrioritycudaStreamGetPriority_ptszcudaStreamQuerycudaThreadExitcudaThreadGetCacheConfigcudaThreadGetLimitcudaThreadSetCacheConfigcudaThreadSetLimitcudaVDPAUGetDevicecudaVDPAUSetVDPAUDevicecudaWGLGetDevice__cudaInitModule__cudaPopCallConfiguration__cudaPushCallConfiguration__cudaRegisterFatBinary__cudaRegisterFatBinaryEnd__cudaRegisterFunction__cudaRegisterManagedVar__cudaRegisterSurface__cudaRegisterTexture__cudaRegisterVar__cudaUnregisterFatBinarycu64Array3DGetDescriptorcu64ArrayGetDescriptorcu64D3D10ResourceGetMappedPitch!cu64D3D10ResourceGetMappedPointercu64D3D10ResourceGetMappedSize%cu64D3D10ResourceGetSurfaceDimensionscu64D3D9ResourceGetMappedPitch cu64D3D9ResourceGetMappedPointercu64D3D9ResourceGetMappedSize$cu64D3D9ResourceGetSurfaceDimensionscu64DeviceTotalMem$cu64GraphicsResourceGetMappedPointercu64MemGetAddressRangecu64MemHostGetDevicePointercu64ModuleGetGlobalcu64TexRefGetAddresscu64TexRefSetAddresscu64TexRefSetAddress2DcuArray3DGetDescriptorcuArray3DGetDescriptor_v2cuArrayGetDescriptorcuArrayGetDescriptor_v2cuCtxAttachcuCtxDetachcuCtxDisablePeerAccesscuCtxEnablePeerAccesscuCtxGetApiVersioncuCtxGetCacheConfigcuCtxGetCurrentcuCtxGetDevicecuCtxGetFlagscuCtxGetLimitcuCtxGetSharedMemConfigcuCtxGetStreamPriorityRangecuCtxPopCurrentcuCtxPopCurrent_v2cuCtxPushCurrentcuCtxPushCurrent_v2cuCtxSetCacheConfigcuCtxSetLimitcuCtxSetSharedMemConfigcuD3D10GetDevicecuD3D10GetDevicescuD3D10GetDirect3DDevicecuD3D10ResourceGetMappedArraycuD3D10ResourceGetMappedPitch cuD3D10ResourceGetMappedPitch_v2cuD3D10ResourceGetMappedPointer"cuD3D10ResourceGetMappedPointer_v2cuD3D10ResourceGetMappedSizecuD3D10ResourceGetMappedSize_v2#cuD3D10ResourceGetSurfaceDimensions&cuD3D10ResourceGetSurfaceDimensions_v2cuD3D10ResourceSetMapFlagscuD3D11GetDevicecuD3D11GetDevicescuD3D11GetDirect3DDevicecuD3D9Begin	cuD3D9EndcuD3D9GetDevicecuD3D9GetDevicescuD3D9GetDirect3DDevicecuD3D9ResourceGetMappedArraycuD3D9ResourceGetMappedPitchcuD3D9ResourceGetMappedPitch_v2cuD3D9ResourceGetMappedPointer!cuD3D9ResourceGetMappedPointer_v2cuD3D9ResourceGetMappedSizecuD3D9ResourceGetMappedSize_v2"cuD3D9ResourceGetSurfaceDimensions%cuD3D9ResourceGetSurfaceDimensions_v2cuD3D9ResourceSetMapFlagscuDeviceCanAccessPeercuDeviceComputeCapabilitycuDeviceGetcuDeviceGetAttributecuDeviceGetByPCIBusIdcuDeviceGetCountcuDeviceGetNamecuDeviceGetP2PAttributecuDeviceGetPCIBusIdcuDeviceGetUuidcuDevicePrimaryCtxGetStatecuDevicePrimaryCtxReleasecuDevicePrimaryCtxResetcuDevicePrimaryCtxRetaincuDevicePrimaryCtxSetFlagscuDeviceTotalMemcuDeviceTotalMem_v2cuDriverGetVersioncuEventElapsedTimecuFuncGetAttributecuFuncSetAttributecuFuncSetBlockShapecuFuncSetCacheConfigcuFuncSetSharedMemConfigcuFuncSetSharedSizecuGetErrorNamecuGetErrorStringcuGetExportTablecuGLGetDevicescuGLGetDevices_v2cuGLSetBufferObjectMapFlags#cuGraphicsResourceGetMappedEglFrame)cuGraphicsResourceGetMappedMipmappedArray"cuGraphicsResourceGetMappedPointer%cuGraphicsResourceGetMappedPointer_v2cuGraphicsResourceSetMapFlags cuGraphicsResourceSetMapFlags_v2#cuGraphicsSubResourceGetMappedArraycuIpcGetEventHandlecuIpcGetMemHandlecuIpcOpenEventHandlecuLinkAddDatacuLinkAddData_v2cuLinkAddFilecuLinkAddFile_v2cuMemAdvisecuMemGetAddressRangecuMemGetAddressRange_v2cuMemHostGetDevicePointercuMemHostGetDevicePointer_v2cuMemHostGetFlagscuMemPeerGetDevicePointercuMemRangeGetAttributecuMemRangeGetAttributescuMipmappedArrayGetLevelcuModuleGetFunctioncuModuleGetGlobalcuModuleGetGlobal_v2cuModuleGetSurfRefcuModuleGetTexRefcuNNSetAllocatorcuNVNbufferGetPointercuNVNtextureGetArray+cuOccupancyMaxActiveBlocksPerMultiprocessor4cuOccupancyMaxActiveBlocksPerMultiprocessorWithFlags cuOccupancyMaxPotentialBlockSize)cuOccupancyMaxPotentialBlockSizeWithFlagscuParamSetfcuParamSeticuParamSetSizecuParamSetTexRefcuParamSetvcuPointerGetAttributecuPointerGetAttributescuPointerSetAttributecuProfilerInitializecuStreamGetCtxcuStreamGetCtx_ptszcuStreamGetFlagscuStreamGetFlags_ptszcuStreamGetPrioritycuStreamGetPriority_ptszcuStreamQuerycuStreamQuery_ptszcuSurfObjectGetResourceDesccuSurfRefGetArraycuSurfRefGetFormatcuSurfRefSetArraycuSurfRefSetFormatcuTexObjectGetResourceDesccuTexObjectGetResourceViewDesccuTexObjectGetTextureDesccuTexRefGetAddresscuTexRefGetAddress_v2cuTexRefGetAddressModecuTexRefGetArraycuTexRefGetBorderColorcuTexRefGetFilterModecuTexRefGetFlagscuTexRefGetFormatcuTexRefGetMaxAnisotropycuTexRefGetMipmapFilterModecuTexRefGetMipmapLevelBiascuTexRefGetMipmapLevelClampcuTexRefGetMipmappedArraycuTexRefSetAddresscuTexRefSetAddress_v2cuTexRefSetAddress2DcuTexRefSetAddress2D_v2cuTexRefSetAddress2D_v3cuTexRefSetAddressModecuTexRefSetArraycuTexRefSetBorderColorcuTexRefSetFilterModecuTexRefSetFlagscuTexRefSetFormatcuTexRefSetMaxAnisotropycuTexRefSetMipmapFilterModecuTexRefSetMipmapLevelBiascuTexRefSetMipmapLevelClampcuTexRefSetMipmappedArraycuVDPAUGetDevicecuWGLGetDevice  0 8 @ Jÿÿ R  ZØ à2ï5
+glClearBufferfi
+glBlitFramebuffer
+glDrawElementsIndirect
+glComputeStreamNV
+*glMultiDrawElementsIndirectBindlessCountNV
+glCallCommandListNV
+glBlitFramebufferEXT
+glFenceSyncStreamNV
+glBlitFramebufferNV
+glClearBufferData
+glBlitNamedFramebuffer
+glDrawBuffersATI
+glCopyMultiTexImage2DEXT
+glClear
+glFramebufferTexture3DEXT
+glClearAccum
+glClearBufferfv
+glClearBufferiv
+glDrawElementsInstancedARB
+glClearBufferSubData
+glCoverFillPathNV
+glClearBufferuiv
+glClearColor
+glClearColorIiEXT
+glClearColorIuiEXT
+glDrawCommandsAddressNV
+glDrawTexfvOES
+glClearColorx
+glClearDepth
+glReadnPixelsKHR
+glClearDepthdNV
+glClearDepthf
+glFenceSync
+glClearTexImageEXT
+glGetQueryIndexediv
+glClearDepthx
+glXImportContextEXT
+glClearIndex
+eglCreateContext
+glDrawArraysInstancedARB
+glCoverStrokePathNV
+glQueryCounter
+glClearNamedBufferData
+glQueryCounterEXT
+glClearNamedBufferDataEXT
+$glDrawArraysInstancedBaseInstanceEXT
+glCopyConvolutionFilter1D
+glClearNamedBufferSubData
+glDrawArraysInstancedNV
+-glDrawElementsInstancedBaseVertexBaseInstance
+glDrawArraysInstanced
+glClearNamedBufferSubDataEXT
+glClearNamedFramebufferfi
+glDrawBuffers
+glClearTexSubImage
+glPopDebugGroup
+ glListDrawCommandsStatesClientNV
+glClearNamedFramebufferfv
+glClearNamedFramebufferiv
+glClearNamedFramebufferuiv
+glClearStencil
+ glMultiDrawElementsIndirectCount
+glDrawElements
+glClearTexImage
+glClearTexSubImageEXT
+glCopyTextureSubImage1DEXT
+glClientWaitSync
+glDispatchComputeIndirect
+glPushDebugGroup
+glGenerateTextureMipmap
+glCopyPathNV
+glDispatchComputeGroupSizeARB
+glCoverFillPathInstancedNV
+glDrawMeshTasksIndirectNV
+glCoverStrokePathInstancedNV
+!glDrawArraysInstancedBaseInstance
+glDispatchCompute
+glDrawBuffer
+glDrawArrays
+glCopyBufferSubDataNV
+glDrawArraysEXT
+glDrawArraysIndirect
+0glDrawElementsInstancedBaseVertexBaseInstanceEXT
+glDrawArraysInstancedEXT
+(glMultiDrawArraysIndirectBindlessCountNV
+glDrawCommandsNV
+glDrawBuffersARB
+glFramebufferTexture3D
+glDrawBuffersNV
+glMultiDrawArraysIndirectEXT
+glDrawCommandsStatesAddressNV
+glMultiDrawElements
+glDrawCommandsStatesNV
+glMapBuffer
+glDrawElementsBaseVertex
+glCopyTexSubImage2D
+glReadnPixels
+glDrawElementsBaseVertexEXT
+glMapBufferOES
+glDrawElementsBaseVertexOES
+glPopDebugGroupKHR
+glDrawElementsInstanced
+#glDrawElementsInstancedBaseInstance
+&glDrawElementsInstancedBaseInstanceEXT
+!glDrawElementsInstancedBaseVertex
+$glDrawElementsInstancedBaseVertexEXT
+$glDrawElementsInstancedBaseVertexOES
+glDrawElementsInstancedEXT
+glDrawElementsInstancedNV
+glDrawMeshTasksNV
+glDrawPixels
+glDrawRangeElements
+glPushDebugGroupKHR
+glDrawRangeElementsBaseVertex
+ glDrawRangeElementsBaseVertexEXT
+glCopyTextureSubImage1D
+ glDrawRangeElementsBaseVertexOES
+glMultiDrawArrays
+glDrawRangeElementsEXT
+glDrawTexfOES
+wglDrawBufferRegion
+glDrawTexiOES
+glDrawTexivOES
+glDrawTexsOES
+glDrawTexsvOES
+glDrawTextureNV
+glDrawTexxOES
+glDrawTexxvOES
+glDrawTransformFeedback
+glDrawTransformFeedbackEXT
+ glDrawTransformFeedbackInstanced
+#glMultiDrawMeshTasksIndirectCountNV
+#glDrawTransformFeedbackInstancedEXT
+glDrawTransformFeedbackNV
+glDrawTransformFeedbackStream
+&glDrawTransformFeedbackStreamInstanced
+glPushDebugGroupOES
+glFinish
+glFinishFenceNV
+glFlush
+glFramebufferDrawBufferEXT
+glXMakeCurrent
+glFramebufferTextureOES
+glFramebufferDrawBuffersEXT
+glGenerateMipmap
+glGenerateMipmapEXT
+glGenerateMipmapOES
+glGenerateMultiTexMipmapEXT
+glGenerateTextureMipmapEXT
+glGetQueryObjecti64v
+glGetQueryObjecti64vEXT
+glGetQueryObjectiv
+glGetQueryObjectivARB
+glGetQueryObjectui64v
+glStencilFillPathNV
+glGetQueryObjectui64vEXT
+glMultiDrawArraysIndirectAMD
+glGetQueryObjectui64vNV
+glGetQueryObjectuiv
+glStencilStrokePathInstancedNV
+glGetQueryObjectuivARB
+glGetQueryObjectuivEXT
+glFramebufferTextureLayer
+glFramebufferTexture1D
+
+glIsPathNV
+glIsPointInFillPathNV
+glIsPointInStrokePathNV
+glMulticastBlitFramebufferNV
+glMulticastWaitSyncNV
+glMultiDrawArraysEXT
+glMultiDrawArraysIndirect
+#glMultiDrawArraysIndirectBindlessNV
+glMultiDrawArraysIndirectCount
+!glMultiDrawArraysIndirectCountARB
+glMultiDrawElementsBaseVertex
+glMultiDrawElementsEXT
+glMultiDrawElementsIndirect
+glXSwapBuffers
+glMapNamedBufferRange
+glMultiDrawElementsIndirectAMD
+%glMultiDrawElementsIndirectBindlessNV
+glXMakeContextCurrent
+glGetQueryBufferObjectiv
+#glMultiDrawElementsIndirectCountARB
+glMultiDrawElementsIndirectEXT
+glFramebufferTextureFaceEXT
+glMultiDrawMeshTasksIndirectNV
+glNamedFramebufferDrawBuffer
+glNamedFramebufferDrawBuffers
+glPointAlongPathNV
+glQueryCounterNV
+glReadnPixelsARB
+glReadnPixelsEXT
+glReadPixels
+glSignalSemaphoreEXT
+glStencilFillPathInstancedNV
+glStencilStrokePathNV
+%glStencilThenCoverFillPathInstancedNV
+glStencilThenCoverFillPathNV
+'glStencilThenCoverStrokePathInstancedNV
+glStencilThenCoverStrokePathNV
+glTransformPathNV
+glWaitSemaphoreEXT
+
+glWaitSync
+glPopDebugGroupOES
+glWaitSyncStreamNV
+SwapBuffers
+wglCreateContext
+wglCreateContextAttribsARB
+wglCreateLayerContext
+wglSwapBuffers
+glBindFramebuffer
+glBindFramebufferEXT
+glBindFramebufferOES
+glCopyBufferSubData
+glCopyColorSubTable
+glCopyColorTable
+glCopyConvolutionFilter2D
+glCopyImageSubData
+glCopyImageSubDataEXT
+glCopyImageSubDataNV
+glCopyImageSubDataOES
+glCopyMultiTexSubImage1DEXT
+eglSwapBuffers
+glCopyMultiTexSubImage2DEXT
+glGetQueryivARB
+glDebugMessageInsertKHR
+glCopyMultiTexSubImage3DEXT
+glCopyNamedBufferSubData
+glCopyPixels
+glCopyTexImage1D
+glCopyTexSubImage3DEXT
+glCopyTexImage2D
+glCopyTexSubImage1D
+glCopyTexSubImage3D
+glCopyTexSubImage3DNV
+glCopyTextureImage1DEXT
+glFramebufferTextureFaceARB
+glCopyTextureImage2DEXT
+glCopyTextureSubImage2D
+eglMakeCurrent
+glCopyTextureSubImage2DEXT
+glCopyTextureSubImage3D
+glXCreateContext
+glCopyTextureSubImage3DEXT
+glDebugMessageInsert
+glDebugMessageInsertARB
+glDebugMessageInsertOES
+glFramebufferRenderbuffer
+glFramebufferRenderbufferEXT
+glFramebufferRenderbufferOES
+glFramebufferTexture
+wglMakeCurrent
+glFramebufferTextureLayerEXT
+glFramebufferTexture1DEXT
+glFramebufferTexture2D
+glFramebufferTexture2DEXT
+glXDestroyContext
+glFramebufferTexture2DOES
+glFramebufferTextureARB
+glFramebufferTextureEXT
+glFramebufferTextureLayerARB
+glFramebufferTextureLayerNV
+glGetBufferSubData
+glGetBufferSubDataARB
+glGetQueryBufferObjecti64v
+glGetQueryBufferObjectui64v
+glGetQueryBufferObjectuiv
+glGetQueryiv
+glGetQueryivEXT
+glMapBufferARB
+glMapBufferRange
+glMapBufferRangeEXT
+glXCreateNewContext
+glMapNamedBuffer
+glMapNamedBufferEXT
+glMapNamedBufferRangeEXT
+glMemoryBarrier
+glMemoryBarrierByRegion
+glMemoryBarrierEXT
+glMemoryBarrierStreamNV
+glMulticastCopyBufferSubDataNV
+glMulticastCopyImageSubDataNV
+glXCreateContextAttribsARB
+glXCreateContextWithConfigSGIX
+glXFreeContextEXT
+wglDeleteContext
+wglMakeContextCurrentARB
+wglMakeContextCurrentEXT
+eglDestroyContext
+eglSwapBuffersWithDamageKHR: brè€ñ(€008Òª²ò ‚ 08@JLocal (CLI)REC2AMAZ-S633PJ1¢$9c21218c-8833-48ad-9084-b2b4ccd77238ª106004R‡nsys profile --stats=true -o prof starter\build\Release\engine.exe --pack C:\resnet18\resnet18_pack --set dev --out out\prof --batch 32Z1D:\PhotonUser\Downloads\resnet18\resnet18_project‚ê6D:\PhotonUser\Downloads\resnet18\resnet18_project\profÒ ØâcolumnÈ’ 
+›½°Éß¾š¡¢½
+ˆ½
+ starter\build\Release\engine.exe--packC:\resnet18\resnet18_pack--setdev--outout\prof--batch321D:\PhotonUser\Downloads\resnet18\resnet18_project *õG
+
+VisualStudioVersion18.0
+!
+ALLUSERSPROFILEC:\ProgramData
+<
+AppStream_Session_ID$f454eca3-aec7-4110-901f-52b5225ad1da
+
+UCRTVersion10.0.26100.0
+5
+AppStream_Resource_NameAu26_GPUCompute_TestFleet1
+
+SESSIONNAMEConsole
+(
+APPDATAD:\PhotonUser\AppData\Roaming
+G
+AppStreamDynamicCatalogDatabase$6a07833c-de95-4b6f-8821-8660171d3d90
+n
+AppStream_Image_ArnWarn:aws:appstream:us-west-2:690716594153:image/au26_GPUCompute_g4dn-xlarge-finalproject
+
+VCToolsVersion14.51.36231
+m
+PSModulePath]C:\Windows\system32\WindowsPowerShell\v1.0\Modules;C:\Program Files\WindowsPowerShell\Modules
+
+__DOTNET_ADD_64BIT1
+%
+WindowsSDKLibVersion10.0.26100.0\
+6
+AppStream_Instance_Typestream.graphics.g4dn.xlarge
+ 
+AppStream_Resource_Typefleet
+3
+CommonProgramW6432C:\Program Files\Common Files
+
+VSCMD_ARG_TGT_ARCHx64
+>
+&AppStream_Session_Reservation_DateTime2026-12-11T23:04:13Z
+
+OS
+Windows_NT
+2
+AppStream_Stack_NameAu26_GPUCompute_TestStack1
+%
+AppStream_UserNamepriyar19@uw.edu
+
+Framework40Versionv4.0
+V
+ExtensionSdkDirCC:\Program Files (x86)\Microsoft SDKs\Windows Kits\10\ExtensionSDKs
+&
+AppStream_User_Access_Modeuserpool
+
+
+AWS_Region	us-west-2
+
+CommandPromptTypeNative
+3
+CommonProgramFilesC:\Program Files\Common Files
+@
+WindowsSdkBinPath+C:\Program Files (x86)\Windows Kits\10\bin\
+>
+CommonProgramFiles(x86)#C:\Program Files (x86)\Common Files
+
+PROMPT$P$G
+e
+VCToolsInstallDirPC:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\
+J
+PROCESSOR_IDENTIFIER2Intel64 Family 6 Model 85 Stepping 7, GenuineIntel
+
+COMPUTERNAMEEC2AMAZ-S633PJ1
+
+USERNAME
+PhotonUser
+&
+ComSpecC:\Windows\system32\cmd.exe
+E
+	CUDA_PATH8C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.4
+
+PROCESSOR_LEVEL6
+K
+CUDA_PATH_V13_48C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.4
+O
+	DevEnvDirBC:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\
+4
+
+DriverData&C:\Windows\System32\Drivers\DriverData
+
+PUBLICC:\Users\Public
+7
+FrameworkDir64%C:\Windows\Microsoft.NET\Framework64\
+%
+E starter\build\Release\engine.exe
+
+Platformx64
+
+EC2LAUNCH_TELEMETRY1
+
+PROCESSOR_REVISION5507
+ë
+EXTERNAL_INCLUDEÖC:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include;C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\ATLMFC\include;C:\Program Files\Microsoft Visual Studio\18\Community\VC\Auxiliary\VS\include;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\um;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\shared;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\winrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\cppwinrt
+5
+FrameworkDir%C:\Windows\Microsoft.NET\Framework64\
+
+FrameworkVersion
+v4.0.30319
+*
+TEMP"D:\PhotonUser\AppData\Local\Temp\2
+ 
+FrameworkVersion64
+v4.0.30319
+â
+INCLUDEÖC:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include;C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\ATLMFC\include;C:\Program Files\Microsoft Visual Studio\18\Community\VC\Auxiliary\VS\include;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\um;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\shared;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\winrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\cppwinrt
+ 
+ProgramFilesC:\Program Files
+
+	HOMEDRIVED:
+
+HOMEPATH\PhotonUser
+À
+LIB¸C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\ATLMFC\lib\x64;C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\lib\x64;C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\ucrt\x64;C:\Program Files (x86)\Windows Kits\10\\lib\10.0.26100.0\\um\x64
+Ü
+LIBPATHĞC:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\ATLMFC\lib\x64;C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\lib\x64;C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\lib\x86\store\references;C:\Program Files (x86)\Windows Kits\10\UnionMetadata\10.0.26100.0;C:\Program Files (x86)\Windows Kits\10\References\10.0.26100.0;C:\Windows\Microsoft.NET\Framework64\v4.0.30319
++
+LOCALAPPDATAD:\PhotonUser\AppData\Local
+ 
+LOGONSERVER\\EC2AMAZ-S633PJ1
+S
+NNC:\Program Files\NVIDIA Corporation\Nsight Systems 2026.3.2\target-windows-x64
+
+SystemDriveC:
+F
+VSINSTALLDIR6C:\Program Files\Microsoft Visual Studio\18\Community\
+
+NUMBER_OF_PROCESSORS4
+
+PC:\resnet18\resnet18_pack
+÷
+PathîC:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\bin\HostX64\x64;C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\VC\VCPackages;C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\TestWindow;C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer;C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\bin\Roslyn;C:\Program Files\Microsoft Visual Studio\18\Community\Team Tools\DiagnosticsHub\Collector;C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\Extensions\Microsoft\CodeCoverage.Console;C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\\x64;C:\Program Files (x86)\Windows Kits\10\bin\\x64;C:\Program Files\Microsoft Visual Studio\18\Community\\MSBuild\Current\Bin\amd64;C:\Windows\Microsoft.NET\Framework64\v4.0.30319;C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\;C:\Program Files\Microsoft Visual Studio\18\Community\Common7\Tools\;C:\Program Files\Python313\Scripts\;C:\Program Files\Python313\;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.4\bin\x64;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.4\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Amazon\cfn-bootstrap\;C:\Program Files\Amazon\AWSCLIV2\;C:\Program Files\Amazon\Photon\ConsoleImageBuilder\;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;C:\Program Files\NVIDIA Corporation\Nsight Compute 2026.3.1\;C:\Program Files\Microsoft VS Code\bin;C:\Program Files\Git\cmd;D:\PhotonUser\AppData\Local\Microsoft\WindowsApps;;C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin;C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\Ninja;C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\VC\Linux\bin\ConnectionManagerExe;C:\Program Files\Microsoft Visual Studio\18\Community\VC\vcpkg;C:\Program Files\NVIDIA Corporation\Nsight Systems 2026.3.2\target-windows-x64\nsys.exe;C:\Program Files\NVIDIA Corporation\Nsight Systems 2026.3.2\target-windows-x64
+I
+PATHEXT>.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.PY;.PYW
++
+ProgramFiles(x86)C:\Program Files (x86)
+
+PROCESSOR_ARCHITECTUREAMD64
+
+ProgramDataC:\ProgramData
+ 
+ProgramW6432C:\Program Files
+
+
+SystemRoot
+C:\Windows
+)
+TMP"D:\PhotonUser\AppData\Local\Temp\2
+=
+UniversalCRTSdkDir'C:\Program Files (x86)\Windows Kits\10\
+
+
+USERDOMAINEC2AMAZ-S633PJ1
+,
+USERDOMAIN_ROAMINGPROFILEEC2AMAZ-S633PJ1
+
+USERPROFILED:\PhotonUser
+X
+VCIDEInstallDirEC:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\VC\
+I
+VCINSTALLDIR9C:\Program Files\Microsoft Visual Studio\18\Community\VC\
+L
+
+VCPKG_ROOT>C:\Program Files\Microsoft Visual Studio\18\Community\VC\vcpkg
+e
+VCToolsRedistDirQC:\Program Files\Microsoft Visual Studio\18\Community\VC\Redist\MSVC\14.51.36231\
+V
+VS180COMNTOOLSDC:\Program Files\Microsoft Visual Studio\18\Community\Common7\Tools\
+
+VSCMD_ARG_app_platDesktop
+
+VSCMD_ARG_HOST_ARCHx64
+
+	VSCMD_VER18.10.3
+
+windir
+C:\Windows
+“
+WindowsLibPath€C:\Program Files (x86)\Windows Kits\10\UnionMetadata\10.0.26100.0;C:\Program Files (x86)\Windows Kits\10\References\10.0.26100.0
+8
+WindowsSdkDir'C:\Program Files (x86)\Windows Kits\10\
+P
+WindowsSdkVerBinPath8C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\
+"
+WindowsSDKVersion10.0.26100.0\
+ 
+__DOTNET_PREFERRED_BITNESS64
+È
+__VSCMD_PREINIT_PATH¯C:\Program Files\Python313\Scripts\;C:\Program Files\Python313\;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.4\bin\x64;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.4\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Amazon\cfn-bootstrap\;C:\Program Files\Amazon\AWSCLIV2\;C:\Program Files\Amazon\Photon\ConsoleImageBuilder\;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;C:\Program Files\NVIDIA Corporation\Nsight Compute 2026.3.1\;C:\Program Files\Microsoft VS Code\bin;C:\Program Files\Git\cmd;D:\PhotonUser\AppData\Local\Microsoft\WindowsApps;
+
+
+LD_PRELOAD{}
+ 
+IS_PROCESS_PROFILED_BY_NSYS1@JÙs"  (2 : P€X *¢= cudaGetLastErrorcudaHostGetDevicePointercudaSetupArgumentcudaConfigureCallcudaArrayGetInfocudaChooseDevicecudaCreateChannelDesccudaD3D10GetDevicecudaD3D10GetDevicescudaD3D10GetDirect3DDevicecudaD3D10ResourceGetMappedArraycudaD3D10ResourceGetMappedPitch!cudaD3D10ResourceGetMappedPointercudaD3D10ResourceGetMappedSize%cudaD3D10ResourceGetSurfaceDimensionscudaD3D10ResourceSetMapFlagscudaD3D10SetDirect3DDevicecudaD3D11GetDevicecudaD3D11GetDevicescudaD3D11GetDirect3DDevicecudaD3D11SetDirect3DDevicecudaD3D9BegincudaD3D9EndcudaD3D9GetDevicecudaD3D9GetDevicescudaD3D9GetDirect3DDevicecudaD3D9ResourceGetMappedArraycudaD3D9ResourceGetMappedPitch cudaD3D9ResourceGetMappedPointercudaD3D9ResourceGetMappedSize$cudaD3D9ResourceGetSurfaceDimensionscudaD3D9ResourceSetMapFlagscudaD3D9SetDirect3DDevicecudaDeviceCanAccessPeercudaDeviceDisablePeerAccesscudaDeviceEnablePeerAccesscudaDeviceGetAttributecudaDeviceGetByPCIBusIdcudaDeviceGetCacheConfigcudaDeviceGetLimitcudaDeviceGetP2PAttributecudaDeviceGetPCIBusIdcudaDeviceGetSharedMemConfig cudaDeviceGetStreamPriorityRangecudaDeviceSetCacheConfigcudaDeviceSetLimitcudaDeviceSetSharedMemConfigcudaDriverGetVersioncudaEventElapsedTimecudaFuncGetAttributescudaFuncSetAttributecudaFuncSetCacheConfigcudaFuncSetSharedMemConfigcudaGetChannelDesccudaGetDevicecudaGetDeviceCountcudaGetDeviceFlagscudaGetErrorNamecudaGetErrorStringcudaGetExportTablecudaGetMipmappedArrayLevel cudaGetSurfaceObjectResourceDesccudaGetSurfaceReferencecudaGetSymbolAddresscudaGetSymbolSizecudaGetTextureAlignmentOffset cudaGetTextureObjectResourceDesc$cudaGetTextureObjectResourceViewDesccudaGetTextureObjectTextureDesccudaGetTextureReferencecudaGLGetDevicescudaGLSetBufferObjectMapFlagscudaGLSetGLDevice%cudaGraphicsResourceGetMappedEglFrame+cudaGraphicsResourceGetMappedMipmappedArray$cudaGraphicsResourceGetMappedPointercudaGraphicsResourceSetMapFlags%cudaGraphicsSubResourceGetMappedArraycudaHostGetFlagscudaIpcGetEventHandlecudaIpcGetMemHandlecudaIpcOpenEventHandlecudaMemAdvisecudaMemRangeGetAttributecudaMemRangeGetAttributes-cudaOccupancyMaxActiveBlocksPerMultiprocessor6cudaOccupancyMaxActiveBlocksPerMultiprocessorWithFlagscudaPeekAtLastErrorcudaPeerGetDevicePointercudaPointerGetAttributescudaProfilerInitializecudaRuntimeGetVersioncudaSetDevicecudaSetDeviceFlagscudaSetDoubleForDevicecudaSetDoubleForHostcudaSetValidDevicescudaStreamGetFlagscudaStreamGetFlags_ptszcudaStreamGetPrioritycudaStreamGetPriority_ptszcudaStreamQuerycudaThreadExitcudaThreadGetCacheConfigcudaThreadGetLimitcudaThreadSetCacheConfigcudaThreadSetLimitcudaVDPAUGetDevicecudaVDPAUSetVDPAUDevicecudaWGLGetDevice__cudaInitModule__cudaPopCallConfiguration__cudaPushCallConfiguration__cudaRegisterFatBinary__cudaRegisterFatBinaryEnd__cudaRegisterFunction__cudaRegisterManagedVar__cudaRegisterSurface__cudaRegisterTexture__cudaRegisterVar__cudaUnregisterFatBinarycu64Array3DGetDescriptorcu64ArrayGetDescriptorcu64D3D10ResourceGetMappedPitch!cu64D3D10ResourceGetMappedPointercu64D3D10ResourceGetMappedSize%cu64D3D10ResourceGetSurfaceDimensionscu64D3D9ResourceGetMappedPitch cu64D3D9ResourceGetMappedPointercu64D3D9ResourceGetMappedSize$cu64D3D9ResourceGetSurfaceDimensionscu64DeviceTotalMem$cu64GraphicsResourceGetMappedPointercu64MemGetAddressRangecu64MemHostGetDevicePointercu64ModuleGetGlobalcu64TexRefGetAddresscu64TexRefSetAddresscu64TexRefSetAddress2DcuArray3DGetDescriptorcuArray3DGetDescriptor_v2cuArrayGetDescriptorcuArrayGetDescriptor_v2cuCtxAttachcuCtxDetachcuCtxDisablePeerAccesscuCtxEnablePeerAccesscuCtxGetApiVersioncuCtxGetCacheConfigcuCtxGetCurrentcuCtxGetDevicecuCtxGetFlagscuCtxGetLimitcuCtxGetSharedMemConfigcuCtxGetStreamPriorityRangecuCtxPopCurrentcuCtxPopCurrent_v2cuCtxPushCurrentcuCtxPushCurrent_v2cuCtxSetCacheConfigcuCtxSetLimitcuCtxSetSharedMemConfigcuD3D10GetDevicecuD3D10GetDevicescuD3D10GetDirect3DDevicecuD3D10ResourceGetMappedArraycuD3D10ResourceGetMappedPitch cuD3D10ResourceGetMappedPitch_v2cuD3D10ResourceGetMappedPointer"cuD3D10ResourceGetMappedPointer_v2cuD3D10ResourceGetMappedSizecuD3D10ResourceGetMappedSize_v2#cuD3D10ResourceGetSurfaceDimensions&cuD3D10ResourceGetSurfaceDimensions_v2cuD3D10ResourceSetMapFlagscuD3D11GetDevicecuD3D11GetDevicescuD3D11GetDirect3DDevicecuD3D9Begin	cuD3D9EndcuD3D9GetDevicecuD3D9GetDevicescuD3D9GetDirect3DDevicecuD3D9ResourceGetMappedArraycuD3D9ResourceGetMappedPitchcuD3D9ResourceGetMappedPitch_v2cuD3D9ResourceGetMappedPointer!cuD3D9ResourceGetMappedPointer_v2cuD3D9ResourceGetMappedSizecuD3D9ResourceGetMappedSize_v2"cuD3D9ResourceGetSurfaceDimensions%cuD3D9ResourceGetSurfaceDimensions_v2cuD3D9ResourceSetMapFlagscuDeviceCanAccessPeercuDeviceComputeCapabilitycuDeviceGetcuDeviceGetAttributecuDeviceGetByPCIBusIdcuDeviceGetCountcuDeviceGetNamecuDeviceGetP2PAttributecuDeviceGetPCIBusIdcuDeviceGetUuidcuDevicePrimaryCtxGetStatecuDevicePrimaryCtxReleasecuDevicePrimaryCtxResetcuDevicePrimaryCtxRetaincuDevicePrimaryCtxSetFlagscuDeviceTotalMemcuDeviceTotalMem_v2cuDriverGetVersioncuEventElapsedTimecuFuncGetAttributecuFuncSetAttributecuFuncSetBlockShapecuFuncSetCacheConfigcuFuncSetSharedMemConfigcuFuncSetSharedSizecuGetErrorNamecuGetErrorStringcuGetExportTablecuGLGetDevicescuGLGetDevices_v2cuGLSetBufferObjectMapFlags#cuGraphicsResourceGetMappedEglFrame)cuGraphicsResourceGetMappedMipmappedArray"cuGraphicsResourceGetMappedPointer%cuGraphicsResourceGetMappedPointer_v2cuGraphicsResourceSetMapFlags cuGraphicsResourceSetMapFlags_v2#cuGraphicsSubResourceGetMappedArraycuIpcGetEventHandlecuIpcGetMemHandlecuIpcOpenEventHandlecuLinkAddDatacuLinkAddData_v2cuLinkAddFilecuLinkAddFile_v2cuMemAdvisecuMemGetAddressRangecuMemGetAddressRange_v2cuMemHostGetDevicePointercuMemHostGetDevicePointer_v2cuMemHostGetFlagscuMemPeerGetDevicePointercuMemRangeGetAttributecuMemRangeGetAttributescuMipmappedArrayGetLevelcuModuleGetFunctioncuModuleGetGlobalcuModuleGetGlobal_v2cuModuleGetSurfRefcuModuleGetTexRefcuNNSetAllocatorcuNVNbufferGetPointercuNVNtextureGetArray+cuOccupancyMaxActiveBlocksPerMultiprocessor4cuOccupancyMaxActiveBlocksPerMultiprocessorWithFlags cuOccupancyMaxPotentialBlockSize)cuOccupancyMaxPotentialBlockSizeWithFlagscuParamSetfcuParamSeticuParamSetSizecuParamSetTexRefcuParamSetvcuPointerGetAttributecuPointerGetAttributescuPointerSetAttributecuProfilerInitializecuStreamGetCtxcuStreamGetCtx_ptszcuStreamGetFlagscuStreamGetFlags_ptszcuStreamGetPrioritycuStreamGetPriority_ptszcuStreamQuerycuStreamQuery_ptszcuSurfObjectGetResourceDesccuSurfRefGetArraycuSurfRefGetFormatcuSurfRefSetArraycuSurfRefSetFormatcuTexObjectGetResourceDesccuTexObjectGetResourceViewDesccuTexObjectGetTextureDesccuTexRefGetAddresscuTexRefGetAddress_v2cuTexRefGetAddressModecuTexRefGetArraycuTexRefGetBorderColorcuTexRefGetFilterModecuTexRefGetFlagscuTexRefGetFormatcuTexRefGetMaxAnisotropycuTexRefGetMipmapFilterModecuTexRefGetMipmapLevelBiascuTexRefGetMipmapLevelClampcuTexRefGetMipmappedArraycuTexRefSetAddresscuTexRefSetAddress_v2cuTexRefSetAddress2DcuTexRefSetAddress2D_v2cuTexRefSetAddress2D_v3cuTexRefSetAddressModecuTexRefSetArraycuTexRefSetBorderColorcuTexRefSetFilterModecuTexRefSetFlagscuTexRefSetFormatcuTexRefSetMaxAnisotropycuTexRefSetMipmapFilterModecuTexRefSetMipmapLevelBiascuTexRefSetMipmapLevelClampcuTexRefSetMipmappedArraycuVDPAUGetDevicecuWGLGetDevice  0 8 @ Jÿÿ R  ZØ à2ï5
+glClearBufferfi
+glBlitFramebuffer
+glDrawElementsIndirect
+glComputeStreamNV
+*glMultiDrawElementsIndirectBindlessCountNV
+glCallCommandListNV
+glBlitFramebufferEXT
+glFenceSyncStreamNV
+glBlitFramebufferNV
+glClearBufferData
+glBlitNamedFramebuffer
+glDrawBuffersATI
+glCopyMultiTexImage2DEXT
+glClear
+glFramebufferTexture3DEXT
+glClearAccum
+glClearBufferfv
+glClearBufferiv
+glDrawElementsInstancedARB
+glClearBufferSubData
+glCoverFillPathNV
+glClearBufferuiv
+glClearColor
+glClearColorIiEXT
+glClearColorIuiEXT
+glDrawCommandsAddressNV
+glDrawTexfvOES
+glClearColorx
+glClearDepth
+glReadnPixelsKHR
+glClearDepthdNV
+glClearDepthf
+glFenceSync
+glClearTexImageEXT
+glGetQueryIndexediv
+glClearDepthx
+glXImportContextEXT
+glClearIndex
+eglCreateContext
+glDrawArraysInstancedARB
+glCoverStrokePathNV
+glQueryCounter
+glClearNamedBufferData
+glQueryCounterEXT
+glClearNamedBufferDataEXT
+$glDrawArraysInstancedBaseInstanceEXT
+glCopyConvolutionFilter1D
+glClearNamedBufferSubData
+glDrawArraysInstancedNV
+-glDrawElementsInstancedBaseVertexBaseInstance
+glDrawArraysInstanced
+glClearNamedBufferSubDataEXT
+glClearNamedFramebufferfi
+glDrawBuffers
+glClearTexSubImage
+glPopDebugGroup
+ glListDrawCommandsStatesClientNV
+glClearNamedFramebufferfv
+glClearNamedFramebufferiv
+glClearNamedFramebufferuiv
+glClearStencil
+ glMultiDrawElementsIndirectCount
+glDrawElements
+glClearTexImage
+glClearTexSubImageEXT
+glCopyTextureSubImage1DEXT
+glClientWaitSync
+glDispatchComputeIndirect
+glPushDebugGroup
+glGenerateTextureMipmap
+glCopyPathNV
+glDispatchComputeGroupSizeARB
+glCoverFillPathInstancedNV
+glDrawMeshTasksIndirectNV
+glCoverStrokePathInstancedNV
+!glDrawArraysInstancedBaseInstance
+glDispatchCompute
+glDrawBuffer
+glDrawArrays
+glCopyBufferSubDataNV
+glDrawArraysEXT
+glDrawArraysIndirect
+0glDrawElementsInstancedBaseVertexBaseInstanceEXT
+glDrawArraysInstancedEXT
+(glMultiDrawArraysIndirectBindlessCountNV
+glDrawCommandsNV
+glDrawBuffersARB
+glFramebufferTexture3D
+glDrawBuffersNV
+glMultiDrawArraysIndirectEXT
+glDrawCommandsStatesAddressNV
+glMultiDrawElements
+glDrawCommandsStatesNV
+glMapBuffer
+glDrawElementsBaseVertex
+glCopyTexSubImage2D
+glReadnPixels
+glDrawElementsBaseVertexEXT
+glMapBufferOES
+glDrawElementsBaseVertexOES
+glPopDebugGroupKHR
+glDrawElementsInstanced
+#glDrawElementsInstancedBaseInstance
+&glDrawElementsInstancedBaseInstanceEXT
+!glDrawElementsInstancedBaseVertex
+$glDrawElementsInstancedBaseVertexEXT
+$glDrawElementsInstancedBaseVertexOES
+glDrawElementsInstancedEXT
+glDrawElementsInstancedNV
+glDrawMeshTasksNV
+glDrawPixels
+glDrawRangeElements
+glPushDebugGroupKHR
+glDrawRangeElementsBaseVertex
+ glDrawRangeElementsBaseVertexEXT
+glCopyTextureSubImage1D
+ glDrawRangeElementsBaseVertexOES
+glMultiDrawArrays
+glDrawRangeElementsEXT
+glDrawTexfOES
+wglDrawBufferRegion
+glDrawTexiOES
+glDrawTexivOES
+glDrawTexsOES
+glDrawTexsvOES
+glDrawTextureNV
+glDrawTexxOES
+glDrawTexxvOES
+glDrawTransformFeedback
+glDrawTransformFeedbackEXT
+ glDrawTransformFeedbackInstanced
+#glMultiDrawMeshTasksIndirectCountNV
+#glDrawTransformFeedbackInstancedEXT
+glDrawTransformFeedbackNV
+glDrawTransformFeedbackStream
+&glDrawTransformFeedbackStreamInstanced
+glPushDebugGroupOES
+glFinish
+glFinishFenceNV
+glFlush
+glFramebufferDrawBufferEXT
+glXMakeCurrent
+glFramebufferTextureOES
+glFramebufferDrawBuffersEXT
+glGenerateMipmap
+glGenerateMipmapEXT
+glGenerateMipmapOES
+glGenerateMultiTexMipmapEXT
+glGenerateTextureMipmapEXT
+glGetQueryObjecti64v
+glGetQueryObjecti64vEXT
+glGetQueryObjectiv
+glGetQueryObjectivARB
+glGetQueryObjectui64v
+glStencilFillPathNV
+glGetQueryObjectui64vEXT
+glMultiDrawArraysIndirectAMD
+glGetQueryObjectui64vNV
+glGetQueryObjectuiv
+glStencilStrokePathInstancedNV
+glGetQueryObjectuivARB
+glGetQueryObjectuivEXT
+glFramebufferTextureLayer
+glFramebufferTexture1D
+
+glIsPathNV
+glIsPointInFillPathNV
+glIsPointInStrokePathNV
+glMulticastBlitFramebufferNV
+glMulticastWaitSyncNV
+glMultiDrawArraysEXT
+glMultiDrawArraysIndirect
+#glMultiDrawArraysIndirectBindlessNV
+glMultiDrawArraysIndirectCount
+!glMultiDrawArraysIndirectCountARB
+glMultiDrawElementsBaseVertex
+glMultiDrawElementsEXT
+glMultiDrawElementsIndirect
+glXSwapBuffers
+glMapNamedBufferRange
+glMultiDrawElementsIndirectAMD
+%glMultiDrawElementsIndirectBindlessNV
+glXMakeContextCurrent
+glGetQueryBufferObjectiv
+#glMultiDrawElementsIndirectCountARB
+glMultiDrawElementsIndirectEXT
+glFramebufferTextureFaceEXT
+glMultiDrawMeshTasksIndirectNV
+glNamedFramebufferDrawBuffer
+glNamedFramebufferDrawBuffers
+glPointAlongPathNV
+glQueryCounterNV
+glReadnPixelsARB
+glReadnPixelsEXT
+glReadPixels
+glSignalSemaphoreEXT
+glStencilFillPathInstancedNV
+glStencilStrokePathNV
+%glStencilThenCoverFillPathInstancedNV
+glStencilThenCoverFillPathNV
+'glStencilThenCoverStrokePathInstancedNV
+glStencilThenCoverStrokePathNV
+glTransformPathNV
+glWaitSemaphoreEXT
+
+glWaitSync
+glPopDebugGroupOES
+glWaitSyncStreamNV
+SwapBuffers
+wglCreateContext
+wglCreateContextAttribsARB
+wglCreateLayerContext
+wglSwapBuffers
+glBindFramebuffer
+glBindFramebufferEXT
+glBindFramebufferOES
+glCopyBufferSubData
+glCopyColorSubTable
+glCopyColorTable
+glCopyConvolutionFilter2D
+glCopyImageSubData
+glCopyImageSubDataEXT
+glCopyImageSubDataNV
+glCopyImageSubDataOES
+glCopyMultiTexSubImage1DEXT
+eglSwapBuffers
+glCopyMultiTexSubImage2DEXT
+glGetQueryivARB
+glDebugMessageInsertKHR
+glCopyMultiTexSubImage3DEXT
+glCopyNamedBufferSubData
+glCopyPixels
+glCopyTexImage1D
+glCopyTexSubImage3DEXT
+glCopyTexImage2D
+glCopyTexSubImage1D
+glCopyTexSubImage3D
+glCopyTexSubImage3DNV
+glCopyTextureImage1DEXT
+glFramebufferTextureFaceARB
+glCopyTextureImage2DEXT
+glCopyTextureSubImage2D
+eglMakeCurrent
+glCopyTextureSubImage2DEXT
+glCopyTextureSubImage3D
+glXCreateContext
+glCopyTextureSubImage3DEXT
+glDebugMessageInsert
+glDebugMessageInsertARB
+glDebugMessageInsertOES
+glFramebufferRenderbuffer
+glFramebufferRenderbufferEXT
+glFramebufferRenderbufferOES
+glFramebufferTexture
+wglMakeCurrent
+glFramebufferTextureLayerEXT
+glFramebufferTexture1DEXT
+glFramebufferTexture2D
+glFramebufferTexture2DEXT
+glXDestroyContext
+glFramebufferTexture2DOES
+glFramebufferTextureARB
+glFramebufferTextureEXT
+glFramebufferTextureLayerARB
+glFramebufferTextureLayerNV
+glGetBufferSubData
+glGetBufferSubDataARB
+glGetQueryBufferObjecti64v
+glGetQueryBufferObjectui64v
+glGetQueryBufferObjectuiv
+glGetQueryiv
+glGetQueryivEXT
+glMapBufferARB
+glMapBufferRange
+glMapBufferRangeEXT
+glXCreateNewContext
+glMapNamedBuffer
+glMapNamedBufferEXT
+glMapNamedBufferRangeEXT
+glMemoryBarrier
+glMemoryBarrierByRegion
+glMemoryBarrierEXT
+glMemoryBarrierStreamNV
+glMulticastCopyBufferSubDataNV
+glMulticastCopyImageSubDataNV
+glXCreateContextAttribsARB
+glXCreateContextWithConfigSGIX
+glXFreeContextEXT
+wglDeleteContext
+wglMakeContextCurrentARB
+wglMakeContextCurrentEXT
+eglDestroyContext
+eglSwapBuffersWithDamageKHR: brè€ñ(€008Òª²ò ‚ R106004`hp 
+øìÿ›¡š
+
+ì%nsys
+¬Õ÷Ö‡¢² 
+¼ ùÖ‡¢ª
+Ú
+
+|JœDK¾‡ôz2¶&3
+
+#ö¡vvBĞ“¬lÁ/G
+
+Qxb·Û“ArÑáÓÚXie
+(
+g4ØQ½ºg½OHuu9
+g4ØQ½ºg½OHuu9
+
+¢©Ù&@\”3´c…7BÍ
+
+
+ªà%«@w³µÅ»ÈÉZ	
+
+Ï£Û,K®Eíë*.”b
+
+ĞÑg%SÔMèª;'…-êÇ0
+
+ãL9>3üCK„ş—Y²øÁ„ı
+C
+|JœDK¾‡ôz2¶&3¢©Ù&@\”3´c…7BÍ
+´‡…¬ìÎ–ø´“„Š›¡      ğ?
+E
+Qxb·Û“ArÑáÓÚXie|JœDK¾‡ôz2¶&3
+´‡ñıÓˆø´‡…¬ìÎ–ø      ğ?
+é
+g4ØQ½ºg½OHuu9ĞÑg%SÔMèª;'…-êÇ0
+ Æ†¢¯¡û¶£ì©“Adâÿ@
+ ñÜİ¶¡Ì²´Á¼“m$Ñ‰âÿ@
+ÀûÌ™¾¡ãÜ…—Ï“’úâÿ@
+€ ÔÕÅ¡•‰‘íá“¸ x•âÿ@
+ æĞ‘Í¡›ËÃô“2´ÉŸâÿ@
+À‰ÖÍÔ¡õö‡™‡”ÙP;ªâÿ@
+ °‹‰Ü¡ê¬Æí™”şãØ±âÿ@
+ îóÄã¡»Ş„Ã¬”,¥Ââÿ@
+€Êµë¡Êš¢š¿”¬•	Éâÿ@
+àÕ¯¼ò¡¶ÑÌíÑ”}6Ôâÿ@
+À“Üøù¡¥…µÄä”şßKßâÿ@
+Àø»µ¢®Õœ÷”F·¯âÿ@
+ ˜Ôñˆ¢ôÆÓò‰•/êl(ãÿ@
+À®Ã­¢ËÛ¢Èœ•û`úâÿ@
+€ô­¬”¢¬´©Å¦•¤ùâÿ@"€­…ß§¡‰®ç„—“
+1
+¢©Ù&@\”3´c…7BÍãL9>3üCK„ş—Y²øÁ„
+       ğ?
+@
+ªà%«@w³µÅ»ÈÉZ¢©Ù&@\”3´c…7BÍ
+¤ ó¬Îœ…Š›¡      Y@
+S
+ĞÑg%SÔMèª;'…-êÇ0¢©Ù&@\”3´c…7BÍ
+ı®”Å¦•ˆÉÿÖ‡¢R|Eš™Ù?"Â‡å„—“àÄ…Š›¡
+9
+ãL9>3üCK„ş—Y²øÁ„Ï£Û,K®Eíë*.”b
+Šü›¡      ğ?$b9e9f678-8b29-4d55-a6c3-c7ba3d8f3470"2026-12-11T16:35:17*EC2AMAZ-S633PJ122026.3.2.476-263238834031v0:2026.3.2.476-263238834031v0¢263238834031v0ª2026.3.2.476-263238834031v0²2026-Dec-11 16:35:47º?D:\PhotonUser\Downloads\resnet18\resnet18_project\prof.nsys-repÂEC2AMAZ-S633PJ1Ê‡nsys profile --stats=true -o prof starter\build\Release\engine.exe --pack C:\resnet18\resnet18_pack --set dev --out out\prof --batch 32ÂEC2AMAZ-S633PJ1’
+
+Analysis Options Data9‡
+
+Raw Sampling DataÀÎ„
+
+Sampling Data Offsets†	
+
+Agent activity list—†®´
+
+Time Conversion DataÅºİ
+
+UI Data¢ÃÂd£     U3w[END]
