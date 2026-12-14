@@ -131,7 +131,7 @@ __global__ void gemm_tiled_epilogue_kernel(long long M, int N, int Kdim, const T
 template <typename T>
 __global__ void gemm_implicit_epilogue_kernel(ConvParams p, long long M, int N, int Kdim, const T* __restrict__ in, const T* __restrict__ W,
     const T* __restrict__ bias, const T* __restrict__ skip, T* __restrict__ out, Epi epi) {
-    __shared__ float As[kTile][kTile + 1];
+    __shared__ float As[kTile][kTile];;
     __shared__ float Ws[kTile][kTile + 1];
     int tx = threadIdx.x, ty = threadIdx.y;
     long long m0 = (long long)blockIdx.x * kTile;
