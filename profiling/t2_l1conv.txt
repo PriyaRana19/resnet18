@@ -1,0 +1,206 @@
+[1616] engine.exe@127.0.0.1
+  void gemm_implicit_epilogue_kernel<float>(ConvParams, long long, int, int, const T1 *, const T1 *, const T1 *, const T1 *, T1 *, Epi) (1568, 4, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 7.5
+    Section: GPU Speed Of Light Throughput
+    ----------------------- ----------- ------------
+    Metric Name             Metric Unit Metric Value
+    ----------------------- ----------- ------------
+    DRAM Frequency                  Ghz         5.01
+    SM Frequency                    Ghz         1.57
+    Elapsed Cycles                cycle    4,193,287
+    Memory Throughput                 %        78.02
+    DRAM Throughput                   %         6.47
+    Duration                         ms         2.67
+    L1/TEX Cache Throughput           %        88.41
+    L2 Cache Throughput               %         4.65
+    SM Active Cycles              cycle 4,164,441.35
+    Compute (SM) Throughput           %        78.02
+    ----------------------- ----------- ------------
+
+    INF   Compute and Memory are well-balanced: To reduce runtime, both computation and memory traffic must be reduced. 
+          Check both the Compute Workload Analysis and Memory Workload Analysis sections.                               
+
+    Section: GPU Speed Of Light Roofline Chart (Overview)
+    INF   The ratio of peak float (FP32) to double (FP64) performance on this device is 32:1. The workload achieved 9%  
+          of this device's FP32 peak performance and 0% of its FP64 peak performance. See the Profiling Guide           
+          (https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html#roofline) for more details on roofline      
+          analysis.                                                                                                     
+
+    Section: PM Sampling
+    ------------------------- ----------- ------------
+    Metric Name               Metric Unit Metric Value
+    ------------------------- ----------- ------------
+    Maximum Buffer Size             Kbyte       983.04
+    Maximum Sampling Interval       cycle       20,000
+    # Pass Groups                                    1
+    ------------------------- ----------- ------------
+
+    Section: Compute Workload Analysis
+    -------------------- ----------- ------------
+    Metric Name          Metric Unit Metric Value
+    -------------------- ----------- ------------
+    Executed Ipc Active   inst/cycle         1.89
+    Executed Ipc Elapsed  inst/cycle         1.88
+    Issue Slots Busy               %        46.95
+    Issued Ipc Active     inst/cycle         1.89
+    SM Busy                        %        46.95
+    -------------------- ----------- ------------
+
+    INF   ALU is the highest-utilized pipeline (33.6%) based on elapsed cycles in the workload, taking into account the 
+          rates of its different instructions. It executes integer and logic operations. It is well-utilized, but       
+          should not be a bottleneck. Based on the number of executed instructions, the highest utilized pipeline       
+          (78.0%) is LSU. It executes load/store memory operations. Comparing the two, the overall pipeline             
+          utilization appears to be caused by frequent, low-latency instructions. See the Profiling Guide               
+          (https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html#metrics-decoder) or hover over the          
+          pipeline name to understand the workloads handled by each pipeline. The Instruction Statistics section shows  
+          the mix of executed instructions for this workload. Check the Warp State Statistics section for which         
+          reasons cause warps to stall.                                                                                 
+
+    Section: Memory Workload Analysis
+    --------------------------------------- ----------- ------------
+    Metric Name                             Metric Unit Metric Value
+    --------------------------------------- ----------- ------------
+    Local Memory Spilling Requests                                 0
+    Local Memory Spilling Request Overhead            %            0
+    L2 Sector Promotion Misses                        %            0
+    Shared Memory Spilling Requests                                0
+    Shared Memory Spilling Request Overhead           %            0
+    Memory Throughput                           Gbyte/s        20.73
+    Mem Busy                                          %        44.20
+    Max Bandwidth                                     %        78.02
+    L1/TEX Hit Rate                                   %        59.74
+    L2 Hit Rate                                       %        86.33
+    Mem Pipes Busy                                    %        78.02
+    --------------------------------------- ----------- ------------
+
+    Section: Memory Workload Analysis Tables
+    OPT   Est. Speedup: 44.2%                                                                                           
+          The memory access pattern for shared stores might not be optimal and causes on average a 2.0 - way bank       
+          conflict across all 3612672 shared store requests.This results in 3612672 bank conflicts,  which represent    
+          50.00% of the overall 7225344 wavefronts for shared stores. Check the Source Counters section for             
+          uncoalesced shared stores.                                                                                    
+
+    Section: Scheduler Statistics
+    ---------------------------- ----------- ------------
+    Metric Name                  Metric Unit Metric Value
+    ---------------------------- ----------- ------------
+    One or More Eligible                   %        47.11
+    Issued Warp Per Scheduler                        0.47
+    No Eligible                            %        52.89
+    Active Warps Per Scheduler          warp         7.92
+    Eligible Warps Per Scheduler        warp         1.30
+    ---------------------------- ----------- ------------
+
+    OPT   Est. Local Speedup: 21.98%                                                                                    
+          Every scheduler is capable of issuing one instruction per cycle, but for this workload each scheduler only    
+          issues an instruction every 2.1 cycles. This might leave hardware resources underutilized and may lead to     
+          less optimal performance. Out of the maximum of 8 warps per scheduler, this workload allocates an average of  
+          7.92 active warps per scheduler, but only an average of 1.30 warps were eligible per cycle. Eligible warps    
+          are the subset of active warps that are ready to issue their next instruction. Every cycle with no eligible   
+          warp results in no instruction being issued and the issue slot remains unused. To increase the number of      
+          eligible warps, avoid possible load imbalances due to highly different execution durations per warp.          
+          Reducing stalls indicated on the Warp State Statistics and Source Counters sections can help, too.            
+
+    Section: Warp State Statistics
+    ---------------------------------------- ----------- ------------
+    Metric Name                              Metric Unit Metric Value
+    ---------------------------------------- ----------- ------------
+    Warp Cycles Per Issued Instruction             cycle        16.81
+    Warp Cycles Per Executed Instruction           cycle        16.81
+    Avg. Active Threads Per Warp                                31.95
+    Avg. Not Predicated Off Threads Per Warp                    28.97
+    ---------------------------------------- ----------- ------------
+
+    OPT   Est. Speedup: 21.98%                                                                                          
+          On average, each warp of this workload spends 6.0 cycles being stalled waiting for the MIO (memory            
+          input/output) instruction queue to be not full. This stall reason is high in cases of extreme utilization of  
+          the MIO pipelines, which include special math instructions, dynamic branches, as well as shared memory        
+          instructions. When caused by shared memory accesses, trying to use fewer but wider loads can reduce pipeline  
+          pressure. Highly scattered memory accesses can also fill this queue when each access expands into many        
+          internal operations; improve access locality when this is the cause. This stall type represents about 35.6%   
+          of the total average of 16.8 cycles between issuing two instructions.                                         
+    ----- --------------------------------------------------------------------------------------------------------------
+    INF   Check the Warp Stall Sampling (All Samples) table for the top stall locations in your source based on         
+          sampling data. The Profiling Guide                                                                            
+          (https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html#metrics-reference) provides more details    
+          on each stall reason.                                                                                         
+
+    Section: Instruction Statistics
+    ---------------------------------------- ----------- ------------
+    Metric Name                              Metric Unit Metric Value
+    ---------------------------------------- ----------- ------------
+    Local Memory Spilling Requests                  byte            0
+    Shared Memory Spilling Requests                 byte            0
+    Avg. Executed Instructions Per Scheduler        inst 1,963,580.80
+    Executed Instructions                           inst  314,172,928
+    Avg. Issued Instructions Per Scheduler          inst 1,963,645.29
+    Issued Instructions                             inst  314,183,247
+    ---------------------------------------- ----------- ------------
+
+    Section: Launch Statistics
+    -------------------------------- --------------- ---------------
+    Metric Name                          Metric Unit    Metric Value
+    -------------------------------- --------------- ---------------
+    Block Size                                                   256
+    Function Cache Configuration                     CachePreferNone
+    Grid Size                                                  6,272
+    Registers Per Thread             register/thread              46
+    Shared Memory Configuration Size           Kbyte           32.77
+    Driver Shared Memory Per Block        byte/block               0
+    Dynamic Shared Memory Per Block       byte/block               0
+    Static Shared Memory Per Block       Kbyte/block            2.18
+    # SMs                                         SM              40
+    Stack Size                                                 1,024
+    Threads                                   thread       1,605,632
+    # TPCs                                                        20
+    Enabled TPC IDs                                              all
+    Uses Green Context                                             0
+    Waves Per SM                                               39.20
+    -------------------------------- --------------- ---------------
+
+    Section: Occupancy
+    ------------------------------- ----------- ------------
+    Metric Name                     Metric Unit Metric Value
+    ------------------------------- ----------- ------------
+    Block Limit SM                        block           16
+    Block Limit Registers                 block            5
+    Block Limit Shared Mem                block           14
+    Block Limit Warps                     block            4
+    Theoretical Active Warps per SM        warp           32
+    Theoretical Occupancy                     %          100
+    Achieved Occupancy                        %        99.03
+    Achieved Active Warps Per SM           warp        31.69
+    ------------------------------- ----------- ------------
+
+    Section: GPU and Memory Workload Distribution
+    -------------------------- ----------- ------------
+    Metric Name                Metric Unit Metric Value
+    -------------------------- ----------- ------------
+    Average DRAM Active Cycles       cycle      865,794
+    Total DRAM Elapsed Cycles        cycle  107,089,920
+    Average L1 Active Cycles         cycle 4,164,441.35
+    Total L1 Elapsed Cycles          cycle  167,285,144
+    Average L2 Active Cycles         cycle 2,895,467.50
+    Total L2 Elapsed Cycles          cycle  127,561,504
+    Average SM Active Cycles         cycle 4,164,441.35
+    Total SM Elapsed Cycles          cycle  167,285,144
+    Average SMSP Active Cycles       cycle 4,168,498.76
+    Total SMSP Elapsed Cycles        cycle  669,140,576
+    -------------------------- ----------- ------------
+
+    Section: Source Counters
+    ------------------------- ----------- ------------
+    Metric Name               Metric Unit Metric Value
+    ------------------------- ----------- ------------
+    Branch Instructions Ratio           %         0.02
+    Branch Instructions              inst    7,719,424
+    Branch Efficiency                   %        99.24
+    Avg. Divergent Branches      branches       265.60
+    ------------------------- ----------- ------------
+
+    OPT   Est. Speedup: 5.532%                                                                                          
+          This workload has uncoalesced shared accesses resulting in a total of 3612672 excessive wavefronts (6% of the 
+          total 65028096 wavefronts). Check the L1 Wavefronts Shared Excessive table for the primary source locations.  
+          The CUDA Best Practices Guide                                                                                 
+           (https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html#shared-memory-in-matrix-multiplication-c
+          -ab) has an example on optimizing shared memory accesses.                                                     
+
