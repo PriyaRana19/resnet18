@@ -38,6 +38,31 @@ __device__ __forceinline__ float gather_A(
 }
 
 template <typename T>
+__device__ __forceinline__ float gather_A_rowfixed(
+    const ConvParams& p,
+    const T* __restrict__ in,
+    int b, int iy0, int ix0, int k
+) {
+    // 1. Decode k into ci, kw, kh
+    int ci = k % p.C;
+    int kw = (k / p.C) % p.k;
+    int kh = k / (p.C * p.k);
+
+    // 2. Calculate input coordinates
+    int iy = iy0 + kh;
+    int ix = ix0 + kw;
+
+    // 3. Padding check
+    if (iy < 0 || iy >= p.H || ix < 0 || ix >= p.W)
+        return 0.0f;
+
+    // 4. Calculate NHWC index and return value
+    long long idx =
+        (((long long)b * p.H + iy) * p.W + ix) * p.C + ci;
+
+    return to_f32(in[idx]);
+}
+template <typename T>
 __global__ void im2col_kernel(ConvParams p, const T* __restrict__ in, T* __restrict__ A) {
     long long Kdim = (long long)p.k * p.k * p.C;
     long long M = (long long)p.B * p.OH * p.OW;
@@ -114,9 +139,15 @@ __global__ void gemm_implicit_epilogue_kernel(ConvParams p, long long M, int N, 
     long long am = m0 + ty;
     int wn = n0 + ty;
     float acc = 0.0f;
+    int ox = (int)(am % p.OW);
+    int oy = (int)((am / p.OW) % p.OH);
+    int b = (int)(am / ((long long)p.OW * p.OH));
+    int iy0 = oy * p.s - p.p;
+    int ix0 = ox * p.s - p.p;
+
     for (int k0 = 0; k0 < Kdim; k0 += kTile) {
         int k = k0 + tx;
-        As[ty][tx] = (am < M && k < Kdim) ? gather_A(p, in, am, k) : 0.0f;
+        As[ty][tx] = (am < M && k < Kdim) ? gather_A_rowfixed(p, in, b, iy0, ix0, k) : 0.0f;
         Ws[ty][tx] = (wn < N && k < Kdim) ? to_f32(W[(long long)wn * Kdim + k]) : 0.0f;
         __syncthreads();
 #pragma unroll
