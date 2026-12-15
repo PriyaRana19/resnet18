@@ -57,7 +57,8 @@ ConvMode parse_conv_mode(const std::string& s) {
     if (s == "im2col") return ConvMode::Im2col;
     if (s == "tiled") return ConvMode::Tiled;
     if (s == "implicit") return ConvMode::Implicit;
-    throw std::runtime_error("unknown --conv mode: " + s + " (direct | im2col | tiled)");
+    if (s == "regtile") return ConvMode::Regtile;
+    throw std::runtime_error("unknown --conv mode: " + s + " (direct | im2col | tiled | implicit | regtile)");
 }
 
 // ------------------------------------------------------------------------------------------------ construction
@@ -182,6 +183,7 @@ void Engine<T>::forward_batch(int b0, int Bc) {
                     case ConvMode::Im2col: launch_conv_im2col<T>(p, in, w, bias, skip, out, d_scratch_); break;
                     case ConvMode::Tiled: launch_conv_tiled<T>(p, in, w, bias, skip, out, d_scratch_); break;
                     case ConvMode::Implicit: launch_conv_implicit<T>(p, in, w, bias, skip, out); break;
+                    case ConvMode::Regtile: launch_conv_regtile<T>(p, in, w, bias, skip, out); break;
                 }
                 break;
             }
@@ -211,7 +213,9 @@ void Engine<T>::run(int warmup, int iters, TimingResult& tr) {
     CUDA_CHECK(cudaGetDeviceProperties(&prop, 0));
     tr.device = prop.name;
     tr.precision = precision_;
-    tr.conv_mode = (mode_ == ConvMode::Direct) ? "direct" : (mode_ == ConvMode::Im2col) ? "im2col" : (mode_ == ConvMode::Tiled) ? "tiled" : "implicit";    tr.images = n_images_;
+    tr.conv_mode = (mode_ == ConvMode::Direct) ? "direct" : (mode_ == ConvMode::Im2col) ? "im2col" : (mode_ == ConvMode::Tiled) ? "tiled"
+                 : (mode_ == ConvMode::Implicit) ? "implicit" : "regtile";
+    tr.images = n_images_;
     tr.batch = batch_;
     tr.iters = iters;
     tr.warmup = warmup;
