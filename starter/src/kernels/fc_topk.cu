@@ -5,6 +5,8 @@
 // category never rounds the final scores (the gate compares logits with the fp32 reference).
 #include "kernels.h"
 
+constexpr int kTile = 16;
+
 template <typename T>
 __global__ void fc_kernel(int B, int K, int N, const T* __restrict__ in, const T* __restrict__ W,
                           const T* __restrict__ bias, float* __restrict__ out) {
@@ -38,10 +40,39 @@ __global__ void topk_kernel(int B, int N, int k, const float* __restrict__ logit
 }
 
 template <typename T>
+__global__ void fc_tiled_kernel(long long M, int N, int Kdim, const T* __restrict__ A, const T* __restrict__ W,
+                                           const T* __restrict__ bias, float* __restrict__ out) {
+    __shared__ float As[kTile][kTile + 1];
+    __shared__ float Ws[kTile][kTile + 1];
+    int tx = threadIdx.x, ty = threadIdx.y;
+    long long m0 = (long long)blockIdx.x * kTile;
+    int n0 = blockIdx.y * kTile;
+    long long am = m0 + ty;
+    int wn = n0 + ty;
+    float acc = 0.0f;
+    for (int k0 = 0; k0 < Kdim; k0 += kTile) {
+        int k = k0 + tx;
+        As[ty][tx] = (am < M && k < Kdim) ? to_f32(A[am * Kdim + k]) : 0.0f;
+        Ws[ty][tx] = (wn < N && k < Kdim) ? to_f32(W[(long long)wn * Kdim + k]) : 0.0f;
+        __syncthreads();
+#pragma unroll
+        for (int kk = 0; kk < kTile; ++kk) acc += As[ty][kk] * Ws[tx][kk];
+        __syncthreads();
+    }
+    long long m = m0 + ty;
+    int n = n0 + tx;
+    if (m >= M || n >= N) return;
+    long long i = m * N + n;
+    acc += to_f32(bias[n]);
+    out[i] = acc;
+}
+
+template <typename T>
 void launch_fc(int B, int K, int N, const T* in, const T* W, const T* bias, float* out) {
-    LAUNCH(fc_kernel<T>, grid1d((long long)B * N), dim3(kDefaultBlock), B, K, N, in, W, bias, out);
+    LAUNCH(fc_tiled_kernel<T>, dim3((B + kTile - 1) / kTile, (N + kTile - 1) / kTile), dim3(kTile, kTile), B, N, K, in, W, bias, out);
     CUDA_CHECK(cudaGetLastError());
 }
+
 void launch_topk(int B, int N, int k, const float* logits, int* out) {
     LAUNCH(topk_kernel, grid1d(B, 64), dim3(64), B, N, k, logits, out);
     CUDA_CHECK(cudaGetLastError());
