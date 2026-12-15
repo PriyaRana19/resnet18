@@ -3,13 +3,15 @@
 // Engine<T> is templated on the storage type (float, or half when built with ENABLE_FP16). Arithmetic inside
 // kernels is fp32 either way; logits are written as fp32 regardless of T.
 #pragma once
+#include <map>
 #include <string>
 #include <vector>
 
 #include "cuda_compat.h"
+#include "kernels.h"
 #include "manifest.h"
 
-enum class ConvMode { Direct, Im2col, Tiled, Implicit };
+enum class ConvMode { Direct, Im2col, Tiled, Implicit, Implicit2 };
 ConvMode parse_conv_mode(const std::string& s);
 
 struct TimingResult {
@@ -33,6 +35,10 @@ public:
     void load_images(const std::string& set_name);
     // warm-up + timed iterations; each iteration runs the whole set through the network (compute only)
     void run(int warmup, int iters, TimingResult& tr);
+    // implicit2 tiles: "32x32" for every conv, "3x3s1:64-64=16x32" for one shape, comma-separated
+    void set_tiles(const std::string& spec);
+    // time every conv shape with every tile and print the best --tiles value
+    void sweep_tiles(int passes);
     // logits.bin (fp32), top5.bin (int32), timing.json
     void write_outputs(const std::string& outdir, const TimingResult& tr) const;
     // dump/<tensor>.bin for every manifest tensor except image_u8 (requires the set to fit in one batch)
@@ -64,6 +70,10 @@ private:
     T* d_scratch_ = nullptr;          // im2col scratch
     size_t scratch_elems_ = 0;
     std::vector<Buf> bufs_;           // parallel to m_.tensors
+
+    std::string tiles_spec_ = "16x16";
+    std::map<std::string, ConvTile> tiles_;       // conv shape -> tile
+    std::map<std::string, float>* op_ms_ = nullptr;  // per-op timing, only during sweep_tiles
 
     T* tensor_ptr(const std::string& name, int b0) const;    // pointer for a batch starting at image b0 (storage type T)
     float* logits_ptr(int b0) const;                         // fp32 logits, full-set buffer

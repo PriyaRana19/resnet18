@@ -17,6 +17,12 @@ struct ConvParams {
     int k, s, p;         // kernel size, stride, padding
     Epi epi;             // epilogue
 };
+// conv tile: bm output positions x bn output channels per block
+struct ConvTile {
+    int bm = 16, bn = 16;
+    bool operator==(const ConvTile& o) const { return bm == o.bm && bn == o.bn; }
+};
+constexpr ConvTile kConvTiles[] = {{16, 16}, {32, 16}, {16, 32}, {32, 32}};
 struct PoolParams {
     int B, H, W, C, OH, OW, k, s, p;
 };
@@ -44,6 +50,7 @@ template <typename T> void launch_conv_direct(const ConvParams& p, const T* in, 
 template <typename T> void launch_conv_im2col(const ConvParams& p, const T* in, const T* w, const T* bias, const T* skip, T* out, T* scratchA);
 template <typename T> void launch_conv_tiled(const ConvParams& p, const T* in, const T* w, const T* bias, const T* skip, T* out, T* scratchA);
 template <typename T> void launch_conv_implicit(const ConvParams& p, const T* in, const T* w, const T* bias, const T* skip, T* out);
+template <typename T> void launch_conv_implicit2(const ConvParams& p, ConvTile tile, const T* in, const T* w, const T* bias, const T* skip, T* out);
 
 template <typename T> void launch_maxpool(const PoolParams& p, const T* in, T* out);
 template <typename T> void launch_avgpool(int B, int HW, int C, const T* in, T* out);
