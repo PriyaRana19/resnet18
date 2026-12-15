@@ -6,9 +6,12 @@
 
 #include <algorithm>
 #include <cmath>
+#include <cstdio>
 #include <cstring>
 #include <fstream>
 #include <iostream>
+#include <iterator>
+#include <sstream>
 #include <stdexcept>
 
 #include "kernels.h"
@@ -50,6 +53,31 @@ Epi parse_epi(const std::string& e) {
     return Epi::AddRelu;
 }
 
+// conv shape, e.g. "3x3s2:64-128"; other ops by type
+std::string op_key(const Op& op) {
+    if (op.type != OpType::Conv) return op_type_name(op.type);
+    std::string k = std::to_string(op.k);
+    return k + "x" + k + "s" + std::to_string(op.stride) + ":" + std::to_string(op.cin) + "-" + std::to_string(op.cout);
+}
+
+std::string tile_name(const ConvTile& t) {
+    return std::to_string(t.bm) + "x" + std::to_string(t.bn) + (t.bk ? "x" + std::to_string(t.bk) : "");
+}
+
+std::vector<ConvTile> tiles_for(ConvMode mode) {
+    if (mode == ConvMode::Regtile) return {std::begin(kRegTiles), std::end(kRegTiles)};
+    return {std::begin(kConvTiles), std::end(kConvTiles)};
+}
+
+ConvTile parse_tile(const std::string& s, ConvMode mode) {
+    std::string names;
+    for (const ConvTile& t : tiles_for(mode)) {
+        if (tile_name(t) == s) return t;
+        names += " " + tile_name(t);
+    }
+    throw std::runtime_error("unknown tile " + s + ", choose from:" + names);
+}
+
 }  // namespace
 
 ConvMode parse_conv_mode(const std::string& s) {
@@ -57,8 +85,9 @@ ConvMode parse_conv_mode(const std::string& s) {
     if (s == "im2col") return ConvMode::Im2col;
     if (s == "tiled") return ConvMode::Tiled;
     if (s == "implicit") return ConvMode::Implicit;
+    if (s == "implicit2") return ConvMode::Implicit2;
     if (s == "regtile") return ConvMode::Regtile;
-    throw std::runtime_error("unknown --conv mode: " + s + " (direct | im2col | tiled | implicit | regtile)");
+    throw std::runtime_error("unknown --conv mode: " + s + " (direct | im2col | tiled | implicit | implicit2 | regtile)");
 }
 
 // ------------------------------------------------------------------------------------------------ construction
@@ -69,6 +98,7 @@ Engine<T>::Engine(const Manifest& m, const std::string& pack_dir, int batch, Con
     img_bytes_ = (size_t)m_.image_shape[0] * m_.image_shape[1] * m_.image_shape[2];
     upload_weights();
     alloc_tensors();
+    set_tiles(tile_name(tiles_for(mode_)[0]));
 }
 
 template <typename T>
@@ -139,6 +169,73 @@ void Engine<T>::load_images(const std::string& set_name) {
     }
 }
 
+// ------------------------------------------------------------------------------------------------ conv tiles
+template <typename T>
+void Engine<T>::set_tiles(const std::string& spec) {
+    tiles_.clear();
+    for (const auto& op : m_.ops) if (op.type == OpType::Conv) tiles_[op_key(op)] = ConvTile{};
+    std::stringstream ss(spec);
+    std::string item;
+    while (std::getline(ss, item, ',')) {
+        size_t eq = item.find('=');
+        if (eq == std::string::npos) {
+            for (auto& kv : tiles_) kv.second = parse_tile(item, mode_);
+        } else {
+            auto it = tiles_.find(item.substr(0, eq));
+            if (it == tiles_.end()) throw std::runtime_error("unknown conv shape " + item.substr(0, eq));
+            it->second = parse_tile(item.substr(eq + 1), mode_);
+        }
+    }
+    tiles_spec_ = spec;
+}
+
+template <typename T>
+void Engine<T>::sweep_tiles(int passes) {
+    if (mode_ != ConvMode::Implicit2 && mode_ != ConvMode::Regtile) throw std::runtime_error("--sweep-tiles needs --conv implicit2 or regtile");
+    const std::vector<ConvTile> tiles = tiles_for(mode_);
+    auto pass = [&] { for (int b0 = 0; b0 < n_images_; b0 += batch_) forward_batch(b0, std::min(batch_, n_images_ - b0)); };
+    std::vector<std::map<std::string, float>> best;
+    pass();
+    for (const ConvTile& t : tiles) {
+        set_tiles(tile_name(t));
+        std::map<std::string, float> fastest;
+        for (int i = 0; i < passes; ++i) {
+            std::map<std::string, float> ms;
+            op_ms_ = &ms;
+            pass();
+            op_ms_ = nullptr;
+            for (const auto& kv : ms) {
+                auto it = fastest.emplace(kv).first;
+                it->second = std::min(it->second, kv.second);
+            }
+        }
+        best.push_back(fastest);
+    }
+    std::printf("ms per pass over %d images, batch %d\n%-16s", n_images_, batch_, "shape");
+    for (const ConvTile& t : tiles) std::printf("%12s", tile_name(t).c_str());
+    std::printf("        best\n");
+    std::string spec;
+    std::vector<std::string> seen;
+    for (const auto& op : m_.ops) {
+        std::string key = op_key(op);
+        if (std::find(seen.begin(), seen.end(), key) != seen.end()) continue;
+        seen.push_back(key);
+        std::printf("%-16s", key.c_str());
+        size_t win = 0;
+        for (size_t i = 0; i < best.size(); ++i) {
+            std::printf("%12.2f", best[i][key]);
+            if (best[i][key] < best[win][key]) win = i;
+        }
+        if (op.type == OpType::Conv) {
+            std::string name = tile_name(tiles[win]);
+            std::printf("%12s", name.c_str());
+            spec += (spec.empty() ? "" : ",") + key + "=" + name;
+        }
+        std::printf("\n");
+    }
+    std::printf("best: --tiles %s\n", spec.c_str());
+}
+
 // ------------------------------------------------------------------------------------------------ pointers
 template <typename T>
 T* Engine<T>::tensor_ptr(const std::string& name, int b0) const {
@@ -162,7 +259,13 @@ int* Engine<T>::top5_ptr(int b0) const {
 template <typename T>
 void Engine<T>::forward_batch(int b0, int Bc) {
     const uint8_t* img = d_images_ + (size_t)b0 * img_bytes_;
+    cudaEvent_t start, stop;
+    if (op_ms_) {
+        CUDA_CHECK(cudaEventCreate(&start));
+        CUDA_CHECK(cudaEventCreate(&stop));
+    }
     for (const auto& op : m_.ops) {
+        if (op_ms_) CUDA_CHECK(cudaEventRecord(start));
         switch (op.type) {
             case OpType::Normalize: {
                 NormParams np;
@@ -183,7 +286,8 @@ void Engine<T>::forward_batch(int b0, int Bc) {
                     case ConvMode::Im2col: launch_conv_im2col<T>(p, in, w, bias, skip, out, d_scratch_); break;
                     case ConvMode::Tiled: launch_conv_tiled<T>(p, in, w, bias, skip, out, d_scratch_); break;
                     case ConvMode::Implicit: launch_conv_implicit<T>(p, in, w, bias, skip, out); break;
-                    case ConvMode::Regtile: launch_conv_regtile<T>(p, in, w, bias, skip, out); break;
+                    case ConvMode::Implicit2: launch_conv_implicit2<T>(p, tiles_.at(op_key(op)), in, w, bias, skip, out); break;
+                    case ConvMode::Regtile: launch_conv_regtile<T>(p, tiles_.at(op_key(op)), in, w, bias, skip, out); break;
                 }
                 break;
             }
@@ -203,6 +307,17 @@ void Engine<T>::forward_batch(int b0, int Bc) {
                 launch_topk(Bc, m_.num_classes, op.topk, logits_ptr(b0), top5_ptr(b0));
                 break;
         }
+        if (op_ms_) {
+            float ms = 0.f;
+            CUDA_CHECK(cudaEventRecord(stop));
+            CUDA_CHECK(cudaEventSynchronize(stop));
+            CUDA_CHECK(cudaEventElapsedTime(&ms, start, stop));
+            (*op_ms_)[op_key(op)] += ms;
+        }
+    }
+    if (op_ms_) {
+        CUDA_CHECK(cudaEventDestroy(start));
+        CUDA_CHECK(cudaEventDestroy(stop));
     }
 }
 
@@ -214,7 +329,7 @@ void Engine<T>::run(int warmup, int iters, TimingResult& tr) {
     tr.device = prop.name;
     tr.precision = precision_;
     tr.conv_mode = (mode_ == ConvMode::Direct) ? "direct" : (mode_ == ConvMode::Im2col) ? "im2col" : (mode_ == ConvMode::Tiled) ? "tiled"
-                 : (mode_ == ConvMode::Implicit) ? "implicit" : "regtile";
+                 : (mode_ == ConvMode::Implicit) ? "implicit" : (mode_ == ConvMode::Implicit2) ? "implicit2" : "regtile";
     tr.images = n_images_;
     tr.batch = batch_;
     tr.iters = iters;
@@ -261,6 +376,7 @@ void Engine<T>::write_outputs(const std::string& outdir, const TimingResult& tr)
     j["device"] = tr.device;
     j["precision"] = tr.precision;
     j["conv_mode"] = tr.conv_mode;
+    if (mode_ == ConvMode::Implicit2 || mode_ == ConvMode::Regtile) j["tiles"] = tiles_spec_;
     j["emulation"] = tr.emulation;
     j["images"] = tr.images;
     j["batch"] = tr.batch;

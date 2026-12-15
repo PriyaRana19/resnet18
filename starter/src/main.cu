@@ -1,10 +1,11 @@
 // main.cu - command line of the ResNet-18 inference engine.
 //
 //   engine --pack DIR --set {val|dev|debug} --out OUTDIR [--batch B] [--precision fp32|fp16]
-//          [--conv direct|im2col|tiled|implicit|regtile] [--iters N] [--warmup W] [--dump] [--print-graph]
+//          [--conv direct|im2col|tiled|implicit|implicit2|regtile] [--tiles SPEC] [--sweep-tiles] [--iters N] [--warmup W] [--dump] [--print-graph]
 //
 // Writes OUTDIR/logits.bin (N x 1000 float32), OUTDIR/top5.bin (N x 5 int32) and OUTDIR/timing.json.
 // With --dump also writes OUTDIR/dump/<tensor>.bin for every manifest tensor (the set must fit in one batch).
+#include <algorithm>
 #include <cstdio>
 #include <cstring>
 #include <filesystem>
@@ -22,15 +23,15 @@ dim3 blockDim, gridDim;
 
 namespace {
 struct Args {
-    std::string pack, set = "dev", out = "out", precision = "fp32", conv = "direct";
+    std::string pack, set = "dev", out = "out", precision = "fp32", conv = "direct", tiles;
     int batch = 32, iters = 1, warmup = 0;
-    bool dump = false, print_graph = false;
+    bool dump = false, print_graph = false, sweep_tiles = false;
 };
 
 void usage() {
     std::fprintf(stderr,
                  "usage: engine --pack DIR --set {val|dev|debug} --out OUTDIR [--batch B] [--precision fp32|fp16]\n"
-                 "              [--conv direct|im2col|tiled|implicit|regtile] [--iters N] [--warmup W] [--dump] [--print-graph]\n");
+                 "              [--conv direct|im2col|tiled|implicit|implicit2|regtile] [--tiles SPEC] [--sweep-tiles] [--iters N] [--warmup W] [--dump] [--print-graph]\n");
 }
 
 Args parse(int argc, char** argv) {
@@ -47,6 +48,8 @@ Args parse(int argc, char** argv) {
         else if (k == "--batch") a.batch = std::stoi(need("--batch"));
         else if (k == "--precision") a.precision = need("--precision");
         else if (k == "--conv") a.conv = need("--conv");
+        else if (k == "--tiles") a.tiles = need("--tiles");
+        else if (k == "--sweep-tiles") a.sweep_tiles = true;
         else if (k == "--iters") a.iters = std::stoi(need("--iters"));
         else if (k == "--warmup") a.warmup = std::stoi(need("--warmup"));
         else if (k == "--dump") a.dump = true;
@@ -61,7 +64,12 @@ Args parse(int argc, char** argv) {
 template <typename T>
 int run_engine(const Manifest& m, const Args& a) {
     Engine<T> eng(m, a.pack, a.batch, parse_conv_mode(a.conv));
+    if (!a.tiles.empty()) eng.set_tiles(a.tiles);
     eng.load_images(a.set);
+    if (a.sweep_tiles) {
+        eng.sweep_tiles(std::max(a.iters, 1));
+        return 0;
+    }
     if (a.dump && eng.image_count() > a.batch) {
         std::fprintf(stderr, "--dump needs the whole set in one batch; set --batch %d or larger\n", eng.image_count());
         return 2;
