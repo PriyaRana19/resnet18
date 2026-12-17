@@ -1,2 +1,186 @@
-==ERROR== Could not open report file 't2b_l1conv.ncu-repz'.
-==ERROR== The file does not exist or is not a regular file.
+[500] engine.exe@127.0.0.1
+  void gemm_implicit2_kernel<float, 32, 32, 32, 1>(ConvParams, long long, int, int, const T1 *, const T1 *, const T1 *, const T1 *, T1 *, Epi) (784, 2, 1)x(32, 32, 1), Context 1, Stream 7, Device 0, CC 7.5
+    Section: GPU Speed Of Light Throughput
+    ----------------------- ----------- ------------
+    Metric Name             Metric Unit Metric Value
+    ----------------------- ----------- ------------
+    DRAM Frequency                  Ghz         4.99
+    SM Frequency                    Ghz         1.56
+    Elapsed Cycles                cycle    2,785,353
+    Memory Throughput                 %        71.92
+    DRAM Throughput                   %         4.44
+    Duration                         ms         1.78
+    L1/TEX Cache Throughput           %        85.22
+    L2 Cache Throughput               %         6.04
+    SM Active Cycles              cycle 2,724,539.33
+    Compute (SM) Throughput           %        71.92
+    ----------------------- ----------- ------------
+
+    INF   Compute and Memory are well-balanced: To reduce runtime, both computation and memory traffic must be reduced. 
+          Check both the Compute Workload Analysis and Memory Workload Analysis sections.                               
+
+    Section: GPU Speed Of Light Roofline Chart (Overview)
+    INF   The ratio of peak float (FP32) to double (FP64) performance on this device is 32:1. The workload achieved 13% 
+          of this device's FP32 peak performance and 0% of its FP64 peak performance. See the Profiling Guide           
+          (https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html#roofline) for more details on roofline      
+          analysis.                                                                                                     
+
+    Section: PM Sampling
+    ------------------------- ----------- ------------
+    Metric Name               Metric Unit Metric Value
+    ------------------------- ----------- ------------
+    Maximum Buffer Size             Kbyte       983.04
+    Maximum Sampling Interval       cycle       20,000
+    # Pass Groups                                    1
+    ------------------------- ----------- ------------
+
+    Section: Compute Workload Analysis
+    -------------------- ----------- ------------
+    Metric Name          Metric Unit Metric Value
+    -------------------- ----------- ------------
+    Executed Ipc Active   inst/cycle         1.06
+    Executed Ipc Elapsed  inst/cycle         1.04
+    Issue Slots Busy               %        26.06
+    Issued Ipc Active     inst/cycle         1.06
+    SM Busy                        %        26.06
+    -------------------- ----------- ------------
+
+    OPT   Est. Local Speedup: 83.13%                                                                                    
+          All compute pipelines are under-utilized. Either this workload is very small or it doesn't issue enough warps 
+          per scheduler. Check the Launch Statistics and Scheduler Statistics sections for further details.             
+
+    Section: Memory Workload Analysis
+    --------------------------------------- ----------- ------------
+    Metric Name                             Metric Unit Metric Value
+    --------------------------------------- ----------- ------------
+    Local Memory Spilling Requests                                 0
+    Local Memory Spilling Request Overhead            %            0
+    L2 Sector Promotion Misses                        %            0
+    Shared Memory Spilling Requests                                0
+    Shared Memory Spilling Request Overhead           %            0
+    Memory Throughput                           Gbyte/s        14.19
+    Mem Busy                                          %        42.61
+    Max Bandwidth                                     %        71.92
+    L1/TEX Hit Rate                                   %        32.26
+    L2 Hit Rate                                       %        92.05
+    Mem Pipes Busy                                    %        71.92
+    --------------------------------------- ----------- ------------
+
+    Section: Scheduler Statistics
+    ---------------------------- ----------- ------------
+    Metric Name                  Metric Unit Metric Value
+    ---------------------------- ----------- ------------
+    One or More Eligible                   %        26.61
+    Issued Warp Per Scheduler                        0.27
+    No Eligible                            %        73.39
+    Active Warps Per Scheduler          warp         8.00
+    Eligible Warps Per Scheduler        warp         1.08
+    ---------------------------- ----------- ------------
+
+    OPT   Est. Local Speedup: 28.08%                                                                                    
+          Every scheduler is capable of issuing one instruction per cycle, but for this workload each scheduler only    
+          issues an instruction every 3.8 cycles. This might leave hardware resources underutilized and may lead to     
+          less optimal performance. Out of the maximum of 8 warps per scheduler, this workload allocates an average of  
+          8.00 active warps per scheduler, but only an average of 1.08 warps were eligible per cycle. Eligible warps    
+          are the subset of active warps that are ready to issue their next instruction. Every cycle with no eligible   
+          warp results in no instruction being issued and the issue slot remains unused. To increase the number of      
+          eligible warps, avoid possible load imbalances due to highly different execution durations per warp.          
+          Reducing stalls indicated on the Warp State Statistics and Source Counters sections can help, too.            
+
+    Section: Warp State Statistics
+    ---------------------------------------- ----------- ------------
+    Metric Name                              Metric Unit Metric Value
+    ---------------------------------------- ----------- ------------
+    Warp Cycles Per Issued Instruction             cycle        30.06
+    Warp Cycles Per Executed Instruction           cycle        30.07
+    Avg. Active Threads Per Warp                                   32
+    Avg. Not Predicated Off Threads Per Warp                    30.52
+    ---------------------------------------- ----------- ------------
+
+    OPT   Est. Speedup: 28.08%                                                                                          
+          On average, each warp of this workload spends 18.7 cycles being stalled waiting for the MIO (memory           
+          input/output) instruction queue to be not full. This stall reason is high in cases of extreme utilization of  
+          the MIO pipelines, which include special math instructions, dynamic branches, as well as shared memory        
+          instructions. When caused by shared memory accesses, trying to use fewer but wider loads can reduce pipeline  
+          pressure. Highly scattered memory accesses can also fill this queue when each access expands into many        
+          internal operations; improve access locality when this is the cause. This stall type represents about 62.2%   
+          of the total average of 30.1 cycles between issuing two instructions.                                         
+    ----- --------------------------------------------------------------------------------------------------------------
+    INF   Check the Warp Stall Sampling (All Samples) table for the top stall locations in your source based on         
+          sampling data. The Profiling Guide                                                                            
+          (https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html#metrics-reference) provides more details    
+          on each stall reason.                                                                                         
+
+    Section: Instruction Statistics
+    ---------------------------------------- ----------- ------------
+    Metric Name                              Metric Unit Metric Value
+    ---------------------------------------- ----------- ------------
+    Local Memory Spilling Requests                  byte            0
+    Shared Memory Spilling Requests                 byte            0
+    Avg. Executed Instructions Per Scheduler        inst      724,416
+    Executed Instructions                           inst  115,906,560
+    Avg. Issued Instructions Per Scheduler          inst   724,498.03
+    Issued Instructions                             inst  115,919,685
+    ---------------------------------------- ----------- ------------
+
+    Section: Launch Statistics
+    -------------------------------- --------------- ---------------
+    Metric Name                          Metric Unit    Metric Value
+    -------------------------------- --------------- ---------------
+    Block Size                                                 1,024
+    Function Cache Configuration                     CachePreferNone
+    Grid Size                                                  1,568
+    Registers Per Thread             register/thread              48
+    Shared Memory Configuration Size           Kbyte           32.77
+    Driver Shared Memory Per Block        byte/block               0
+    Dynamic Shared Memory Per Block       byte/block               0
+    Static Shared Memory Per Block       Kbyte/block            8.32
+    # SMs                                         SM              40
+    Stack Size                                                 1,024
+    Threads                                   thread       1,605,632
+    # TPCs                                                        20
+    Enabled TPC IDs                                              all
+    Uses Green Context                                             0
+    Waves Per SM                                               39.20
+    -------------------------------- --------------- ---------------
+
+    Section: Occupancy
+    ------------------------------- ----------- ------------
+    Metric Name                     Metric Unit Metric Value
+    ------------------------------- ----------- ------------
+    Block Limit SM                        block           16
+    Block Limit Registers                 block            1
+    Block Limit Shared Mem                block            3
+    Block Limit Warps                     block            1
+    Theoretical Active Warps per SM        warp           32
+    Theoretical Occupancy                     %          100
+    Achieved Occupancy                        %        99.97
+    Achieved Active Warps Per SM           warp        31.99
+    ------------------------------- ----------- ------------
+
+    Section: GPU and Memory Workload Distribution
+    -------------------------- ----------- ------------
+    Metric Name                Metric Unit Metric Value
+    -------------------------- ----------- ------------
+    Average DRAM Active Cycles       cycle   395,530.50
+    Total DRAM Elapsed Cycles        cycle   71,237,632
+    Average L1 Active Cycles         cycle 2,724,539.33
+    Total L1 Elapsed Cycles          cycle  111,207,632
+    Average L2 Active Cycles         cycle 1,185,031.88
+    Total L2 Elapsed Cycles          cycle   84,584,096
+    Average SM Active Cycles         cycle 2,724,539.33
+    Total SM Elapsed Cycles          cycle  111,207,632
+    Average SMSP Active Cycles       cycle 2,722,281.63
+    Total SMSP Elapsed Cycles        cycle  444,830,528
+    -------------------------- ----------- ------------
+
+    Section: Source Counters
+    ------------------------- ----------- ------------
+    Metric Name               Metric Unit Metric Value
+    ------------------------- ----------- ------------
+    Branch Instructions Ratio           %         0.03
+    Branch Instructions              inst    3,161,088
+    Branch Efficiency                   %          100
+    Avg. Divergent Branches      branches            0
+    ------------------------- ----------- ------------
+
